@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>BlackOut RP — Chargement</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="preload" href="assets/fonts/blackoutdisplay.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Fond : diaporama de plans du trailer (Ken Burns), pluie, ombrages, grain -->
+<div id="bg" aria-hidden="true">
+  <div class="slide" style="background-image:url(assets/img/scene_1.jpg)"></div>
+  <div class="slide" style="background-image:url(assets/img/scene_2.jpg)"></div>
+  <div class="slide" style="background-image:url(assets/img/scene_3.jpg)"></div>
+  <div class="slide" style="background-image:url(assets/img/scene_4.jpg)"></div>
+  <div class="slide" style="background-image:url(assets/img/scene_5.jpg)"></div>
+  <div class="slide" style="background-image:url(assets/img/scene_6.jpg)"></div>
+  <div class="slide" style="background-image:url(assets/img/scene_7.jpg)"></div>
+  <div class="slide" style="background-image:url(assets/img/scene_8.jpg)"></div>
+</div>
+<canvas id="rain" aria-hidden="true"></canvas>
+<div id="shade" aria-hidden="true"></div>
+<div id="sweep" aria-hidden="true"></div>
+<div id="grain" aria-hidden="true"></div>
+<div id="frame" aria-hidden="true"><i class="c tl"></i><i class="c tr"></i><i class="c bl"></i><i class="c br"></i></div>
+
+<!-- Bandeau du haut -->
+<header id="top">
+  <div class="brand-mini"><span class="dot"></span><span id="top-name">BLACKOUT RP</span><span class="sep">/</span><span class="muted">SERVEUR OFFICIEL FR · QC</span></div>
+  <button id="music" type="button" title="Couper / remettre la musique">
+    <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    <span id="music-label">MUSIQUE</span>
+    <span id="music-state">ON</span>
+  </button>
+</header>
+
+<!-- Logo + titre -->
+<main id="hero">
+  <div id="logo-wrap">
+    <div class="halo"></div>
+    <svg class="ring" viewBox="0 0 200 200" aria-hidden="true">
+      <circle cx="100" cy="100" r="96" fill="none" stroke="rgba(255,23,61,.18)" stroke-width="1"/>
+      <circle class="arc" cx="100" cy="100" r="96" fill="none" stroke="#ff173d" stroke-width="1.6" stroke-dasharray="90 513" stroke-linecap="round"/>
+    </svg>
+    <img id="logo" src="assets/img/logo.png" alt="BlackOut">
+  </div>
+  <div id="title">
+    <div class="kicker">DARKRP · <span id="kicker-map">RP_GLIFE_SUNSHINE</span></div>
+    <h1><span class="w1">BLACK</span><span class="w2">OUT</span><span class="rp">RP</span></h1>
+    <p id="tagline" data-text="…la ville s'éveille">…la ville s'éveille</p>
+  </div>
+</main>
+
+<!-- Colonne de droite : infos serveur + astuces -->
+<aside id="side">
+  <section class="card" id="card-server">
+    <div class="card-head"><span class="bar"></span>SERVEUR</div>
+    <div id="srv-name" class="srv-name">[FR/QC] Blackout RP - DarkRP [OFFICIEL]</div>
+    <dl class="kv">
+      <div><dt>CARTE</dt><dd id="srv-map">—</dd></div>
+      <div><dt>JOUEURS MAX</dt><dd id="srv-max">—</dd></div>
+      <div><dt>MODE</dt><dd id="srv-mode">DarkRP</dd></div>
+      <div><dt>TOI</dt><dd id="srv-me">—</dd></div>
+    </dl>
+  </section>
+
+  <section class="card" id="card-tips">
+    <div class="card-head"><span class="bar"></span><span>ASTUCE</span><span id="tip-count" class="count">01 / 12</span></div>
+    <div id="tip-cat" class="tip-cat">MÉTIERS</div>
+    <div id="tip-text" class="tip-text"></div>
+    <div class="tip-progress"><i id="tip-bar"></i></div>
+  </section>
+
+  <a class="discord" id="discord" href="https://discord.gg/u5wJM4wP29">
+    <span class="d-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M20.3 4.4A19.6 19.6 0 0 0 15.4 3l-.6 1.3a18 18 0 0 0-5.6 0L8.6 3a19.5 19.5 0 0 0-4.9 1.5C.6 9.1-.3 13.7.1 18.2a19.8 19.8 0 0 0 6 3l1.3-2a12.8 12.8 0 0 1-2-1l.5-.4a14 14 0 0 0 12.2 0l.5.4c-.6.4-1.3.7-2 1l1.3 2a19.7 19.7 0 0 0 6-3c.5-5.2-.9-9.8-3.6-13.8zM8 15.4c-1.2 0-2.2-1.1-2.2-2.4S6.8 10.6 8 10.6s2.2 1.1 2.2 2.4-1 2.4-2.2 2.4zm8 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4z"/></svg></span>
+    <span class="d-txt"><b>REJOINS LE DISCORD</b><span>discord.gg/u5wJM4wP29</span></span>
+  </a>
+</aside>
+
+<!-- Chargement -->
+<footer id="load">
+  <div class="load-row">
+    <div class="load-step">
+      <span id="step-num" class="step-num">ÉTAPE 1 / 5</span>
+      <span id="step-label" class="step-label">Connexion au serveur</span>
+    </div>
+    <div class="load-pct"><span id="pct">0</span><span class="pct-sign">%</span></div>
+  </div>
+
+  <div id="bar">
+    <div class="track"></div>
+    <div class="ticks"><i style="left:8%"></i><i style="left:30%"></i><i style="left:62%"></i><i style="left:84%"></i></div>
+    <div id="fill"><div class="shimmer"></div></div>
+    <div id="head"></div>
+  </div>
+
+  <div class="load-row sub">
+    <div id="detail" class="detail">En attente du serveur…</div>
+    <div id="files" class="files"></div>
+  </div>
+
+  <ol id="steps">
+    <li data-i="0"><span class="n">01</span>Infos du serveur</li>
+    <li data-i="1"><span class="n">02</span>Addons Workshop</li>
+    <li data-i="2"><span class="n">03</span>Téléchargements</li>
+    <li data-i="3"><span class="n">04</span>Fichiers Lua</li>
+    <li data-i="4"><span class="n">05</span>Carte</li>
+  </ol>
+</footer>
+
+<audio id="bgm" loop preload="auto">
+  <source src="assets/audio/blackout_loop.ogg" type="audio/ogg">
+  <source src="assets/audio/blackout_loop.mp3" type="audio/mpeg">
+</audio>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

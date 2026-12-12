@@ -1,0 +1,4363 @@
+{
+"serveur": "BlackOut RP (Hosterfy 0d53065f)",
+"inventaire": "2026-12-12, lecture seule",
+"regle": "contenu materials/models/sound/resource/particles des addons non-Workshop qui appellent resource.AddFile / AddSingleFile",
+"fichiers": [
+{
+"chemin": "materials/atc/atc_logo_big.png",
+"addon": "atc_online_bank",
+"taille": 2701,
+"sha256": "cd6fd14d004feb035faffe56d3d897de423417537317c1779193a69f9bf6a33f"
+},
+{
+"chemin": "materials/atc/atc_logo_small.png",
+"addon": "atc_online_bank",
+"taille": 1060,
+"sha256": "af07990902b6bb065c1e7e6ad41a1481bacc8148e5e09bb7fff90d5a3fa6f10e"
+},
+{
+"chemin": "materials/atc/card.png",
+"addon": "atc_online_bank",
+"taille": 1700,
+"sha256": "53ae50a7e17131bf9b071d9967c7b49119c4e38ec2e08581874150f5a8adc7ff"
+},
+{
+"chemin": "materials/atc/card_black.png",
+"addon": "atc_online_bank",
+"taille": 22799,
+"sha256": "c17b8916acf58adf57694379fb2c2afe8a90e3b299d3d1712c477608f3688931"
+},
+{
+"chemin": "materials/atc/card_gold.png",
+"addon": "atc_online_bank",
+"taille": 34495,
+"sha256": "0262c76b4a023b09b68314b21a3eb8053e6863a8ca00d184654b2ee56dd3b610"
+},
+{
+"chemin": "materials/atc/card_red.png",
+"addon": "atc_online_bank",
+"taille": 33901,
+"sha256": "f2f0de2eab7d95c54abdb757505a50710fbab61f3c63dac0c1a525525738db24"
+},
+{
+"chemin": "materials/atc/deposit.png",
+"addon": "atc_online_bank",
+"taille": 1847,
+"sha256": "c923d7fe8d899789620e64bb40aa098c85745bd44daa8c3a069fff9255cc343b"
+},
+{
+"chemin": "materials/atc/deposits.png",
+"addon": "atc_online_bank",
+"taille": 2229,
+"sha256": "2002273cd39cefb07431ec4eb5c7cc2089940914a43b9ee3ec322b09db09a763"
+},
+{
+"chemin": "materials/atc/history.png",
+"addon": "atc_online_bank",
+"taille": 5409,
+"sha256": "bac5e4179ef08f37a19d09621e67ea3aed2f1b830f4dd6ce8db5b54f769e0f00"
+},
+{
+"chemin": "materials/atc/take_cash.png",
+"addon": "atc_online_bank",
+"taille": 2339,
+"sha256": "04055c4661e974a3cff668abdde1ee091f408172f47da9cf25b6f674f75ae2b5"
+},
+{
+"chemin": "materials/atc/transfer.png",
+"addon": "atc_online_bank",
+"taille": 2844,
+"sha256": "659a3c907a305dc4b588ccda33bfc8d1f26ca970c2f810b1ec5250eefca68703"
+},
+{
+"chemin": "materials/models/atm/defaultmaterial.vmt",
+"addon": "atc_online_bank",
+"taille": 66,
+"sha256": "d3cfaa5b6c4bb6ca26af961216914f7f144df6e939fa088c09914a88ced296dd"
+},
+{
+"chemin": "materials/models/atm/defaultmaterial.vtf",
+"addon": "atc_online_bank",
+"taille": 524496,
+"sha256": "b03e8a83fb14ad71e9d9cb445741a12900d8389673e1b24dba0fc70da9941d17"
+},
+{
+"chemin": "materials/models/craker/back.vmt",
+"addon": "atc_online_bank",
+"taille": 58,
+"sha256": "2c6b593047d4a7a396ebd9bf126ba7299ec47a3864ce14ead9b1e6bc1dd6dc39"
+},
+{
+"chemin": "materials/models/craker/back.vtf",
+"addon": "atc_online_bank",
+"taille": 524432,
+"sha256": "faaaf0635b4296515fcf27558304c462ceb21a9bd3f136ded29612002249d233"
+},
+{
+"chemin": "materials/models/craker/black diode.vmt",
+"addon": "atc_online_bank",
+"taille": 65,
+"sha256": "137753e4a85dfa894ee36e7229152527c8a340115c28b9206e97c389a997fbac"
+},
+{
+"chemin": "materials/models/craker/black diode.vtf",
+"addon": "atc_online_bank",
+"taille": 176,
+"sha256": "ce3b1ec7ba41e7351526335a5e9c4a92e07143866dfa69476f608956bc9b26a1"
+},
+{
+"chemin": "materials/models/craker/black plastic.vmt",
+"addon": "atc_online_bank",
+"taille": 67,
+"sha256": "3c4a316ea612604ba38dd6f125d06278bf2ffb190af6c39a25e89e88ead8a367"
+},
+{
+"chemin": "materials/models/craker/black plastic.vtf",
+"addon": "atc_online_bank",
+"taille": 176,
+"sha256": "ce3b1ec7ba41e7351526335a5e9c4a92e07143866dfa69476f608956bc9b26a1"
+},
+{
+"chemin": "materials/models/craker/chrome.vmt",
+"addon": "atc_online_bank",
+"taille": 60,
+"sha256": "c45b885caa494578b64d24b95fa52024143f903b3ac7a7b2e68e7900a388d357"
+},
+{
+"chemin": "materials/models/craker/chrome.vtf",
+"addon": "atc_online_bank",
+"taille": 104,
+"sha256": "51789fee733aba39781a79d8249d9c04a32b9b41e3e04cd82491bd58fab0ec51"
+},
+{
+"chemin": "materials/models/craker/front.vmt",
+"addon": "atc_online_bank",
+"taille": 59,
+"sha256": "638292637abfacb876897056b12dc368b34ace1011bf7740efe0c5ec5841ae72"
+},
+{
+"chemin": "materials/models/craker/front.vtf",
+"addon": "atc_online_bank",
+"taille": 262288,
+"sha256": "ddaba97437e29f61bc7f45a99f3818c8df49430d99cf5e7614fc6a6e57777901"
+},
+{
+"chemin": "materials/models/craker/gold diode.vmt",
+"addon": "atc_online_bank",
+"taille": 64,
+"sha256": "37d80419c6733c1a42d4492d5e882a11a50ce2e4389104bea82e821c6f984d75"
+},
+{
+"chemin": "materials/models/craker/gold diode.vtf",
+"addon": "atc_online_bank",
+"taille": 1232,
+"sha256": "c8c67d2b3d77f7f64689195d823905ba68d81de53a793a9df6ad97c3670dbba3"
+},
+{
+"chemin": "materials/models/craker/pink diode.vmt",
+"addon": "atc_online_bank",
+"taille": 64,
+"sha256": "568aa04389413b9ecedd8b21fb7f6f9061a4831ec351cadd4bae88952d1fec98"
+},
+{
+"chemin": "materials/models/craker/pink diode.vtf",
+"addon": "atc_online_bank",
+"taille": 720,
+"sha256": "a573bdf3e9da6cfc8bd62d03b834d6d553f5209174d54df3c5615c66c43fe12e"
+},
+{
+"chemin": "materials/models/craker/red diode.vmt",
+"addon": "atc_online_bank",
+"taille": 63,
+"sha256": "a80740297c4ab75ef868cd64ca08730c7eb9f58e1cf0e20f9e787ba7465e1c61"
+},
+{
+"chemin": "materials/models/craker/red diode.vtf",
+"addon": "atc_online_bank",
+"taille": 1232,
+"sha256": "4947746e30838b2789e1f113cefe09dfcf58a25a5aa3ed8d55e55752beb4af20"
+},
+{
+"chemin": "materials/models/craker/side.vmt",
+"addon": "atc_online_bank",
+"taille": 58,
+"sha256": "715b9498041da1b587c12ace4753f525c4019f3a5aef1e0653ecaa18733ccfc0"
+},
+{
+"chemin": "materials/models/craker/side.vtf",
+"addon": "atc_online_bank",
+"taille": 524432,
+"sha256": "faaaf0635b4296515fcf27558304c462ceb21a9bd3f136ded29612002249d233"
+},
+{
+"chemin": "materials/models/terminal/blue.vmt",
+"addon": "atc_online_bank",
+"taille": 60,
+"sha256": "d0e1768e8fc9f3c8bb9daf5e372fbb73269f91e5822e874abd29ff2479eb888e"
+},
+{
+"chemin": "materials/models/terminal/blue.vtf",
+"addon": "atc_online_bank",
+"taille": 720,
+"sha256": "ec8a51c959d385eb8a3a5b8b61fc3ea6db70dec7e74a9d82b5f3067942ff7c3b"
+},
+{
+"chemin": "materials/models/terminal/wire_145028177.vmt",
+"addon": "atc_online_bank",
+"taille": 117,
+"sha256": "9941ee7a63107e3190709171c3bd045b3eb8e091d125c7ee8e18aa0f9961078e"
+},
+{
+"chemin": "materials/models/terminal/wire_145028177.vtf",
+"addon": "atc_online_bank",
+"taille": 4194512,
+"sha256": "3fa4e50e8b2e4edec6bc12c49e5aca4d2aa6341f990aa145373ad14b1edb4363"
+},
+{
+"chemin": "materials/models/terminal/wire_145028177_n.vtf",
+"addon": "atc_online_bank",
+"taille": 2097360,
+"sha256": "edc5782633bb8e3c2f15a3a8ab21ee9264adb6c0950a9833710d698eafe81039"
+},
+{
+"chemin": "models/props/atm.dx80.vtx",
+"addon": "atc_online_bank",
+"taille": 7053,
+"sha256": "75db4a38ccab989e840c9ff791ccde9a2e6fffd97ccd4340f036ed6a74327e16"
+},
+{
+"chemin": "models/props/atm.dx90.vtx",
+"addon": "atc_online_bank",
+"taille": 7053,
+"sha256": "30226667273b436dd2e01091af99df410f3582d282eb7b96d40a428d110b1eff"
+},
+{
+"chemin": "models/props/atm.mdl",
+"addon": "atc_online_bank",
+"taille": 1812,
+"sha256": "a82f80a3eff6259185db9accec7c78ee7d91326f7488f947f9fc3225b442bf23"
+},
+{
+"chemin": "models/props/atm.phy",
+"addon": "atc_online_bank",
+"taille": 2554,
+"sha256": "65a617b984b1a4a30167a2a06dde6cc0e32d084e70c9c4e5eb5371b492c067ac"
+},
+{
+"chemin": "models/props/atm.vvd",
+"addon": "atc_online_bank",
+"taille": 28992,
+"sha256": "0a366883fc206122f4a6dd38bb7ac1e58715e6f8d5a381806f0e682e94f65484"
+},
+{
+"chemin": "models/props/craker.dx80.vtx",
+"addon": "atc_online_bank",
+"taille": 133590,
+"sha256": "ed0942e50a61fc96a186d23125f116c5615f745e866fc8343be18d7fd86535aa"
+},
+{
+"chemin": "models/props/craker.dx90.vtx",
+"addon": "atc_online_bank",
+"taille": 133590,
+"sha256": "dd3fdf866c91f39f7990a29ba3f92140d164aa4c556050c0518a909221af8d4f"
+},
+{
+"chemin": "models/props/craker.mdl",
+"addon": "atc_online_bank",
+"taille": 3464,
+"sha256": "3ca120030030db9644b8ed6ca82a7e01a8f1a076e0b35b8b49199df8d640561d"
+},
+{
+"chemin": "models/props/craker.phy",
+"addon": "atc_online_bank",
+"taille": 691,
+"sha256": "86cd97d6f856a9a1b8595ea8a418519a68cf48b074394cc68e4c72f46bb5225e"
+},
+{
+"chemin": "models/props/craker.vvd",
+"addon": "atc_online_bank",
+"taille": 604992,
+"sha256": "dd69d59465f8f1730c094bee8d755e7c0d355a3cc5a1e6785aa9423ee5df9be3"
+},
+{
+"chemin": "models/props/terminal.dx80.vtx",
+"addon": "atc_online_bank",
+"taille": 414717,
+"sha256": "478a278d8d77b88d7895a09f72128638419cb2b47a3469be5a6cb92c90e70971"
+},
+{
+"chemin": "models/props/terminal.dx90.vtx",
+"addon": "atc_online_bank",
+"taille": 414717,
+"sha256": "3d6f796eb4a11621d62c525221bfa6025f2c85809f82508272a24ba5778a8b09"
+},
+{
+"chemin": "models/props/terminal.mdl",
+"addon": "atc_online_bank",
+"taille": 2008,
+"sha256": "b7155bc2d16811651ab8ab928ccfeb00a7de320857b726a3645c8fded9efdf7a"
+},
+{
+"chemin": "models/props/terminal.phy",
+"addon": "atc_online_bank",
+"taille": 695,
+"sha256": "bc24dc8e071a7605711ae57baf3304a4722bfae8b7d0f29ee05a10bafec7ca5b"
+},
+{
+"chemin": "models/props/terminal.vvd",
+"addon": "atc_online_bank",
+"taille": 1307392,
+"sha256": "e990f312a095fc4de5e8e2c403c08eb43d490814362fa1a5fe220220980b5d99"
+},
+{
+"chemin": "resource/fonts/inter-bold.ttf",
+"addon": "atc_online_bank",
+"taille": 420428,
+"sha256": "288316099b1e0a47a4716d159098005eef7c0066921f34e3200393dbdb01947f"
+},
+{
+"chemin": "resource/fonts/inter-regular.ttf",
+"addon": "atc_online_bank",
+"taille": 411640,
+"sha256": "40d692fce188e4471e2b3cba937be967878f631ad3ebbbdcd587687c7ebe0c82"
+},
+{
+"chemin": "resource/fonts/inter-semibold.ttf",
+"addon": "atc_online_bank",
+"taille": 419744,
+"sha256": "78a843fade9d4612a5567302fb595b56976eb5fcebf4fea5a5912d638bafcde3"
+},
+{
+"chemin": "resource/fonts/montserratregular.ttf",
+"addon": "atc_online_bank",
+"taille": 245708,
+"sha256": "077cdab15161232a9ba7124d2ddd7a9425145750788e9a966c156cc66274f525"
+},
+{
+"chemin": "sound/atc/atmrepaired.wav",
+"addon": "atc_online_bank",
+"taille": 186668,
+"sha256": "a2580da1931db2c3ddb443040644356b2a9a1369aebc4518129407937d07f52f"
+},
+{
+"chemin": "sound/atc/click.wav",
+"addon": "atc_online_bank",
+"taille": 4278,
+"sha256": "f41e3518f5549148f0fd4a3e947d982c066ca6d5093dd85c863ab0e9083f4eed"
+},
+{
+"chemin": "sound/atc/close.wav",
+"addon": "atc_online_bank",
+"taille": 108332,
+"sha256": "e8ceaca9fd590df733807913636f8fb1de8665d475f7e9f046c0ee0e639441fd"
+},
+{
+"chemin": "sound/atc/error.wav",
+"addon": "atc_online_bank",
+"taille": 108332,
+"sha256": "31de658b034207b5728b38c025b2a285739209074e42dbdc6a8cf96d8af37be4"
+},
+{
+"chemin": "sound/atc/hackalarm.wav",
+"addon": "atc_online_bank",
+"taille": 539828,
+"sha256": "edcab72904cbeb5f7f96c007916dcc45cc8fe8cbf8276dabb7447b5ffae686f5"
+},
+{
+"chemin": "sound/atc/hackcorrect.wav",
+"addon": "atc_online_bank",
+"taille": 73772,
+"sha256": "cc35478e647fc5467c7ff67d1e6326e53646ce419f6276a66d4b925a93daf456"
+},
+{
+"chemin": "sound/atc/hackfail.wav",
+"addon": "atc_online_bank",
+"taille": 175148,
+"sha256": "24860d0892593a5d3ae88a9d72b84d4872b4885485e8734ef90fc9a1d5b2eb07"
+},
+{
+"chemin": "sound/atc/hacksuccess.wav",
+"addon": "atc_online_bank",
+"taille": 142892,
+"sha256": "3ea2264bcb786ca1fc1c5731d175da0efa3a6ac0f6c50f58b453d33448ef9efe"
+},
+{
+"chemin": "sound/atc/hackwrong.wav",
+"addon": "atc_online_bank",
+"taille": 20780,
+"sha256": "369ce551b3f4ae2b79b38469486962a53b5a624befc6a4add9a834fdda7cf4bc"
+},
+{
+"chemin": "sound/atc/payment.wav",
+"addon": "atc_online_bank",
+"taille": 246572,
+"sha256": "e6306c9f5cc6ce2dcc90303bfdea86daa01c65947b8a0c47d56188518fcc64ff"
+},
+{
+"chemin": "sound/atc/policealert.wav",
+"addon": "atc_online_bank",
+"taille": 354860,
+"sha256": "6491b697faa66403be10bb9be794b187285401c61b131d8fa0fab3f054a8e8f1"
+},
+{
+"chemin": "sound/atc/success.wav",
+"addon": "atc_online_bank",
+"taille": 95300,
+"sha256": "d6179a48bc79408d5d39e497fe9c5d188360fae6ea7fce732f8d068b60bdbe1c"
+},
+{
+"chemin": "sound/atc/use.wav",
+"addon": "atc_online_bank",
+"taille": 135980,
+"sha256": "b75778307a8532ae95dc2261f8deef28760d848b4fb1d61519432e33530a70f5"
+},
+{
+"chemin": "materials/atlaschat/check.png",
+"addon": "atlaschat",
+"taille": 18852,
+"sha256": "3e15e5deb46393cdb1d24a89c31b5d035e499aec6b39717fe539930116a9a7a8"
+},
+{
+"chemin": "materials/atlaschat/cross.png",
+"addon": "atlaschat",
+"taille": 21416,
+"sha256": "1c9485bbe80c8a45c55e70784faa62e4f2276ef88fc2612e00fb480038f8742a"
+},
+{
+"chemin": "materials/atlaschat/emotes.png",
+"addon": "atlaschat",
+"taille": 18852,
+"sha256": "5486bf01edf711b8e7caab7df2f477dfb701bd7548b91acc46451f0341cb4a48"
+},
+{
+"chemin": "materials/atlaschat/emoticons/gaben.png",
+"addon": "atlaschat",
+"taille": 10131,
+"sha256": "67784b41bf8ece7ec8b1f6a0024c21be7535d95af0fffd30c2fa58d63baa77c9"
+},
+{
+"chemin": "materials/atlaschat/emoticons/garry.png",
+"addon": "atlaschat",
+"taille": 6708,
+"sha256": "90935911d8c7967852454e78c75b16164815e2849d841926cc1f0b2762083b76"
+},
+{
+"chemin": "materials/atlaschat/emoticons/overrustle.png",
+"addon": "atlaschat",
+"taille": 3077,
+"sha256": "79e45f1da2aa3f72c57c18c27f75997ef3209cdf08fe2e0eba242ec8f0bb3952"
+},
+{
+"chemin": "materials/atlaschat/plus.png",
+"addon": "atlaschat",
+"taille": 18852,
+"sha256": "e7a58a19d75ddf844b451a242488efc8f86eb1f3ee302ba37a24ea64c8840f15"
+},
+{
+"chemin": "materials/atlaschat/settings.png",
+"addon": "atlaschat",
+"taille": 18840,
+"sha256": "338f42f1e52b6cc59576b52339aa71d9fddc416a3cd8bbe2810c5627b4f21f3b"
+},
+{
+"chemin": "materials/atlaschat/users.png",
+"addon": "atlaschat",
+"taille": 18852,
+"sha256": "e779d0a8ec678c1174ed87825deefdc38854f4b630885d6f68f60ae57c1ee64f"
+},
+{
+"chemin": "resource/fonts/opensans_bold.ttf",
+"addon": "atlaschat",
+"taille": 224592,
+"sha256": "5894a3649b213cf5b2d673b6e7a871815fd1d120fa68a463592f27db14eae323"
+},
+{
+"chemin": "resource/fonts/opensans_bolditalic.ttf",
+"addon": "atlaschat",
+"taille": 213292,
+"sha256": "3ca680f2444cc9e50447d057c006464566e92f2e77b0b6e26491e5bd757ed4e7"
+},
+{
+"chemin": "resource/fonts/opensans_extrabold.ttf",
+"addon": "atlaschat",
+"taille": 222584,
+"sha256": "0fcbdb5cbeea00ae532352c7c94a7d288ebc911ba85f4d595012032dcab64ba8"
+},
+{
+"chemin": "resource/fonts/opensans_extrabolditalic.ttf",
+"addon": "atlaschat",
+"taille": 213420,
+"sha256": "0eeca981116621a96a484ecc58fbfcdc78fda0065fd21fd13707b63bf8a9912c"
+},
+{
+"chemin": "resource/fonts/opensans_italic.ttf",
+"addon": "atlaschat",
+"taille": 212896,
+"sha256": "a54dc8488f8193bf30c3820cf6f261f911f9d328d699e1a1b8042641554cec70"
+},
+{
+"chemin": "resource/fonts/opensans_light.ttf",
+"addon": "atlaschat",
+"taille": 222412,
+"sha256": "cf5f5184c1441a1660aa52526328e9d5c2793e77b6d8d3a3ad654bdb07ab8424"
+},
+{
+"chemin": "resource/fonts/opensans_lightitalic.ttf",
+"addon": "atlaschat",
+"taille": 213128,
+"sha256": "4482d18b30c4534b5481d594b7c0bc7a9913a7c4c261985e452010a89ab755fc"
+},
+{
+"chemin": "resource/fonts/opensans_regular.ttf",
+"addon": "atlaschat",
+"taille": 217360,
+"sha256": "e64e508b2aa2880f907e470c4550980ec4c0694d103a43f36150ac3f93189bee"
+},
+{
+"chemin": "resource/fonts/opensans_semibold.ttf",
+"addon": "atlaschat",
+"taille": 221328,
+"sha256": "aa3b0ef53db12e3d45094030cac0e69d384e44cc5978643dd4390041cad546e2"
+},
+{
+"chemin": "resource/fonts/opensans_semiboldItalic.ttf",
+"addon": "atlaschat",
+"taille": 212820,
+"sha256": "30536248e59274548d51245662f9deec7fb52946faba33aade28c41473bdd39b"
+},
+{
+"chemin": "materials/vgui/aw3_active_warnings.png",
+"addon": "awarn3",
+"taille": 11433,
+"sha256": "290f900b5b46387b6a52278d169c4e7159fcc4e3db66a540612f4f0acabdba06"
+},
+{
+"chemin": "materials/vgui/aw3_close.png",
+"addon": "awarn3",
+"taille": 12484,
+"sha256": "54f27c92a808f17e1176ec62b0053f4fd4a989260e74b6834c9dfb6d24da2caa"
+},
+{
+"chemin": "materials/vgui/aw3_notes.png",
+"addon": "awarn3",
+"taille": 13989,
+"sha256": "deec75dbf1307fdd275c721a80f6b675ce2d1fae4ea4ed4bf829cc3b60210c70"
+},
+{
+"chemin": "materials/vgui/aw3_options.png",
+"addon": "awarn3",
+"taille": 12007,
+"sha256": "0f52ef469b4bb98d88b2188ccfbf8b7d76551e0f7062d2430618b3d17e8ff961"
+},
+{
+"chemin": "materials/vgui/aw3_punishment_options.png",
+"addon": "awarn3",
+"taille": 10040,
+"sha256": "e8bd14989eca89aba2a368bd090d4dee7c51627e6eb3d6088003ea09f38aab4c"
+},
+{
+"chemin": "materials/vgui/aw3_server_options.png",
+"addon": "awarn3",
+"taille": 14922,
+"sha256": "59f1dc0523a088dae52fcf292cee855ffcaac654d7743c2ab1ad62b58b4cddb6"
+},
+{
+"chemin": "materials/vgui/aw3_user_options.png",
+"addon": "awarn3",
+"taille": 13005,
+"sha256": "b72f3c616f40434e36a536165be73de441c1e719f37b0cb729ffaaa39e1db8e3"
+},
+{
+"chemin": "materials/vgui/aw3_x.png",
+"addon": "awarn3",
+"taille": 8599,
+"sha256": "97907e6036399ba398773e8bcfdd8e1499c8437af7434da9bd737193d3681982"
+},
+{
+"chemin": "materials/vgui/awarn3_boldx.png",
+"addon": "awarn3",
+"taille": 10150,
+"sha256": "a6422bc51467a865d187232adc7f7fbc96a360f200dea39eac2c3b7b49134d6f"
+},
+{
+"chemin": "materials/vgui/awarn3_delete.png",
+"addon": "awarn3",
+"taille": 7887,
+"sha256": "c7c4c1c11d1065bc26779b3599bd633c8c8dd7381480e51a0278fad4015c8a4b"
+},
+{
+"chemin": "materials/vgui/awarn3_logo.png",
+"addon": "awarn3",
+"taille": 4116,
+"sha256": "fdb458266dedb7c8fe48abebaf8bf6915ea1c9260594b326aa8cd46a3b9d4b31"
+},
+{
+"chemin": "materials/vgui/awarn3_logo2.png",
+"addon": "awarn3",
+"taille": 3823,
+"sha256": "6eb23fbe91c8b46314622d24e83d3a99a230ebb9f05ab12161ebb38ec4190a11"
+},
+{
+"chemin": "materials/vgui/awarn3_minus.png",
+"addon": "awarn3",
+"taille": 387,
+"sha256": "a4bb7a0dc7df83a7358ccb0b8442f62c011d1683f84373009322967de1e94a1d"
+},
+{
+"chemin": "materials/vgui/awarn3_options.png",
+"addon": "awarn3",
+"taille": 610,
+"sha256": "f98a360fa8d2785eca149484d6ed09ae8256f6991687125631eb736ddd10d7a5"
+},
+{
+"chemin": "materials/vgui/awarn3_playerwarnings.png",
+"addon": "awarn3",
+"taille": 1493,
+"sha256": "a72412fc2949e778d8b9265873e69844e501786ca553cceb25c2d4c9208c19bc"
+},
+{
+"chemin": "materials/vgui/awarn3_search.png",
+"addon": "awarn3",
+"taille": 1364,
+"sha256": "33b1130c2b9d9326056c395570ed67dbb17b9b2101eaef9750e6e482485685c9"
+},
+{
+"chemin": "materials/vgui/awlogo.png",
+"addon": "awarn3",
+"taille": 10696,
+"sha256": "3d2cf4a24b5e38cf17d7a762cbac3b078be1ce446003efc98878a53db5f0793a"
+},
+{
+"chemin": "materials/blackout/atm/acier.png",
+"addon": "blackout_atm",
+"taille": 298767,
+"sha256": "636f6e13f3ba34f7fdb91449bd2f165118f381f473527a2c9b165c217ef0ace1"
+},
+{
+"chemin": "materials/blackout/atm/atlas.png",
+"addon": "blackout_atm",
+"taille": 55923,
+"sha256": "47b2add3d22e4bcec3ef71e266d43d8ef5ba2c10efaab31fff74a23a7407c28a"
+},
+{
+"chemin": "materials/blackout/atm/caoutchouc.png",
+"addon": "blackout_atm",
+"taille": 215750,
+"sha256": "3fe744155555b9ae82ce2ecf35c976dac66f5410f9719c99cf637c8f5b7d4e46"
+},
+{
+"chemin": "materials/blackout/atm/ombre.png",
+"addon": "blackout_atm",
+"taille": 11958,
+"sha256": "4d128cfe2169a9b79e3a969343735445adf53d70bd922e8b1b245d3560e82886"
+},
+{
+"chemin": "materials/blackout/atm/peinture.png",
+"addon": "blackout_atm",
+"taille": 211520,
+"sha256": "ab02786e7e774c086bae4f4f378e08bc84c24c16e355a8bfaa285ea6bafe6bb2"
+},
+{
+"chemin": "materials/blackout/hud/alert.png",
+"addon": "blackout_hud",
+"taille": 1022,
+"sha256": "5fd2ff9a55300df1977dd20a64561133fda3e8ff0554f26e94eb9e7d8291f44f"
+},
+{
+"chemin": "materials/blackout/hud/badges.png",
+"addon": "blackout_hud",
+"taille": 419319,
+"sha256": "1ef995b7cf35b39c0def70505bc688463f42f98264b0d458d3a5e342708a93c0"
+},
+{
+"chemin": "materials/blackout/hud/book.png",
+"addon": "blackout_hud",
+"taille": 305,
+"sha256": "0684ad296fe6da504f698d070e21d7fc323d6e76a00cd3e39407e44db21f1985"
+},
+{
+"chemin": "materials/blackout/hud/chat.png",
+"addon": "blackout_hud",
+"taille": 427,
+"sha256": "abb58f34e74ef9e1fba080d17867adab4b91637a5c5f29ff09cc8a383aafbcae"
+},
+{
+"chemin": "materials/blackout/hud/check.png",
+"addon": "blackout_hud",
+"taille": 898,
+"sha256": "cada19d158b3ad48e29ae5f85cf452fd812841709b8a7fd044b8a4f642e74de5"
+},
+{
+"chemin": "materials/blackout/hud/close.png",
+"addon": "blackout_hud",
+"taille": 571,
+"sha256": "9ab51c8a1b991c519de938827322e1f309033d2325a57e07236c73bbff9abbba"
+},
+{
+"chemin": "materials/blackout/hud/corner.png",
+"addon": "blackout_hud",
+"taille": 353,
+"sha256": "022559a71f18617e467fa12b74b7613d83f50c15ca506e53185d0f41e021c077"
+},
+{
+"chemin": "materials/blackout/hud/dot.png",
+"addon": "blackout_hud",
+"taille": 281,
+"sha256": "2f82c7d6a57b250950248fc88cbc316dcff2e45527b6edf81ba0a46fd1a1a8a9"
+},
+{
+"chemin": "materials/blackout/hud/food.png",
+"addon": "blackout_hud",
+"taille": 602,
+"sha256": "044d0dff7dbed98738865ebae8b18aac0655d634099d06bba19ba6458d1a46ce"
+},
+{
+"chemin": "materials/blackout/hud/fuel.png",
+"addon": "blackout_hud",
+"taille": 990,
+"sha256": "dc5d071fdde0d1c7f7c51e899da89765933be2eed3e3565042b2d34deeef6f4f"
+},
+{
+"chemin": "materials/blackout/hud/glow.png",
+"addon": "blackout_hud",
+"taille": 14467,
+"sha256": "56998a890e18fb79d232d7f10f8692bd23c8a1df8b762d1d378f13b48e02d09b"
+},
+{
+"chemin": "materials/blackout/hud/heart.png",
+"addon": "blackout_hud",
+"taille": 896,
+"sha256": "ddfb60c0a4a29f3998cfcef812139dbcad1ea4c0fc6dfb4845d2c34165042a78"
+},
+{
+"chemin": "materials/blackout/hud/info.png",
+"addon": "blackout_hud",
+"taille": 585,
+"sha256": "06ec01cdd0771352bec3e89a9d51bb2e087cf04c034bef7394e089035d40bd79"
+},
+{
+"chemin": "materials/blackout/hud/loud.png",
+"addon": "blackout_hud",
+"taille": 1150,
+"sha256": "ecae8f139981e12ed6045297ce71cb55fcbcebd52e88cf410d8be4527cc05508"
+},
+{
+"chemin": "materials/blackout/hud/medic.png",
+"addon": "blackout_hud",
+"taille": 354,
+"sha256": "f5c429a0b663a5ff07f891e475aad439c1e431ffc981f6ae7556d1f0b0aa61b2"
+},
+{
+"chemin": "materials/blackout/hud/mic.png",
+"addon": "blackout_hud",
+"taille": 669,
+"sha256": "5c975385ff070d1ec63dff471696d3d03191be068b4e21904d711d0d50aa2c9f"
+},
+{
+"chemin": "materials/blackout/hud/money.png",
+"addon": "blackout_hud",
+"taille": 593,
+"sha256": "9245d8f2ef39400c9a5606426e6b27cceddd3396c1d96a2e0a9df1b0a5ae8de9"
+},
+{
+"chemin": "materials/blackout/hud/pass_elite.png",
+"addon": "blackout_hud",
+"taille": 7874,
+"sha256": "68260f5c8c1d6f27cc34a232b08e37f6b9df907acada7f6b98a3e49c9272d3b8"
+},
+{
+"chemin": "materials/blackout/hud/pass_veteran.png",
+"addon": "blackout_hud",
+"taille": 8459,
+"sha256": "00ec129751c7c562d67740caf9e7ffd236863ae52583eb4f694522ef0ea72ec3"
+},
+{
+"chemin": "materials/blackout/hud/radio_off.png",
+"addon": "blackout_hud",
+"taille": 24947,
+"sha256": "626bd4d45f690f37c01f441c0af6d8d9b7dc5fc4571d8e19459e93325aff2884"
+},
+{
+"chemin": "materials/blackout/hud/radio_on.png",
+"addon": "blackout_hud",
+"taille": 49505,
+"sha256": "6fccae1ad93e9e2b900d1dcca6797b3a8c2e4a8abc063707eb0ad1556a760a69"
+},
+{
+"chemin": "materials/blackout/hud/rays.png",
+"addon": "blackout_hud",
+"taille": 19972,
+"sha256": "133f969d4e3e2e0963d1bb6400603383beb8276441608c912152e694d03056e0"
+},
+{
+"chemin": "materials/blackout/hud/shield.png",
+"addon": "blackout_hud",
+"taille": 876,
+"sha256": "4052e5fb0d54385a60e57d121300f5d45ee3c91840cb04a610de8c3ac379b24c"
+},
+{
+"chemin": "materials/blackout/hud/siren.png",
+"addon": "blackout_hud",
+"taille": 761,
+"sha256": "15beb1719c6338d10d6b4e2d5a2cc5e7c0367ce017bfac03bd55b3fedbbf0635"
+},
+{
+"chemin": "materials/blackout/hud/trash.png",
+"addon": "blackout_hud",
+"taille": 478,
+"sha256": "1a801ccef1b773bf9f3d53e31cab4c9ce964eeb831806466f9c977b3f60d8700"
+},
+{
+"chemin": "materials/blackout/hud/vignette.png",
+"addon": "blackout_hud",
+"taille": 7679,
+"sha256": "93ff38ed91ce3471d6c67144e4316987062bd32dc8ef8e8444aa37e8bfb60399"
+},
+{
+"chemin": "resource/fonts/blackoutdisplay.ttf",
+"addon": "blackout_hud",
+"taille": 41712,
+"sha256": "0b55af27233392591105991372518d147cfc5ee81467f0b7ecd9b81b6f7070c1"
+},
+{
+"chemin": "resource/fonts/blackoutlabel.ttf",
+"addon": "blackout_hud",
+"taille": 41708,
+"sha256": "cd52745d6d9f5421958a77f9b9ac7f0954b41f1c4d30313cb7ea71401c2f41c3"
+},
+{
+"chemin": "resource/fonts/blackouttext.ttf",
+"addon": "blackout_hud",
+"taille": 68884,
+"sha256": "b2c3ec66223a29da124511ace431f6c07e2f7658bb4b47d50e6c8f9e1a03e82e"
+},
+{
+"chemin": "resource/fonts/blackouttextstrong.ttf",
+"addon": "blackout_hud",
+"taille": 72724,
+"sha256": "bf0aa7bd771d98641b4abd5d4d4303b7684321cd82f2447aa13edbf3803e04e6"
+},
+{
+"chemin": "materials/blackout/jobs/alert.png",
+"addon": "blackout_jobs",
+"taille": 1522,
+"sha256": "96bc91d6b1d9acebfc7ff1b7762ecdc5d55eeaeead4ce64e5b4d50b1a21b084c"
+},
+{
+"chemin": "materials/blackout/jobs/book.png",
+"addon": "blackout_jobs",
+"taille": 1318,
+"sha256": "22736ca92511760f722bebd5da29c8288dac3417c2c3b7c487cea36987d3c965"
+},
+{
+"chemin": "materials/blackout/jobs/check.png",
+"addon": "blackout_jobs",
+"taille": 610,
+"sha256": "105ab311293e1b44ed2e5fffdc19c4468a62b71b2afb0bf6140ea9a7a7431f4c"
+},
+{
+"chemin": "materials/blackout/jobs/clock.png",
+"addon": "blackout_jobs",
+"taille": 2242,
+"sha256": "eb1a511066d4c61edbdd3ecc324cf646b6b84610ab0ddc9b0e96c1233387352b"
+},
+{
+"chemin": "materials/blackout/jobs/close.png",
+"addon": "blackout_jobs",
+"taille": 603,
+"sha256": "c62f2b3e0e61096c7cfbada160ce8befcd2603dc8ac5e2aaa345c04edd61c422"
+},
+{
+"chemin": "materials/blackout/jobs/corner.png",
+"addon": "blackout_jobs",
+"taille": 353,
+"sha256": "022559a71f18617e467fa12b74b7613d83f50c15ca506e53185d0f41e021c077"
+},
+{
+"chemin": "materials/blackout/jobs/f4_agent-de-la-ville.png",
+"addon": "blackout_jobs",
+"taille": 64972,
+"sha256": "03461330bab49faa4acec0de8a032e47338094a64bda7554e2b87bb15801d165"
+},
+{
+"chemin": "materials/blackout/jobs/f4_avocat.png",
+"addon": "blackout_jobs",
+"taille": 65085,
+"sha256": "7a5e805fd1b8fe73c2aaaa02c1dd8ca6a567565d35da15407626489c0ca15cf1"
+},
+{
+"chemin": "materials/blackout/jobs/f4_banquier.png",
+"addon": "blackout_jobs",
+"taille": 61751,
+"sha256": "7fb135df6a17aa1ce569f65f495ffa69297fc0d79dff637aaf2af4d8ed17a023"
+},
+{
+"chemin": "materials/blackout/jobs/f4_braqueur-de-concession.png",
+"addon": "blackout_jobs",
+"taille": 85843,
+"sha256": "610b1deeb79a410a8efe8e57dce13c8aa751acb19d62b6c108ad340d262389a8"
+},
+{
+"chemin": "materials/blackout/jobs/f4_braqueur.png",
+"addon": "blackout_jobs",
+"taille": 79681,
+"sha256": "fd05b605df77bf10199dbfce0c6a10ddda7939a26c444338475dcc6dcd70a781"
+},
+{
+"chemin": "materials/blackout/jobs/f4_chef-des-gangsters.png",
+"addon": "blackout_jobs",
+"taille": 88224,
+"sha256": "7399b93f4ef7933bffe9650a3ccb9f95f60794a40fa5eb6b61f9d80756968111"
+},
+{
+"chemin": "materials/blackout/jobs/f4_chef-des-yakuza.png",
+"addon": "blackout_jobs",
+"taille": 75053,
+"sha256": "740a4c884760279743ac227b738a76024d4a86a3e37e0285fb578ebee66ca080"
+},
+{
+"chemin": "materials/blackout/jobs/f4_citoyen.png",
+"addon": "blackout_jobs",
+"taille": 72548,
+"sha256": "4b4c7d5024ec1ea70f85292cfeb44e4d32ece39c89ff5e17fc9c5357608229d1"
+},
+{
+"chemin": "materials/blackout/jobs/f4_convoyeur-de-fonds.png",
+"addon": "blackout_jobs",
+"taille": 66773,
+"sha256": "137516f626f25f2461c18f72c28cb46b2cb8c31f2625019251ac88f4fcb9057a"
+},
+{
+"chemin": "materials/blackout/jobs/f4_depanneur.png",
+"addon": "blackout_jobs",
+"taille": 67780,
+"sha256": "1f137999453b7b358b1386718e50ebb2ec7de4644ffd81e2ba9c5984a033c72e"
+},
+{
+"chemin": "materials/blackout/jobs/f4_eboueur.png",
+"addon": "blackout_jobs",
+"taille": 68287,
+"sha256": "43e6e0465bfd2e628e06b67c33363d531b9724bf02d34ef2605daa287937c56c"
+},
+{
+"chemin": "materials/blackout/jobs/f4_fabricant-de-meth.png",
+"addon": "blackout_jobs",
+"taille": 64876,
+"sha256": "d59bedbaa0e86e5b951c10075e2ce544f767dfb8bae880dd2c60a1d86af96fc4"
+},
+{
+"chemin": "materials/blackout/jobs/f4_fabricant-de-weed.png",
+"addon": "blackout_jobs",
+"taille": 73895,
+"sha256": "18e339acff40d9dac7a659c75503f633ebc177e331ec1bbc6ad5c613f15acec2"
+},
+{
+"chemin": "materials/blackout/jobs/f4_gangster.png",
+"addon": "blackout_jobs",
+"taille": 71493,
+"sha256": "1a7a216a314bf8d2a79439ef97e34a2fbeade770114fcb9d78c19fc08f052615"
+},
+{
+"chemin": "materials/blackout/jobs/f4_garde-du-corps.png",
+"addon": "blackout_jobs",
+"taille": 67472,
+"sha256": "eb75826ef9a3558a7a17a314540dc48da3c7e971b56d02b33a2fee5832de234d"
+},
+{
+"chemin": "materials/blackout/jobs/f4_garde-du-maire.png",
+"addon": "blackout_jobs",
+"taille": 60963,
+"sha256": "8912b019f1731f4194e614848a8aee2c5efef390743d08ad25fb12b950ed9552"
+},
+{
+"chemin": "materials/blackout/jobs/f4_kidnappeur.png",
+"addon": "blackout_jobs",
+"taille": 95224,
+"sha256": "4cab7e1793ad92798264e4adff80dfdc89abd5493b84a502b4fc24e45300e6e6"
+},
+{
+"chemin": "materials/blackout/jobs/f4_mafieux.png",
+"addon": "blackout_jobs",
+"taille": 67725,
+"sha256": "6de6929e18213cd765ebdf51e26570f6d39e2037825c3d69bf5cf795b1a5524e"
+},
+{
+"chemin": "materials/blackout/jobs/f4_maire.png",
+"addon": "blackout_jobs",
+"taille": 65402,
+"sha256": "551927d7e674188c3284b2564c7513aea07364ce9d5dea33254a7be8661578d0"
+},
+{
+"chemin": "materials/blackout/jobs/f4_mineur.png",
+"addon": "blackout_jobs",
+"taille": 74262,
+"sha256": "fa0c435030721939110206535cfddbcc863466f7f0b671f23d541f24f7e17d6d"
+},
+{
+"chemin": "materials/blackout/jobs/f4_parrain-de-la-mafia.png",
+"addon": "blackout_jobs",
+"taille": 88401,
+"sha256": "50bb97006086c4a646c9031918c8d06791d97a213d17fa34411fb748778cac7d"
+},
+{
+"chemin": "materials/blackout/jobs/f4_pass_elite.png",
+"addon": "blackout_jobs",
+"taille": 21894,
+"sha256": "ae52857a8b7a9955e349f59a6464cd5f8fb5ac95b1032ca0509d53b4ade2419f"
+},
+{
+"chemin": "materials/blackout/jobs/f4_pass_veteran.png",
+"addon": "blackout_jobs",
+"taille": 24257,
+"sha256": "fc93d0c9275838ddb8a3568a76b4f5078e192f7299a1367c7f990f16c85fa31a"
+},
+{
+"chemin": "materials/blackout/jobs/f4_restaurateur.png",
+"addon": "blackout_jobs",
+"taille": 65418,
+"sha256": "44d3349850e024a630fc90b305c228a12b377e66f14b4d45ca637bfc39419188"
+},
+{
+"chemin": "materials/blackout/jobs/f4_staff.png",
+"addon": "blackout_jobs",
+"taille": 80386,
+"sha256": "f8f7e1e2abed0791926065c673f4361ae2d85656182b4b8f3dafe7ac436cc960"
+},
+{
+"chemin": "materials/blackout/jobs/f4_vendeur-d-armes.png",
+"addon": "blackout_jobs",
+"taille": 77454,
+"sha256": "02193c2c17a7c4e7c952238f4723c6773098aa4447128e01ba780836de500de4"
+},
+{
+"chemin": "materials/blackout/jobs/f4_yakuza.png",
+"addon": "blackout_jobs",
+"taille": 67286,
+"sha256": "63212e5b8890019dcf478b64d2ea25c2a83473120793d14b4f7f6a219dc11591"
+},
+{
+"chemin": "materials/blackout/jobs/gem.png",
+"addon": "blackout_jobs",
+"taille": 2163,
+"sha256": "8b1bc42ee1280fde0983c3095b7acc54262df8e55d1edd36ab032c9a960d829b"
+},
+{
+"chemin": "materials/blackout/jobs/globe.png",
+"addon": "blackout_jobs",
+"taille": 2583,
+"sha256": "e1a7547030033c37426cb132e8fed5ea059200269ae0bc4ba9d9b54c245acdee"
+},
+{
+"chemin": "materials/blackout/jobs/group.png",
+"addon": "blackout_jobs",
+"taille": 2346,
+"sha256": "88eb75820b50410d59f483c3623c44a927d43c85fc9a136bca4bf4de412062c5"
+},
+{
+"chemin": "materials/blackout/jobs/info.png",
+"addon": "blackout_jobs",
+"taille": 2045,
+"sha256": "5f3c1af2e289645c0e139957c98db70cdec8359a4c0f39f07197c36c75ee3723"
+},
+{
+"chemin": "materials/blackout/jobs/job.png",
+"addon": "blackout_jobs",
+"taille": 939,
+"sha256": "1469a84f65c9001096bd36588e4ac9f5eb64327d54eb39bb16af6c99cf85b99f"
+},
+{
+"chemin": "materials/blackout/jobs/job_agent_ville.png",
+"addon": "blackout_jobs",
+"taille": 34349,
+"sha256": "7ba7a65d895f6cf750e3ec6ca3537b95b8ec3abb47a41c200296a2a744aa91e3"
+},
+{
+"chemin": "materials/blackout/jobs/job_agriculteur.png",
+"addon": "blackout_jobs",
+"taille": 53629,
+"sha256": "1e7ba0dc7dcedee4a7f4ea4ddf55256bc750616a9e6b8f8a258d3d0dd4edad4c"
+},
+{
+"chemin": "materials/blackout/jobs/job_armurier.png",
+"addon": "blackout_jobs",
+"taille": 13170,
+"sha256": "e89ac0fb3c2282b9ced3971ad0f71436209587aa03cfc075bf0aef43ba659af2"
+},
+{
+"chemin": "materials/blackout/jobs/job_avocat.png",
+"addon": "blackout_jobs",
+"taille": 20999,
+"sha256": "19021839f1ee9bc4b33b93fd09cb391ee363a734c4574e42139423fca395ab77"
+},
+{
+"chemin": "materials/blackout/jobs/job_banquier.png",
+"addon": "blackout_jobs",
+"taille": 24848,
+"sha256": "180d31738d8753702509598b83c4e5b00e82a02405d29390d7df53204c1f4488"
+},
+{
+"chemin": "materials/blackout/jobs/job_braqueur.png",
+"addon": "blackout_jobs",
+"taille": 29694,
+"sha256": "272b0c9adcd75541306263e7773f5afef8ba3dbe0ef0cdf76bd7df596685afb2"
+},
+{
+"chemin": "materials/blackout/jobs/job_braqueur_concession.png",
+"addon": "blackout_jobs",
+"taille": 33094,
+"sha256": "a8505006b82141fdf001baf01fec3ddc9d58955d977a8afa7e4b9ad92ce18d39"
+},
+{
+"chemin": "materials/blackout/jobs/job_chasseur.png",
+"addon": "blackout_jobs",
+"taille": 29833,
+"sha256": "44fd7dfdeb175369d2069114bd67651917b9a791f32f16fc0cce8c326be22c93"
+},
+{
+"chemin": "materials/blackout/jobs/job_chef_gang.png",
+"addon": "blackout_jobs",
+"taille": 27919,
+"sha256": "3860e6b32716b0d56a3bbbda18f8b9d5a0ea08f0b875888d107ce6169aca73a2"
+},
+{
+"chemin": "materials/blackout/jobs/job_chef_yakuza.png",
+"addon": "blackout_jobs",
+"taille": 26760,
+"sha256": "855722fdeff069380673f7fbfc3127efced3b7f56b0cd8d34523b3bae42d3068"
+},
+{
+"chemin": "materials/blackout/jobs/job_club.png",
+"addon": "blackout_jobs",
+"taille": 35183,
+"sha256": "929fd6cbb061e0c8fd5e601902067f1effd342c51f8060dd88d606ba9d3eeedf"
+},
+{
+"chemin": "materials/blackout/jobs/job_collectionneur.png",
+"addon": "blackout_jobs",
+"taille": 33949,
+"sha256": "ac65ff98faae6c01e197eb539ef30d9c1c3e0520712abfc037ad8606b168f6cb"
+},
+{
+"chemin": "materials/blackout/jobs/job_convoyeur.png",
+"addon": "blackout_jobs",
+"taille": 12304,
+"sha256": "3f3721fee973c663e0ba59ec28c04e6dee5cc7ab750a29c57b45e8df2c4e8b0c"
+},
+{
+"chemin": "materials/blackout/jobs/job_default.png",
+"addon": "blackout_jobs",
+"taille": 18399,
+"sha256": "0cae57cf739065e830d0f35c6d76fb480eb3979334f4740fcf70c169d520e987"
+},
+{
+"chemin": "materials/blackout/jobs/job_depanneur.png",
+"addon": "blackout_jobs",
+"taille": 20325,
+"sha256": "00db0cf77e5755a1fb455024199480af7fbd9511d79faa535afd5354109a6372"
+},
+{
+"chemin": "materials/blackout/jobs/job_detective.png",
+"addon": "blackout_jobs",
+"taille": 27565,
+"sha256": "1777e169d118af34adeccc391eed314b33d506162bc776a98401a75fb655863d"
+},
+{
+"chemin": "materials/blackout/jobs/job_eboueur.png",
+"addon": "blackout_jobs",
+"taille": 19118,
+"sha256": "a04730aa414eb2c28ba35d3fa5e9eb27091b113c8ec198bdcecfe90154706604"
+},
+{
+"chemin": "materials/blackout/jobs/job_explorateur.png",
+"addon": "blackout_jobs",
+"taille": 30946,
+"sha256": "8e697b2e3882e6e3ec3dcd4e446ce3553ab7e7489217042fd55a8f702be02f69"
+},
+{
+"chemin": "materials/blackout/jobs/job_gangster.png",
+"addon": "blackout_jobs",
+"taille": 31040,
+"sha256": "148902209e11dc67d697b0c295d8628adbb3bdd97e6264587245d3275b9e93b0"
+},
+{
+"chemin": "materials/blackout/jobs/job_garde.png",
+"addon": "blackout_jobs",
+"taille": 22241,
+"sha256": "0555419096ec7cbf5bc525fe66f82546224f0514921de3605b77335a15a20dd3"
+},
+{
+"chemin": "materials/blackout/jobs/job_garde_maire.png",
+"addon": "blackout_jobs",
+"taille": 28166,
+"sha256": "82c8ee23e712a2cdedb80e723dc35e7d4a181fb5191ac2128f35f6a6977a6dc3"
+},
+{
+"chemin": "materials/blackout/jobs/job_guide.png",
+"addon": "blackout_jobs",
+"taille": 32572,
+"sha256": "5f954453d053ab8e7b3c788e2bd381c1f73da1127e6c61c35483e46aca0e9f24"
+},
+{
+"chemin": "materials/blackout/jobs/job_influenceur.png",
+"addon": "blackout_jobs",
+"taille": 37704,
+"sha256": "1ebe3c3629243f2b2335d6bcdad2f242e14bb86a31f1fe898156d39a8e8b650f"
+},
+{
+"chemin": "materials/blackout/jobs/job_kidnappeur.png",
+"addon": "blackout_jobs",
+"taille": 27642,
+"sha256": "c1068503ea20d095183a48813f5c86eeb16a28c5829481c7c9f636e19386cbcb"
+},
+{
+"chemin": "materials/blackout/jobs/job_mafieux.png",
+"addon": "blackout_jobs",
+"taille": 22517,
+"sha256": "e3f6f4f03c690175f9e89389d2a9d0500ddaaee6a568c212d02c8ac9ad1552cf"
+},
+{
+"chemin": "materials/blackout/jobs/job_maire.png",
+"addon": "blackout_jobs",
+"taille": 33331,
+"sha256": "8c00e34a908b78906424e38eda6989fc3551e1c434917bcb82d68d218e46907b"
+},
+{
+"chemin": "materials/blackout/jobs/job_meth.png",
+"addon": "blackout_jobs",
+"taille": 35946,
+"sha256": "2457dc8d45ccf84a1bdc93ff6791a7c9e045fada3f720a51be5c65703bc2ad0c"
+},
+{
+"chemin": "materials/blackout/jobs/job_mineur.png",
+"addon": "blackout_jobs",
+"taille": 27139,
+"sha256": "f6a61476cd2badc61ab2437df7fd6cd6f0eb3635d79f879b84aa05a8d801074e"
+},
+{
+"chemin": "materials/blackout/jobs/job_organisateur.png",
+"addon": "blackout_jobs",
+"taille": 31370,
+"sha256": "3c9bfc9b1f814e85618b7ef21b9b9774f9e37fa5dcde387f8d48af3f134d84c1"
+},
+{
+"chemin": "materials/blackout/jobs/job_parrain.png",
+"addon": "blackout_jobs",
+"taille": 24841,
+"sha256": "4f0c382b92a85227df8af14ea94c0d6fcd1bbfbd393afc5a2795f742ac20cbaf"
+},
+{
+"chemin": "materials/blackout/jobs/job_photographe.png",
+"addon": "blackout_jobs",
+"taille": 34219,
+"sha256": "a288061d93af3a64da8f3edb4d1071b0abe211a9637f2e4b34ad09cf4cb880a0"
+},
+{
+"chemin": "materials/blackout/jobs/job_radio.png",
+"addon": "blackout_jobs",
+"taille": 34859,
+"sha256": "3dba9e2878a935fe03554b257be930826ae39f2ef0619b8abc99dc1e4d197ea5"
+},
+{
+"chemin": "materials/blackout/jobs/job_restaurateur.png",
+"addon": "blackout_jobs",
+"taille": 23752,
+"sha256": "7b335153270e7192e0a3111d3185a068ab9cff1e20d23f674c807dd2e36638f4"
+},
+{
+"chemin": "materials/blackout/jobs/job_streamer.png",
+"addon": "blackout_jobs",
+"taille": 33409,
+"sha256": "546688291732748b60f1f5e9a6e6e00c2ac092640594e9792f41198369d73c8f"
+},
+{
+"chemin": "materials/blackout/jobs/job_vendeur.png",
+"addon": "blackout_jobs",
+"taille": 32550,
+"sha256": "ded47447174191d4cde76b6cdc1337936c01b40d77b6af53df37512809d9603f"
+},
+{
+"chemin": "materials/blackout/jobs/job_weed.png",
+"addon": "blackout_jobs",
+"taille": 25951,
+"sha256": "92c1608a2f97e32676804e8a0dd85e3dafd4b17e898dc71a14101e6da38fb485"
+},
+{
+"chemin": "materials/blackout/jobs/job_yakuza.png",
+"addon": "blackout_jobs",
+"taille": 26500,
+"sha256": "92048238ed7e23cf570989de72751330c1e388a0389ce419868324dfc9402629"
+},
+{
+"chemin": "materials/blackout/jobs/job_youtubeur.png",
+"addon": "blackout_jobs",
+"taille": 28194,
+"sha256": "b130b25b1753c9aacd20910261c8791ffeff4552421051e7447490cd42d2f9eb"
+},
+{
+"chemin": "materials/blackout/jobs/lock.png",
+"addon": "blackout_jobs",
+"taille": 611,
+"sha256": "c01553afff7441bc28afcab74fa69e1ad78b46b055474ca744bc4383ef11138a"
+},
+{
+"chemin": "materials/blackout/jobs/map.png",
+"addon": "blackout_jobs",
+"taille": 1098,
+"sha256": "b88ca351b4994b2a1c75013b9b5be5c4b15d9cfe93c47ab1041357a6cadd8320"
+},
+{
+"chemin": "materials/blackout/jobs/res.png",
+"addon": "blackout_jobs",
+"taille": 1508,
+"sha256": "eda79863805b05451e522071f4a163e089a0d318991cf15098cc3a5e1d8da967"
+},
+{
+"chemin": "materials/blackout/jobs/settings.png",
+"addon": "blackout_jobs",
+"taille": 1045,
+"sha256": "5b0018a6cf4b4df155eadf70cfb2a9513f97407437b74aa608a52f6cdc267950"
+},
+{
+"chemin": "materials/blackout/jobs/star.png",
+"addon": "blackout_jobs",
+"taille": 2237,
+"sha256": "813f9ed5e0139ce22b5f3915c25ad680944dc877fdc35c89fbb0efea44b945db"
+},
+{
+"chemin": "materials/blackout/jobs/stats.png",
+"addon": "blackout_jobs",
+"taille": 745,
+"sha256": "37dc38af3e1ec0335a0e4db123c1573821c09c746ded3f5b7296a529382abce1"
+},
+{
+"chemin": "materials/blackout/jobs/target.png",
+"addon": "blackout_jobs",
+"taille": 2180,
+"sha256": "f4e6a65a1d2be0c5657bae1260a6f266068814135912acfb474317b65ca45e08"
+},
+{
+"chemin": "materials/blackout/jobs/trash.png",
+"addon": "blackout_jobs",
+"taille": 1205,
+"sha256": "543328d86796422fda8e85e18e7ab78b63a086deb081cc41a80455ddf1cf6119"
+},
+{
+"chemin": "materials/blackout/jobs/trophy.png",
+"addon": "blackout_jobs",
+"taille": 2099,
+"sha256": "84bcb910c2e4afb0533b81f389b499b19a92496a3d6def16a30b560badb9bef9"
+},
+{
+"chemin": "materials/blackout/jobs/users.png",
+"addon": "blackout_jobs",
+"taille": 1795,
+"sha256": "22a9f7dabd183594c1bb5d89067374dada1bd8ea98498fc3584a4d7373b5bc79"
+},
+{
+"chemin": "materials/blackout/jobs/zap.png",
+"addon": "blackout_jobs",
+"taille": 1589,
+"sha256": "347bda76d77972e19feddde4fe1daafd5e0fbb5fdad727a8fa37af0316fed3c4"
+},
+{
+"chemin": "resource/fonts/blackoutdisplay.ttf",
+"addon": "blackout_jobs",
+"taille": 41712,
+"sha256": "0b55af27233392591105991372518d147cfc5ee81467f0b7ecd9b81b6f7070c1"
+},
+{
+"chemin": "resource/fonts/blackoutlabel.ttf",
+"addon": "blackout_jobs",
+"taille": 41708,
+"sha256": "cd52745d6d9f5421958a77f9b9ac7f0954b41f1c4d30313cb7ea71401c2f41c3"
+},
+{
+"chemin": "resource/fonts/blackouttext.ttf",
+"addon": "blackout_jobs",
+"taille": 68884,
+"sha256": "b2c3ec66223a29da124511ace431f6c07e2f7658bb4b47d50e6c8f9e1a03e82e"
+},
+{
+"chemin": "resource/fonts/blackouttextstrong.ttf",
+"addon": "blackout_jobs",
+"taille": 72724,
+"sha256": "bf0aa7bd771d98641b4abd5d4d4303b7684321cd82f2447aa13edbf3803e04e6"
+},
+{
+"chemin": "materials/blackout/badges/admin.png",
+"addon": "blackout_scoreboard",
+"taille": 3177,
+"sha256": "8ec53ee94da9b78ff687d240ad319d15e85487cef9b0b4452873aaf0501d153b"
+},
+{
+"chemin": "materials/blackout/badges/community.png",
+"addon": "blackout_scoreboard",
+"taille": 1672,
+"sha256": "99b405dbb679fa697cc89f4af55f982ded0d50572fcd57304fad07cedd977c4e"
+},
+{
+"chemin": "materials/blackout/badges/developer.png",
+"addon": "blackout_scoreboard",
+"taille": 2696,
+"sha256": "ab4a63d22fc31ef7706dab1f2648b82eb71507e8b2b92ee75c5dca6cbe7adccc"
+},
+{
+"chemin": "materials/blackout/badges/direction.png",
+"addon": "blackout_scoreboard",
+"taille": 2062,
+"sha256": "62bd012721e487694fab382435c6d81ab61f26c1533189d34bcf00e7d3f2ee38"
+},
+{
+"chemin": "materials/blackout/badges/founder.png",
+"addon": "blackout_scoreboard",
+"taille": 2171,
+"sha256": "01ac67c19583a7922c0076ecc42e83a1cd22f18f329e3adbda4ef3119d9f1c70"
+},
+{
+"chemin": "materials/blackout/badges/moderator.png",
+"addon": "blackout_scoreboard",
+"taille": 3916,
+"sha256": "04c91d2ccfb3b9edb5de68ae3a8480253de9b45eb469fa6fcdcf5a2b716ad81d"
+},
+{
+"chemin": "materials/blackout/badges/pass_elite.png",
+"addon": "blackout_scoreboard",
+"taille": 20894,
+"sha256": "9c3e8987be164ac187c6026095b5b86cbff16380661d1ecf2ce50a0bcf5a1735"
+},
+{
+"chemin": "materials/blackout/badges/pass_veteran.png",
+"addon": "blackout_scoreboard",
+"taille": 23120,
+"sha256": "ad7b806ab1495ec8a8bbe52c0b826f89328e5f3546070a3494b03b8851f9d8f7"
+},
+{
+"chemin": "materials/blackout/badges/player.png",
+"addon": "blackout_scoreboard",
+"taille": 1134,
+"sha256": "d4d737aa66c2e506ff1de677d8967fd4b755b25ed44f76048bb515693efe889e"
+},
+{
+"chemin": "materials/blackout/badges/support.png",
+"addon": "blackout_scoreboard",
+"taille": 1024,
+"sha256": "ec014193a0da01f5152b17ed866778f6697ed195389217d33d1f13b98fc243f5"
+},
+{
+"chemin": "materials/blackout/badges/veteran.png",
+"addon": "blackout_scoreboard",
+"taille": 2073,
+"sha256": "b0f6b1faf30888bed7438b3e236b81bd31e0110e898cc57a6805aa464ee5fd29"
+},
+{
+"chemin": "materials/blackout/badges/vip.png",
+"addon": "blackout_scoreboard",
+"taille": 3006,
+"sha256": "e4ddd25608cdcd6a176991d78d31c934cd197e35c4b83f275deec78195d644d5"
+},
+{
+"chemin": "materials/blackout/branding/logo_mark.png",
+"addon": "blackout_scoreboard",
+"taille": 19645,
+"sha256": "185d97b2f3c925ca12ac949813b80472b768b3ccb27d0bb2d7580f54b7ed452b"
+},
+{
+"chemin": "materials/blackout/branding/logo_mark_white.png",
+"addon": "blackout_scoreboard",
+"taille": 11440,
+"sha256": "681a55cf9139991ccd869e074d5125e4b41b95fb79773fb509b9259b833fb0f7"
+},
+{
+"chemin": "materials/blackout/branding/logo_part_a.png",
+"addon": "blackout_scoreboard",
+"taille": 6264,
+"sha256": "19e2227b2f2931cb6258b03ca633588e5e42d96b65c8c5d88adba550d708251f"
+},
+{
+"chemin": "materials/blackout/branding/logo_part_b.png",
+"addon": "blackout_scoreboard",
+"taille": 6688,
+"sha256": "f36eca063958eb8d838eaa9732bcde71a01d17cdbff2e8f4d00a4e75e1e44a84"
+},
+{
+"chemin": "materials/blackout/branding/wordmark.png",
+"addon": "blackout_scoreboard",
+"taille": 68683,
+"sha256": "65886c00430451b3770b5466817562d0b11399da73af9b272b4642ad11796ffb"
+},
+{
+"chemin": "materials/blackout/gradients/down.png",
+"addon": "blackout_scoreboard",
+"taille": 199,
+"sha256": "ec42af71ffed3d5c2e87e88444251d2e370a108bd3e34ce2beb2310a2c1944e0"
+},
+{
+"chemin": "materials/blackout/gradients/glow.png",
+"addon": "blackout_scoreboard",
+"taille": 3780,
+"sha256": "f477d8c798ef77dfe2434df0cdab22e364beb436ee63ac55b1a39bc465e3aa2e"
+},
+{
+"chemin": "materials/blackout/gradients/left.png",
+"addon": "blackout_scoreboard",
+"taille": 180,
+"sha256": "423e282a4a23b10b16f5c3db299da647cb5b7ab96dc89b74634d2a53e5f8679b"
+},
+{
+"chemin": "materials/blackout/gradients/line.png",
+"addon": "blackout_scoreboard",
+"taille": 119,
+"sha256": "0b5ca14135df8b9769c6d7aa6d8883f00873f516afd93b3a3c0c6b6e66268e6a"
+},
+{
+"chemin": "materials/blackout/gradients/right.png",
+"addon": "blackout_scoreboard",
+"taille": 182,
+"sha256": "690d2b781aba6755faee04f716a5503e0d24ff7e4addf2ead95903b70a5a7984"
+},
+{
+"chemin": "materials/blackout/gradients/sweep.png",
+"addon": "blackout_scoreboard",
+"taille": 228,
+"sha256": "6b6645be74ffa00594d0cc60c8d16f8cb717ac0db9c6e4ca90aea3cbb5c74c27"
+},
+{
+"chemin": "materials/blackout/gradients/up.png",
+"addon": "blackout_scoreboard",
+"taille": 197,
+"sha256": "c71fc94484e0ff5c8190645090a2dfd14621ddcf5e184a9d885d6f52427c400d"
+},
+{
+"chemin": "materials/blackout/gradients/vignette.png",
+"addon": "blackout_scoreboard",
+"taille": 11261,
+"sha256": "d04ee6f32712af747697d0fe11298125b42d630f6508c1682cba2937315ddd3b"
+},
+{
+"chemin": "materials/blackout/icons/a_ban.png",
+"addon": "blackout_scoreboard",
+"taille": 1234,
+"sha256": "1ec46cf15801e4565a5fe4792accb5e2fc36a2a3c17fde669246288cba2d7ead"
+},
+{
+"chemin": "materials/blackout/icons/a_bring.png",
+"addon": "blackout_scoreboard",
+"taille": 2111,
+"sha256": "07e81eeac54e978c8c4e2fef05312af9eca6545767cc749085c8abfd61e32045"
+},
+{
+"chemin": "materials/blackout/icons/a_freeze.png",
+"addon": "blackout_scoreboard",
+"taille": 2033,
+"sha256": "c4321c49c0cfa5de5b0df25fae0f50f50a998725ca2c4cd87c014d32d776ff6b"
+},
+{
+"chemin": "materials/blackout/icons/a_goto.png",
+"addon": "blackout_scoreboard",
+"taille": 2045,
+"sha256": "425f41e71eb5e7ef287535665b996761383bdbab6ae02281dd858ef4d035a7c4"
+},
+{
+"chemin": "materials/blackout/icons/a_jail.png",
+"addon": "blackout_scoreboard",
+"taille": 1083,
+"sha256": "cd00bd8c72933a9fb9cb1840d79261ff9fccc54fd125bf1fff46805fa1280b14"
+},
+{
+"chemin": "materials/blackout/icons/a_kick.png",
+"addon": "blackout_scoreboard",
+"taille": 1058,
+"sha256": "64e7d9fd087606205ef17c69c3cf451c3cfbefe5328c73ab0fce395c18767de6"
+},
+{
+"chemin": "materials/blackout/icons/a_return.png",
+"addon": "blackout_scoreboard",
+"taille": 1288,
+"sha256": "51e961f25ef8c68fc8780512af6a34ecd4c29e3c2cad9fd2b3b6e57f48d1b1ba"
+},
+{
+"chemin": "materials/blackout/icons/a_spectate.png",
+"addon": "blackout_scoreboard",
+"taille": 1841,
+"sha256": "01edda3b164a5d64a66b860fa00b52c225c195b6cf4507019a69ea6fa77fc9c2"
+},
+{
+"chemin": "materials/blackout/icons/a_unfreeze.png",
+"addon": "blackout_scoreboard",
+"taille": 2116,
+"sha256": "dae63158ab7654e9b819d23cb193038ae18afd848280081e88b0ff4ea448cde3"
+},
+{
+"chemin": "materials/blackout/icons/a_unjail.png",
+"addon": "blackout_scoreboard",
+"taille": 1082,
+"sha256": "82d557fd71623d878dc939be1b72ce9e8e8dc9c9dc47c93040e8d5f7c0ba3958"
+},
+{
+"chemin": "materials/blackout/icons/a_warn.png",
+"addon": "blackout_scoreboard",
+"taille": 1522,
+"sha256": "96bc91d6b1d9acebfc7ff1b7762ecdc5d55eeaeead4ce64e5b4d50b1a21b084c"
+},
+{
+"chemin": "materials/blackout/icons/activity.png",
+"addon": "blackout_scoreboard",
+"taille": 1602,
+"sha256": "7e29a756193c966ae5691be7bcea4920d9bbefdbb8b5da14939745d0024fee3a"
+},
+{
+"chemin": "materials/blackout/icons/admin.png",
+"addon": "blackout_scoreboard",
+"taille": 1633,
+"sha256": "ff5fdd4a45032700f8699b6e35df07cc6b2521c7ec0a4e6853267bfab9355ece"
+},
+{
+"chemin": "materials/blackout/icons/alert.png",
+"addon": "blackout_scoreboard",
+"taille": 1522,
+"sha256": "96bc91d6b1d9acebfc7ff1b7762ecdc5d55eeaeead4ce64e5b4d50b1a21b084c"
+},
+{
+"chemin": "materials/blackout/icons/book.png",
+"addon": "blackout_scoreboard",
+"taille": 1318,
+"sha256": "22736ca92511760f722bebd5da29c8288dac3417c2c3b7c487cea36987d3c965"
+},
+{
+"chemin": "materials/blackout/icons/chat.png",
+"addon": "blackout_scoreboard",
+"taille": 882,
+"sha256": "a21d526bf7e8b2ce55f3bd8a90e6422e0b144989dea4ba857e1c7a3aede7f87d"
+},
+{
+"chemin": "materials/blackout/icons/check.png",
+"addon": "blackout_scoreboard",
+"taille": 610,
+"sha256": "105ab311293e1b44ed2e5fffdc19c4468a62b71b2afb0bf6140ea9a7a7431f4c"
+},
+{
+"chemin": "materials/blackout/icons/chevron_down.png",
+"addon": "blackout_scoreboard",
+"taille": 485,
+"sha256": "bd45bfdc4466c7334fa0dccc2c55c071999f9b751be33234f9e7fe3411771473"
+},
+{
+"chemin": "materials/blackout/icons/chevron_right.png",
+"addon": "blackout_scoreboard",
+"taille": 478,
+"sha256": "a92fa62389cc760681355e0ab1ef1db2cc5f9bc2fb07a859cd72f5c2e5514593"
+},
+{
+"chemin": "materials/blackout/icons/clock.png",
+"addon": "blackout_scoreboard",
+"taille": 2242,
+"sha256": "eb1a511066d4c61edbdd3ecc324cf646b6b84610ab0ddc9b0e96c1233387352b"
+},
+{
+"chemin": "materials/blackout/icons/close.png",
+"addon": "blackout_scoreboard",
+"taille": 603,
+"sha256": "c62f2b3e0e61096c7cfbada160ce8befcd2603dc8ac5e2aaa345c04edd61c422"
+},
+{
+"chemin": "materials/blackout/icons/copy.png",
+"addon": "blackout_scoreboard",
+"taille": 956,
+"sha256": "48fefab12da1e3172bc79655a0a59b5f659917a6afb02126dc49b7c7124b08a9"
+},
+{
+"chemin": "materials/blackout/icons/dots.png",
+"addon": "blackout_scoreboard",
+"taille": 670,
+"sha256": "820d101efa984e818f0c4fa18ab94cd47665a2eaca40e05f771a3383491f6d14"
+},
+{
+"chemin": "materials/blackout/icons/eye.png",
+"addon": "blackout_scoreboard",
+"taille": 1841,
+"sha256": "01edda3b164a5d64a66b860fa00b52c225c195b6cf4507019a69ea6fa77fc9c2"
+},
+{
+"chemin": "materials/blackout/icons/filter.png",
+"addon": "blackout_scoreboard",
+"taille": 519,
+"sha256": "3f89776caa11eae51cc972e8be6d62fa265ecba7187e38d09291ec599c61eb92"
+},
+{
+"chemin": "materials/blackout/icons/friends.png",
+"addon": "blackout_scoreboard",
+"taille": 1724,
+"sha256": "75662b1b1a003cd9ac4a0b8a45ca7ecc32c06259d4136322914e0812bf48322d"
+},
+{
+"chemin": "materials/blackout/icons/gauge.png",
+"addon": "blackout_scoreboard",
+"taille": 1775,
+"sha256": "1f328ff6f097f4c30323aca608c513904f53d39ebdb718a70b414025f7308687"
+},
+{
+"chemin": "materials/blackout/icons/gem.png",
+"addon": "blackout_scoreboard",
+"taille": 2163,
+"sha256": "8b1bc42ee1280fde0983c3095b7acc54262df8e55d1edd36ab032c9a960d829b"
+},
+{
+"chemin": "materials/blackout/icons/globe.png",
+"addon": "blackout_scoreboard",
+"taille": 2583,
+"sha256": "e1a7547030033c37426cb132e8fed5ea059200269ae0bc4ba9d9b54c245acdee"
+},
+{
+"chemin": "materials/blackout/icons/group.png",
+"addon": "blackout_scoreboard",
+"taille": 2346,
+"sha256": "88eb75820b50410d59f483c3623c44a927d43c85fc9a136bca4bf4de412062c5"
+},
+{
+"chemin": "materials/blackout/icons/history.png",
+"addon": "blackout_scoreboard",
+"taille": 2295,
+"sha256": "01c5420e41fde4bae7a158c048f6d6b52cfb7c448e80a39c8703fb34f9bc6140"
+},
+{
+"chemin": "materials/blackout/icons/id.png",
+"addon": "blackout_scoreboard",
+"taille": 3065,
+"sha256": "a70da7e1ea69680fe650cee0d7d42418d751f99b69a586142eaee0c7710508be"
+},
+{
+"chemin": "materials/blackout/icons/info.png",
+"addon": "blackout_scoreboard",
+"taille": 2045,
+"sha256": "5f3c1af2e289645c0e139957c98db70cdec8359a4c0f39f07197c36c75ee3723"
+},
+{
+"chemin": "materials/blackout/icons/job.png",
+"addon": "blackout_scoreboard",
+"taille": 939,
+"sha256": "1469a84f65c9001096bd36588e4ac9f5eb64327d54eb39bb16af6c99cf85b99f"
+},
+{
+"chemin": "materials/blackout/icons/keyboard.png",
+"addon": "blackout_scoreboard",
+"taille": 1075,
+"sha256": "aeb3255f978ff4dc4ba36e7fefa7ddbb8fc59037f1f54ed4195a428d124b519a"
+},
+{
+"chemin": "materials/blackout/icons/link.png",
+"addon": "blackout_scoreboard",
+"taille": 1149,
+"sha256": "402050151e6a9f5092b90f7545e114c24ad5547f835a45e0d603f8000e3932f3"
+},
+{
+"chemin": "materials/blackout/icons/map.png",
+"addon": "blackout_scoreboard",
+"taille": 1098,
+"sha256": "b88ca351b4994b2a1c75013b9b5be5c4b15d9cfe93c47ab1041357a6cadd8320"
+},
+{
+"chemin": "materials/blackout/icons/mic.png",
+"addon": "blackout_scoreboard",
+"taille": 1338,
+"sha256": "023b3eb4296930b8f1fd556c144fd9ed271c826ebcfa49601a996a18eba72d3c"
+},
+{
+"chemin": "materials/blackout/icons/mic_off.png",
+"addon": "blackout_scoreboard",
+"taille": 2013,
+"sha256": "6523ffe6c630bbc9f398c5ab458de2b89499baeb948bc64d7080b99429d265bf"
+},
+{
+"chemin": "materials/blackout/icons/palette.png",
+"addon": "blackout_scoreboard",
+"taille": 2604,
+"sha256": "dc6cba02c9f35dffee74939022eb6f684dcc15748b35d8b9778eb022c49baad1"
+},
+{
+"chemin": "materials/blackout/icons/pin.png",
+"addon": "blackout_scoreboard",
+"taille": 1547,
+"sha256": "e4c8478c3278fc07a492f282d6e425f4d939ffc3488908b093b388dc22511f10"
+},
+{
+"chemin": "materials/blackout/icons/players.png",
+"addon": "blackout_scoreboard",
+"taille": 1795,
+"sha256": "22a9f7dabd183594c1bb5d89067374dada1bd8ea98498fc3584a4d7373b5bc79"
+},
+{
+"chemin": "materials/blackout/icons/refresh.png",
+"addon": "blackout_scoreboard",
+"taille": 2159,
+"sha256": "6d023533d4932858b534a5a04d3cef566d871f7cc18922bae55152f97eaa8436"
+},
+{
+"chemin": "materials/blackout/icons/rows.png",
+"addon": "blackout_scoreboard",
+"taille": 495,
+"sha256": "8046c1f843c925d0f3f809df58a3274224add86c380a4797b6428ab91a04a5d9"
+},
+{
+"chemin": "materials/blackout/icons/search.png",
+"addon": "blackout_scoreboard",
+"taille": 1876,
+"sha256": "3b203c277604a2463146c3b9954a332a6be4da9c9d5ff7d1121aea955e8e0134"
+},
+{
+"chemin": "materials/blackout/icons/server.png",
+"addon": "blackout_scoreboard",
+"taille": 562,
+"sha256": "984217d68f7b82005a522a0cf8759ff25cbc581302baac4325c1b21ebfbcccc1"
+},
+{
+"chemin": "materials/blackout/icons/settings.png",
+"addon": "blackout_scoreboard",
+"taille": 1045,
+"sha256": "5b0018a6cf4b4df155eadf70cfb2a9513f97407437b74aa608a52f6cdc267950"
+},
+{
+"chemin": "materials/blackout/icons/sort.png",
+"addon": "blackout_scoreboard",
+"taille": 1188,
+"sha256": "9ff48766ffad3b603960f3432b5572f3d426f808ffe4c511d795f7c8106a779b"
+},
+{
+"chemin": "materials/blackout/icons/staff.png",
+"addon": "blackout_scoreboard",
+"taille": 1917,
+"sha256": "664b7594b6fd48f916d99140adfaf23532f9320e524f934480ff8c174719fae9"
+},
+{
+"chemin": "materials/blackout/icons/star.png",
+"addon": "blackout_scoreboard",
+"taille": 2237,
+"sha256": "813f9ed5e0139ce22b5f3915c25ad680944dc877fdc35c89fbb0efea44b945db"
+},
+{
+"chemin": "materials/blackout/icons/stats.png",
+"addon": "blackout_scoreboard",
+"taille": 745,
+"sha256": "37dc38af3e1ec0335a0e4db123c1573821c09c746ded3f5b7296a529382abce1"
+},
+{
+"chemin": "materials/blackout/icons/target.png",
+"addon": "blackout_scoreboard",
+"taille": 2180,
+"sha256": "f4e6a65a1d2be0c5657bae1260a6f266068814135912acfb474317b65ca45e08"
+},
+{
+"chemin": "materials/blackout/icons/terminal.png",
+"addon": "blackout_scoreboard",
+"taille": 712,
+"sha256": "261a3698d48c81596f1d40b44b8ae3671a1847f8d2734b0b6e4ca9ffbdc06214"
+},
+{
+"chemin": "materials/blackout/icons/timer.png",
+"addon": "blackout_scoreboard",
+"taille": 1959,
+"sha256": "ad141e6840fe7a3439ae142c571aeaa520c84f05da432b80c6f9547657a39af5"
+},
+{
+"chemin": "materials/blackout/icons/trash.png",
+"addon": "blackout_scoreboard",
+"taille": 1205,
+"sha256": "543328d86796422fda8e85e18e7ab78b63a086deb081cc41a80455ddf1cf6119"
+},
+{
+"chemin": "materials/blackout/icons/trophy.png",
+"addon": "blackout_scoreboard",
+"taille": 2099,
+"sha256": "84bcb910c2e4afb0533b81f389b499b19a92496a3d6def16a30b560badb9bef9"
+},
+{
+"chemin": "materials/blackout/icons/user.png",
+"addon": "blackout_scoreboard",
+"taille": 1530,
+"sha256": "71e31c378fc11888a30968cc60c39f233ba41d1046ba17f8898cb6ddf120b0e2"
+},
+{
+"chemin": "materials/blackout/icons/volume.png",
+"addon": "blackout_scoreboard",
+"taille": 1686,
+"sha256": "f426641e96c86cd060157ed19985463b695ca61ea93609ed192fe2a6f756cb34"
+},
+{
+"chemin": "materials/blackout/icons/volume_off.png",
+"addon": "blackout_scoreboard",
+"taille": 1512,
+"sha256": "9bc2db6f6164e25d410d3b5c64d0d96bf3bf49400ea744d9d0ae4a9481752016"
+},
+{
+"chemin": "materials/blackout/icons/zap.png",
+"addon": "blackout_scoreboard",
+"taille": 1589,
+"sha256": "347bda76d77972e19feddde4fe1daafd5e0fbb5fdad727a8fa37af0316fed3c4"
+},
+{
+"chemin": "materials/blackout/textures/brushed.png",
+"addon": "blackout_scoreboard",
+"taille": 46531,
+"sha256": "71675c35bf4dbbdd5b039d1ed91a1b1c6dd4fd675b4b23968d394e41daf491c3"
+},
+{
+"chemin": "materials/blackout/textures/carbon.png",
+"addon": "blackout_scoreboard",
+"taille": 821,
+"sha256": "f1aada5c5cbcc77bec44322e3a2e88e3a36917e475066c6a0f569b1ef7eda77c"
+},
+{
+"chemin": "materials/blackout/textures/slashes.png",
+"addon": "blackout_scoreboard",
+"taille": 1372,
+"sha256": "21ca1222af07e8e94e0fdc86af817b24d2e6b7fccc395b407c206941e136c5ce"
+},
+{
+"chemin": "resource/fonts/blackoutdisplay.ttf",
+"addon": "blackout_scoreboard",
+"taille": 41712,
+"sha256": "0b55af27233392591105991372518d147cfc5ee81467f0b7ecd9b81b6f7070c1"
+},
+{
+"chemin": "resource/fonts/blackoutlabel.ttf",
+"addon": "blackout_scoreboard",
+"taille": 41708,
+"sha256": "cd52745d6d9f5421958a77f9b9ac7f0954b41f1c4d30313cb7ea71401c2f41c3"
+},
+{
+"chemin": "resource/fonts/blackouttext.ttf",
+"addon": "blackout_scoreboard",
+"taille": 68884,
+"sha256": "b2c3ec66223a29da124511ace431f6c07e2f7658bb4b47d50e6c8f9e1a03e82e"
+},
+{
+"chemin": "resource/fonts/blackouttextstrong.ttf",
+"addon": "blackout_scoreboard",
+"taille": 72724,
+"sha256": "bf0aa7bd771d98641b4abd5d4d4303b7684321cd82f2447aa13edbf3803e04e6"
+},
+{
+"chemin": "materials/blackout/staff/back_blackout.png",
+"addon": "blackout_staff",
+"taille": 7622,
+"sha256": "ed72beb5127485c6a29e65457c3ab0e37cbccbe67480e4e399e8b6bc981dcc63"
+},
+{
+"chemin": "materials/blackout/staff/back_grade_admin.png",
+"addon": "blackout_staff",
+"taille": 14969,
+"sha256": "d1e46305274a327386ada7de770822cf5a2480af5aa08385e11518114ef2e875"
+},
+{
+"chemin": "materials/blackout/staff/back_grade_fondateur.png",
+"addon": "blackout_staff",
+"taille": 16283,
+"sha256": "bd9057985208c82075a53f4dee8d846c83841e421b363a75d47728a36cd6b403"
+},
+{
+"chemin": "materials/blackout/staff/back_grade_fondateur_glow.png",
+"addon": "blackout_staff",
+"taille": 33655,
+"sha256": "b58d86edd3b7732f0c81b928c9aaf4d45eeac9d73bd01c66ac37fe5fc6fe6aa3"
+},
+{
+"chemin": "materials/blackout/staff/back_grade_modo.png",
+"addon": "blackout_staff",
+"taille": 16892,
+"sha256": "6250ebf1e2db9facb14cc50eb1bc373ebb13fbc5ee05a768da507be0f5de2526"
+},
+{
+"chemin": "materials/blackout/staff/back_grade_modotest.png",
+"addon": "blackout_staff",
+"taille": 15187,
+"sha256": "84e0fe6c1fba17fff7dcc6635bef263aad665dce4d0b591fd2af5dd12cfb4cd0"
+},
+{
+"chemin": "materials/blackout/staff/back_grade_superadmin.png",
+"addon": "blackout_staff",
+"taille": 16020,
+"sha256": "d609f2eb98bdf3f1b8f9c147e95fd0262196029937d5b95625febbd72c85bb99"
+},
+{
+"chemin": "materials/blackout/staff/back_name_hulskan.png",
+"addon": "blackout_staff",
+"taille": 11381,
+"sha256": "4e5abc980afcda7eafd2da972d368440df58fe82edf752b046bddcce5f0eb0b2"
+},
+{
+"chemin": "materials/blackout/staff/back_name_jean.png",
+"addon": "blackout_staff",
+"taille": 12983,
+"sha256": "bffe8afea2848d98ba6624ea9b8c5cfb8dfabbdbb5a78f96cbfe6225c82fbea9"
+},
+{
+"chemin": "materials/blackout/staff/back_name_max.png",
+"addon": "blackout_staff",
+"taille": 7160,
+"sha256": "cad89ec9db0acc458b4de2208e761d437d0c9289470320b666d95e7953dc5483"
+},
+{
+"chemin": "materials/blackout/staff/back_stars.png",
+"addon": "blackout_staff",
+"taille": 1314,
+"sha256": "7f468db547871a6018e39dec390bbe632cb3b51d47106e3df5ef43c53d142cbd"
+},
+{
+"chemin": "materials/blackout/staff/chest_blackout.png",
+"addon": "blackout_staff",
+"taille": 2897,
+"sha256": "7844ef0d0ab4eee46c64831548c67e043ad529fed8032a2944929dfa2c065e4e"
+},
+{
+"chemin": "materials/blackout/staff/chest_grade_admin.png",
+"addon": "blackout_staff",
+"taille": 3359,
+"sha256": "ad590e4ba5d74636948089fa66174a78bffe51922e21ec4204f60c436d3420ec"
+},
+{
+"chemin": "materials/blackout/staff/chest_grade_fondateur.png",
+"addon": "blackout_staff",
+"taille": 3797,
+"sha256": "e44022fa71d596afdd243c912a5017858717983c4bfbde35589109b0facf374c"
+},
+{
+"chemin": "materials/blackout/staff/chest_grade_fondateur_glow.png",
+"addon": "blackout_staff",
+"taille": 4881,
+"sha256": "5763b951258142be226de498e968fef48f4ec9bcb7f5f5f05783febe5a033f4e"
+},
+{
+"chemin": "materials/blackout/staff/chest_grade_modo.png",
+"addon": "blackout_staff",
+"taille": 3886,
+"sha256": "5481cbab929d98a93b74067c15ad5c80714703c11ea01ff93647bf507c359977"
+},
+{
+"chemin": "materials/blackout/staff/chest_grade_modotest.png",
+"addon": "blackout_staff",
+"taille": 3566,
+"sha256": "829ee2805c8880a3abd57f76242ab9190662579ee6de4f76cfbeb97e37560adc"
+},
+{
+"chemin": "materials/blackout/staff/chest_grade_superadmin.png",
+"addon": "blackout_staff",
+"taille": 3732,
+"sha256": "5bf1f887826f680004eead26930a05ba59def1336478f379a2e6b8ded9f1442e"
+},
+{
+"chemin": "materials/blackout/vcmod/blinker_left.png",
+"addon": "blackout_vcmod",
+"taille": 1577,
+"sha256": "cf1b8889cd85b834923d04f88c25ea461672703d4ae4cfbdec442a022fafd6ed"
+},
+{
+"chemin": "materials/blackout/vcmod/blinker_right.png",
+"addon": "blackout_vcmod",
+"taille": 1542,
+"sha256": "1577449a6ef08cbc7e16b446a108cf64a684639e0349b8bf8ee7719def835b4a"
+},
+{
+"chemin": "materials/blackout/vcmod/cruise.png",
+"addon": "blackout_vcmod",
+"taille": 3953,
+"sha256": "58f3c28941f1c2a39005f91477bdbca728c4b9e51fe8371760f260ce0d4dbd61"
+},
+{
+"chemin": "materials/blackout/vcmod/engine.png",
+"addon": "blackout_vcmod",
+"taille": 1570,
+"sha256": "48b300e145d6e84e92791c437568207d9c1c47a1895d0fea3f96258ac01b351a"
+},
+{
+"chemin": "materials/blackout/vcmod/fog.png",
+"addon": "blackout_vcmod",
+"taille": 5465,
+"sha256": "def2dc5ff5b7be8182bd5340458130caa4df04e60b226fde3af5832714d92219"
+},
+{
+"chemin": "materials/blackout/vcmod/gear.png",
+"addon": "blackout_vcmod",
+"taille": 3663,
+"sha256": "141a76d57598de0362b900db9ef9f4d05bd8c4fcc931c8e753cfa95b2cf6d083"
+},
+{
+"chemin": "materials/blackout/vcmod/handbrake.png",
+"addon": "blackout_vcmod",
+"taille": 6448,
+"sha256": "1f262be5762327a75643eb9f70d0807ce629de32b5acbfa590a7623866ce6571"
+},
+{
+"chemin": "materials/blackout/vcmod/hazard.png",
+"addon": "blackout_vcmod",
+"taille": 3062,
+"sha256": "15e543ef68b53c5edcd577e770ace2bea6960ee14d1f69a13fe9a0e79842933d"
+},
+{
+"chemin": "materials/blackout/vcmod/highbeam.png",
+"addon": "blackout_vcmod",
+"taille": 2841,
+"sha256": "b8b29f90a255ebb6e5b8adba24814f220954b2fcfc6cb0bc9c6f6271386b043e"
+},
+{
+"chemin": "materials/blackout/vcmod/lock.png",
+"addon": "blackout_vcmod",
+"taille": 2724,
+"sha256": "1e80c0ae114060eb68fd44c5dae456e96169e4fac3774e4126abb804155f04e3"
+},
+{
+"chemin": "materials/blackout/vcmod/lowbeam.png",
+"addon": "blackout_vcmod",
+"taille": 3823,
+"sha256": "322960605e181f70a87d7fdfc1f60c4ca4daeec80cbf6ba818c9ff37c562a5c1"
+},
+{
+"chemin": "materials/blackout/vcmod/seat.png",
+"addon": "blackout_vcmod",
+"taille": 1713,
+"sha256": "5f7924d2e6bd3cbad65a29445bd196f3b6a87e7ce52c50cf05b33f14c07f20eb"
+},
+{
+"chemin": "materials/blackout/vcmod/siren.png",
+"addon": "blackout_vcmod",
+"taille": 2851,
+"sha256": "001b87c145e82ba2b149bc21de256643b7d758c1ec57678629ce5e733c33c0a4"
+},
+{
+"chemin": "materials/blackout/vcmod/sound.png",
+"addon": "blackout_vcmod",
+"taille": 2938,
+"sha256": "7724a925995916e21feb61f48e7a95c794b1c8844ccd95217a854b330050ba07"
+},
+{
+"chemin": "materials/blackout/vcmod/unlock.png",
+"addon": "blackout_vcmod",
+"taille": 2485,
+"sha256": "96692f393905d35167ce96b5702bae7e33510a33d7a2f28ccd9f52d919acf744"
+},
+{
+"chemin": "materials/bricksenchancedsweps/cross.png",
+"addon": "bricks_enchanced_sweps",
+"taille": 458,
+"sha256": "2990ddf6c76efd7a51a2c2af2a8319cec9d72f76d33cd2766f0d313e056c7b18"
+},
+{
+"chemin": "materials/sterling/enhanced_batteringram_main.vmt",
+"addon": "bricks_enchanced_sweps",
+"taille": 446,
+"sha256": "96fb3bb351446926e83041f465d3c9e7c1432095e874c76d2d65a6f845404047"
+},
+{
+"chemin": "materials/sterling/enhanced_batteringram_main.vtf",
+"addon": "bricks_enchanced_sweps",
+"taille": 1398336,
+"sha256": "196b417db6cf177d2fbc4748bedfaf4a1404499450a5c19c80a662f1d79129f3"
+},
+{
+"chemin": "materials/sterling/enhanced_batteringram_norm.vtf",
+"addon": "bricks_enchanced_sweps",
+"taille": 1398336,
+"sha256": "e577658acae1af670e469050afa3efeb8dc645b48c7da7207f3712f10a479d18"
+},
+{
+"chemin": "materials/sterling/enhanced_brand.vmt",
+"addon": "bricks_enchanced_sweps",
+"taille": 69,
+"sha256": "1c03e07ae81c3152478849a9758b0dcda57cf9060d14d00326146ad59371bed9"
+},
+{
+"chemin": "materials/sterling/enhanced_brand.vtf",
+"addon": "bricks_enchanced_sweps",
+"taille": 174984,
+"sha256": "abefa845085eb6b210afc8e28d48fd5c7724245f19a1e20907da3c4437644b27"
+},
+{
+"chemin": "materials/sterling/enhanced_carkey_main.vmt",
+"addon": "bricks_enchanced_sweps",
+"taille": 438,
+"sha256": "f744d3ba12e570e7c98fc9421220cd76e2e918821b56757daaa6cb5470e313ad"
+},
+{
+"chemin": "materials/sterling/enhanced_carkey_main.vtf",
+"addon": "bricks_enchanced_sweps",
+"taille": 349760,
+"sha256": "5e70d157cc32f2fa1c7aeb3ff139c5dbf8e220b6e4b47494a6e1c6b4ef9acef4"
+},
+{
+"chemin": "materials/sterling/enhanced_carkey_norm.vtf",
+"addon": "bricks_enchanced_sweps",
+"taille": 1398336,
+"sha256": "c989675052a6dc07c035dc0d38cff8d7a0fced991d54e2626f7141898268c6a8"
+},
+{
+"chemin": "materials/sterling/enhanced_firstaidkit_main.vmt",
+"addon": "bricks_enchanced_sweps",
+"taille": 451,
+"sha256": "83bf8bf0cc3727e1b52fc42c8893f1f231cdaac03b8084160e5e4a6a3c22e1c5"
+},
+{
+"chemin": "materials/sterling/enhanced_firstaidkit_main.vtf",
+"addon": "bricks_enchanced_sweps",
+"taille": 699272,
+"sha256": "03bec7784acc949c4a6ab93bf392ac3623ba27f11afe97d7c052dac71c454b28"
+},
+{
+"chemin": "materials/sterling/enhanced_firstaidkit_net.vmt",
+"addon": "bricks_enchanced_sweps",
+"taille": 98,
+"sha256": "1cc67ac9cd2fcd17f338f07852fcd0fc9de681df4f71fff2de944784df9e279b"
+},
+{
+"chemin": "materials/sterling/enhanced_firstaidkit_net.vtf",
+"addon": "bricks_enchanced_sweps",
+"taille": 349760,
+"sha256": "e52d6cdb63cf67ae96a1d70acf4fe6338e83ba451cb6b9c38e338c08ab6a45ff"
+},
+{
+"chemin": "materials/sterling/enhanced_firstaidkit_norm.vtf",
+"addon": "bricks_enchanced_sweps",
+"taille": 1398336,
+"sha256": "b171399a79a8cdac4a17ee66ea8490fb04b4d9c7118d298d43a33d349d5ab66c"
+},
+{
+"chemin": "materials/sterling/enhanced_handcuffs_main.vmt",
+"addon": "bricks_enchanced_sweps",
+"taille": 370,
+"sha256": "fa6b9ed60c14a92fc7707401c54bc702ebfb4d47ed6484a3574409e47356d9c4"
+},
+{
+"chemin": "materials/sterling/enhanced_handcuffs_main.vtf",
+"addon": "bricks_enchanced_sweps",
+"taille": 699272,
+"sha256": "c76ffcce1fb65ef7430942eb419c0d1674666b283cc47655d5c12210c4b3fcc8"
+},
+{
+"chemin": "materials/sterling/enhanced_handcuffs_norm.vtf",
+"addon": "bricks_enchanced_sweps",
+"taille": 1398336,
+"sha256": "cf4c18eb2357369211d1c94e6f947d3d625f524d3ca5dddaae1e21479b914540"
+},
+{
+"chemin": "materials/sterling/enhanced_homekey_main.vmt",
+"addon": "bricks_enchanced_sweps",
+"taille": 440,
+"sha256": "edca9618409cfd99acc0c321babb30fea4a98938a506fdef1f64798563806c6c"
+},
+{
+"chemin": "materials/sterling/enhanced_homekey_main.vtf",
+"addon": "bricks_enchanced_sweps",
+"taille": 699272,
+"sha256": "4a6e5d7fccf1b5b7c6e26c6fae24cd40ebb257b6c11513504c189d4cd56a0195"
+},
+{
+"chemin": "materials/sterling/enhanced_homekey_norm.vtf",
+"addon": "bricks_enchanced_sweps",
+"taille": 1398336,
+"sha256": "554cd70db14c02d2ece4eb25ca4d3980fe5ad99a123429c007801031d9575b5c"
+},
+{
+"chemin": "materials/sterling/enhanced_lockpicks_main.vmt",
+"addon": "bricks_enchanced_sweps",
+"taille": 444,
+"sha256": "6e08bde0d1bf4c9dc0a4bb4c6023d29f5db3c9578a13c7918950d51a6b3d955c"
+},
+{
+"chemin": "materials/sterling/enhanced_lockpicks_main.vtf",
+"addon": "bricks_enchanced_sweps",
+"taille": 699272,
+"sha256": "639959cbfaf3ffe2b9956d67acdf8101a0993ecb05c0eefc12d325fdca730b8d"
+},
+{
+"chemin": "materials/sterling/enhanced_lockpicks_norm.vtf",
+"addon": "bricks_enchanced_sweps",
+"taille": 1398336,
+"sha256": "d80d0ef9558aa6a839a1711361feedbf41146afa36f8700085b373ce1ab519b4"
+},
+{
+"chemin": "materials/sterling/enhanced_megaphone_main.vmt",
+"addon": "bricks_enchanced_sweps",
+"taille": 444,
+"sha256": "6b1d1c753fa9fa5f7304d474e8dcdd5c0309a05f712490fe617c29cd29d2e45b"
+},
+{
+"chemin": "materials/sterling/enhanced_megaphone_main.vtf",
+"addon": "bricks_enchanced_sweps",
+"taille": 699272,
+"sha256": "54db60f0b279f1e1604acb53f1ef0cc700f12d989714aa1372208c591ae42662"
+},
+{
+"chemin": "materials/sterling/enhanced_megaphone_norm.vtf",
+"addon": "bricks_enchanced_sweps",
+"taille": 1398336,
+"sha256": "1aad721b26351d8fdc66d4a2f0696deff9d3744e1bb252a09502ed22ef5f4d9b"
+},
+{
+"chemin": "materials/sterling/enhanced_metaldetector_lights.vmt",
+"addon": "bricks_enchanced_sweps",
+"taille": 227,
+"sha256": "8e73e3ee8abfcdc903ed17668a41123d01f3bd1d5f877ffacb916451deb86514"
+},
+{
+"chemin": "materials/sterling/enhanced_metaldetector_lights.vtf",
+"addon": "bricks_enchanced_sweps",
+"taille": 43872,
+"sha256": "cb47466268584e38672d01437c925164c7c1e09502aa3815491ef5840a02f47c"
+},
+{
+"chemin": "materials/sterling/enhanced_metaldetector_main.vmt",
+"addon": "bricks_enchanced_sweps",
+"taille": 452,
+"sha256": "cc0ccec9349e5eda9c9ad651f9bf063f51f84b5d95a5a19bccb112827f94da99"
+},
+{
+"chemin": "materials/sterling/enhanced_metaldetector_main.vtf",
+"addon": "bricks_enchanced_sweps",
+"taille": 699272,
+"sha256": "e17960595627992029d6da6153c35926a95fb0cff9391be0b83111e66ee03ea1"
+},
+{
+"chemin": "materials/sterling/enhanced_metaldetector_norm.vtf",
+"addon": "bricks_enchanced_sweps",
+"taille": 1398336,
+"sha256": "5372651c85c615d9d76b0e476b59175eb46df8e34d480f5b7256b8f5874b8745"
+},
+{
+"chemin": "materials/sterling/enhanced_taser_ammoshell.vmt",
+"addon": "bricks_enchanced_sweps",
+"taille": 452,
+"sha256": "bfd4bd676428b96595e06ba55b2c1eb707bfcbe3ea51936ebfdd6e3c0268dae4"
+},
+{
+"chemin": "materials/sterling/enhanced_taser_ammoshell.vtf",
+"addon": "bricks_enchanced_sweps",
+"taille": 349760,
+"sha256": "4045002bb04055c15c5c70dba99f7992adc3dcc7b08c4c68d1e5b1836e98c2f8"
+},
+{
+"chemin": "materials/sterling/enhanced_taser_ammoshell_norm.vtf",
+"addon": "bricks_enchanced_sweps",
+"taille": 349760,
+"sha256": "90bb741165868dde08f433ebf6ec49be1b5379bceb9ea761b8871d8e8518c84f"
+},
+{
+"chemin": "materials/sterling/enhanced_taser_main.vmt",
+"addon": "bricks_enchanced_sweps",
+"taille": 436,
+"sha256": "99b4c4610dbcb5176afebe52e41de474bad56613d6856530986d7a861fc14727"
+},
+{
+"chemin": "materials/sterling/enhanced_taser_main.vtf",
+"addon": "bricks_enchanced_sweps",
+"taille": 1398336,
+"sha256": "012d3874a64accc6805c678ce601f5a4f7a240b9ea610972261d6ee68b16f472"
+},
+{
+"chemin": "materials/sterling/enhanced_taser_norm.vtf",
+"addon": "bricks_enchanced_sweps",
+"taille": 1398336,
+"sha256": "bdf74f775341951aee6e107da6439d22c8d6ec6b7db02d88af5cd8d84912895d"
+},
+{
+"chemin": "materials/sterling/enhanced_taserammobox.vmt",
+"addon": "bricks_enchanced_sweps",
+"taille": 446,
+"sha256": "f4f8566104cff79eb427df26b61ffffc11fca3c2e97e1c29af5708f41059d7ad"
+},
+{
+"chemin": "materials/sterling/enhanced_taserammobox.vtf",
+"addon": "bricks_enchanced_sweps",
+"taille": 349760,
+"sha256": "7d35875d8a0503eb233ef2ae1cf77a7de07c2e387a5748ec309fef65bfa71543"
+},
+{
+"chemin": "materials/sterling/enhanced_taserammobox_norm.vtf",
+"addon": "bricks_enchanced_sweps",
+"taille": 349760,
+"sha256": "a4aeb5f2a76a78e28a54a9c74c04103ec7477dd78f44c20790ee23c8efc88ad4"
+},
+{
+"chemin": "models/sterling/c_enchanced_handcuffs.dx80.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 33263,
+"sha256": "d8d1bb3b26d1f1a688da9b05a33f136a5e09d9dc760bea55a8c7c9f748ed8a9a"
+},
+{
+"chemin": "models/sterling/c_enchanced_handcuffs.dx90.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 33263,
+"sha256": "da1197d64a218151e1a659ee4bfc9faacc0c8357b22bd1675fde1e8609d1dfbd"
+},
+{
+"chemin": "models/sterling/c_enchanced_handcuffs.mdl",
+"addon": "bricks_enchanced_sweps",
+"taille": 23520,
+"sha256": "ab1691eb98eaa2b4584a2f53d5b1a564d9508cccc28230abe23f5297b8195918"
+},
+{
+"chemin": "models/sterling/c_enchanced_handcuffs.sw.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 33223,
+"sha256": "3570e1eee20564a3e39a5fdfd23628d192ce7a3ee9d8ba69a0a5596724137314"
+},
+{
+"chemin": "models/sterling/c_enchanced_handcuffs.vvd",
+"addon": "bricks_enchanced_sweps",
+"taille": 142016,
+"sha256": "8cae44c3f7a9e8cd040f211b82abff9eaef3f773e9be69904ea8932020636cb5"
+},
+{
+"chemin": "models/sterling/c_enhanced_batteringram.dx80.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 12867,
+"sha256": "a40cd4852e4c95d440a136e01d5a4e6c359d17cc162db519f8a8991c5e1e08e6"
+},
+{
+"chemin": "models/sterling/c_enhanced_batteringram.dx90.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 12867,
+"sha256": "ee88deaec873f17c843bd276fe8b5ec02304af43dfa184e70f8cb9e005f4678f"
+},
+{
+"chemin": "models/sterling/c_enhanced_batteringram.mdl",
+"addon": "bricks_enchanced_sweps",
+"taille": 23744,
+"sha256": "0f7b96abfa2f93b9a94f81c97b3b51c3676d000466edf0ff8fb0bfcf96b022f8"
+},
+{
+"chemin": "models/sterling/c_enhanced_batteringram.sw.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 12859,
+"sha256": "df2e3720668c1f862882e44249880cfb9a895e491de505b8aedd17a6ecb8d5e2"
+},
+{
+"chemin": "models/sterling/c_enhanced_batteringram.vvd",
+"addon": "bricks_enchanced_sweps",
+"taille": 57024,
+"sha256": "62e51e32454bf2631c7bd2078d25d71b48276e705883fb27bd53f5b3cc7554cb"
+},
+{
+"chemin": "models/sterling/c_enhanced_firstaidkit.dx80.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 34100,
+"sha256": "0bffe70d46e05f3b6042775029672946f4d02a719a20ae71383cfb0e6cf996a5"
+},
+{
+"chemin": "models/sterling/c_enhanced_firstaidkit.dx90.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 34100,
+"sha256": "a3da440e9d1b46e6af1a8bfc8ce29ec12b98a4817746465c09509e8a9c662bca"
+},
+{
+"chemin": "models/sterling/c_enhanced_firstaidkit.mdl",
+"addon": "bricks_enchanced_sweps",
+"taille": 51416,
+"sha256": "4e497b9e1e0e7dbb699febf9488c6e9865ecbbce3354ea063a4c04388e8f3c90"
+},
+{
+"chemin": "models/sterling/c_enhanced_firstaidkit.sw.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 34044,
+"sha256": "b012afae56020002970f18c7263ba666a313745208b4de99023ca4d7159037b9"
+},
+{
+"chemin": "models/sterling/c_enhanced_firstaidkit.vvd",
+"addon": "bricks_enchanced_sweps",
+"taille": 130496,
+"sha256": "4d9fd8af3ce0af0d2bba45633e594b605cea47dc71307c08b582e7c780226f04"
+},
+{
+"chemin": "models/sterling/c_enhanced_handcuffs.dx80.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 33263,
+"sha256": "6ffcae4c5bf17fede3efb518d7607d9613e5df95bb9df70e2a5556e4790fd39a"
+},
+{
+"chemin": "models/sterling/c_enhanced_handcuffs.dx90.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 33263,
+"sha256": "74e59064a8f36ed3944b284e55806b4bb633f82fadb7c173a9d6ed9ab48821a1"
+},
+{
+"chemin": "models/sterling/c_enhanced_handcuffs.mdl",
+"addon": "bricks_enchanced_sweps",
+"taille": 23516,
+"sha256": "ee3b46c979543279fea7c94096cc5d3d80f59280d45b523ec7db80a0e5e5feb2"
+},
+{
+"chemin": "models/sterling/c_enhanced_handcuffs.sw.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 33223,
+"sha256": "a4e87b12f36d1ddef65ac7a3c3432c0488f9ec060f90b987faf93132d4ca5c9d"
+},
+{
+"chemin": "models/sterling/c_enhanced_handcuffs.vvd",
+"addon": "bricks_enchanced_sweps",
+"taille": 142016,
+"sha256": "bb4a89ec36f4acf0baeeae8f6ba1071416508dba01e143db667d36b13da825d6"
+},
+{
+"chemin": "models/sterling/c_enhanced_keys.dx80.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 37676,
+"sha256": "fa94bc1dbc206393412b59316fd5559bb591d52644f12a7c13a4e96ba86fe8c1"
+},
+{
+"chemin": "models/sterling/c_enhanced_keys.dx90.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 37676,
+"sha256": "3243f32c38f81120299525b3159044ad4711891e3367f8954ebeb4689d4f3cb4"
+},
+{
+"chemin": "models/sterling/c_enhanced_keys.mdl",
+"addon": "bricks_enchanced_sweps",
+"taille": 64092,
+"sha256": "e5faa1b4fc2debb48ab231edc962703154baa4e59d1f99fbddfdac0a120e4a07"
+},
+{
+"chemin": "models/sterling/c_enhanced_keys.sw.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 37588,
+"sha256": "7c56fa4e444f916f3909669c992e64b8e88c9ea0a4e8e2249dd6f519059c6461"
+},
+{
+"chemin": "models/sterling/c_enhanced_keys.vvd",
+"addon": "bricks_enchanced_sweps",
+"taille": 156800,
+"sha256": "b1fc3848b1d507d5e4d7a9fba5a82f05d87607ec93e41929504ce95cd441c6de"
+},
+{
+"chemin": "models/sterling/c_enhanced_lockpicks.dx80.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 9968,
+"sha256": "fd00f1accfa0e79a42a5a1b61686b2612ebf7f8f1db495150ca20b7240e83e92"
+},
+{
+"chemin": "models/sterling/c_enhanced_lockpicks.dx90.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 9968,
+"sha256": "a1f6fe03373e5d1ad7d06dedcb8a54bb7afa79b56ae90e6e282cbb40938c539c"
+},
+{
+"chemin": "models/sterling/c_enhanced_lockpicks.mdl",
+"addon": "bricks_enchanced_sweps",
+"taille": 23492,
+"sha256": "36b8770f037f4bed1926a8b94beeb914f401526e1c273e74c2a5842c88b1202c"
+},
+{
+"chemin": "models/sterling/c_enhanced_lockpicks.sw.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 9952,
+"sha256": "68fd3d104c3f9a0c6d8a6745a28f3fb5508e44851a90b78dba3850616094456e"
+},
+{
+"chemin": "models/sterling/c_enhanced_lockpicks.vvd",
+"addon": "bricks_enchanced_sweps",
+"taille": 42880,
+"sha256": "894e491a290aa90a851164d9a52a40790990f58c49cce27c1057f33d61c32332"
+},
+{
+"chemin": "models/sterling/c_enhanced_megaphone.dx80.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 17358,
+"sha256": "7da8ec0575e35094d1a2bf7fdfe1c0e74ac3f1c3ad6ee97f81faf09da66cf073"
+},
+{
+"chemin": "models/sterling/c_enhanced_megaphone.dx90.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 17358,
+"sha256": "f7c3a2531dc76a172c4d779a29893ce43f61255b915e33aa2a7b7442342a705c"
+},
+{
+"chemin": "models/sterling/c_enhanced_megaphone.mdl",
+"addon": "bricks_enchanced_sweps",
+"taille": 24832,
+"sha256": "3b3cdb7c0f2002eaa27f0a2eab13791513aa1e97554c7a61df3c7b193293b8a3"
+},
+{
+"chemin": "models/sterling/c_enhanced_megaphone.sw.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 17278,
+"sha256": "d5b6065da1557ae3e5fc495d2382fce6583d04a8237274c8dc9a2f2ea5ec6c54"
+},
+{
+"chemin": "models/sterling/c_enhanced_megaphone.vvd",
+"addon": "bricks_enchanced_sweps",
+"taille": 69504,
+"sha256": "7ac69629f395255ae112cad00a383ba9998d5a16ccfb406ac1dadeb9441c0c21"
+},
+{
+"chemin": "models/sterling/c_enhanced_metaldetector.dx80.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 5042,
+"sha256": "012849759efc409f6c2c8060155c28429038f2cd482e8e2277be93f7b8df3fd1"
+},
+{
+"chemin": "models/sterling/c_enhanced_metaldetector.dx90.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 5042,
+"sha256": "c3700f0e71e48cdc973662f5d6c6ae016dded70721f753d7b55127383fc24022"
+},
+{
+"chemin": "models/sterling/c_enhanced_metaldetector.mdl",
+"addon": "bricks_enchanced_sweps",
+"taille": 20040,
+"sha256": "4188f5c0094c0f36b60fa1dba82f8b4af5fd962f36c80f26e95aeb1dca742f3f"
+},
+{
+"chemin": "models/sterling/c_enhanced_metaldetector.sw.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 5018,
+"sha256": "34432257756c137e3b41d9dd33acd9a0ac91522869cd07dee5b539e0bbe18314"
+},
+{
+"chemin": "models/sterling/c_enhanced_metaldetector.vvd",
+"addon": "bricks_enchanced_sweps",
+"taille": 22016,
+"sha256": "f81bdc50cc624cd7e27b9771b208cda74caf8bd19e5b29ddb1532a751f61c8ed"
+},
+{
+"chemin": "models/sterling/c_enhanced_taser.dx80.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 30978,
+"sha256": "64b86be9d14770935806e819607bab6721c6e89df560f4fe6792a6cfc4458d76"
+},
+{
+"chemin": "models/sterling/c_enhanced_taser.dx90.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 30978,
+"sha256": "4adf147bf921c625da676074e5047d984b25a6dc641d53d0bddc632c5ee961cf"
+},
+{
+"chemin": "models/sterling/c_enhanced_taser.mdl",
+"addon": "bricks_enchanced_sweps",
+"taille": 42288,
+"sha256": "e563e79dae0d3e761ff25467b9d4c35efbb40413449dc047f0e49284142c94d0"
+},
+{
+"chemin": "models/sterling/c_enhanced_taser.sw.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 30906,
+"sha256": "ee355081a4f8a1596e64d224a3e4f3ef5a2fd69232bd674466f866dc16e60f2d"
+},
+{
+"chemin": "models/sterling/c_enhanced_taser.vvd",
+"addon": "bricks_enchanced_sweps",
+"taille": 134976,
+"sha256": "d82fd144a5103cd41d5a2f9a4908cbcf593fc90603653fadd64d10ff9fcc7245"
+},
+{
+"chemin": "models/sterling/enhanced_batteringram.dx80.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 12867,
+"sha256": "b2ceb70a0a200383e1d3ee5427ba34924e025ad7fba142105e222fa99be1e2da"
+},
+{
+"chemin": "models/sterling/enhanced_batteringram.dx90.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 12867,
+"sha256": "ea41770432d447a6b28dff8b0024ce75ed3ce8d7a3ed84ba1c22b20bdad0144c"
+},
+{
+"chemin": "models/sterling/enhanced_batteringram.mdl",
+"addon": "bricks_enchanced_sweps",
+"taille": 1848,
+"sha256": "4d8e23269a5176b990629921ae02d6099a9d37baf321d1553062f9561a4b7f6c"
+},
+{
+"chemin": "models/sterling/enhanced_batteringram.phy",
+"addon": "bricks_enchanced_sweps",
+"taille": 2552,
+"sha256": "92ef8a6f3a559ccf9729b6da99c632cb23bd9d9561a656a93f70fb6d53d0ed66"
+},
+{
+"chemin": "models/sterling/enhanced_batteringram.sw.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 12859,
+"sha256": "04cc44192ca48f5362212c64d29e332fa932c561b71c150a697c8577abf1ecaf"
+},
+{
+"chemin": "models/sterling/enhanced_batteringram.vvd",
+"addon": "bricks_enchanced_sweps",
+"taille": 57024,
+"sha256": "52f4bd75db3f82e2eb6f188370a868d9a102d8a1f9b4ef982fc64623df9e9c77"
+},
+{
+"chemin": "models/sterling/enhanced_firstaidkit.dx80.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 43573,
+"sha256": "a1e397cee180a0cc0eacf21c3e8d6a458d49cde285661723cbd1898a49fde8e9"
+},
+{
+"chemin": "models/sterling/enhanced_firstaidkit.dx90.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 43573,
+"sha256": "2a3f47442d752fc1056e0f4c55e0495ecea71397514ff8444836aad88b5dfe4a"
+},
+{
+"chemin": "models/sterling/enhanced_firstaidkit.mdl",
+"addon": "bricks_enchanced_sweps",
+"taille": 2220,
+"sha256": "a759952f819be76f902834a842f856eaa47e836282a9bb0871e7de6bce6c3ef2"
+},
+{
+"chemin": "models/sterling/enhanced_firstaidkit.phy",
+"addon": "bricks_enchanced_sweps",
+"taille": 719,
+"sha256": "8f0c02004fc057785d85f4a31d1d4822624b15a5e5df492761ee44f3850a19ff"
+},
+{
+"chemin": "models/sterling/enhanced_firstaidkit.sw.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 43557,
+"sha256": "a6560791b06ab5c500b4f977553a6255edda018d35442a4daf414d766eda8c3f"
+},
+{
+"chemin": "models/sterling/enhanced_firstaidkit.vvd",
+"addon": "bricks_enchanced_sweps",
+"taille": 198144,
+"sha256": "112f637cd28b6caf55fa4765403720f2904b0b436e46c4a62ee9684471392644"
+},
+{
+"chemin": "models/sterling/enhanced_handcuffs.dx80.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 33177,
+"sha256": "b090c144427c9660c978e66cd2e36c72f714caf42ee31c6fb6f1604d152ce446"
+},
+{
+"chemin": "models/sterling/enhanced_handcuffs.dx90.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 33177,
+"sha256": "862af4bb019405bbeb785a35d0815919865ec649b2e993f9519dd2a1206d921c"
+},
+{
+"chemin": "models/sterling/enhanced_handcuffs.mdl",
+"addon": "bricks_enchanced_sweps",
+"taille": 1776,
+"sha256": "84d0b0f6e86d000512b8596ca1584f16b105a2e5f56bac0d712fbe3e29f96e35"
+},
+{
+"chemin": "models/sterling/enhanced_handcuffs.phy",
+"addon": "bricks_enchanced_sweps",
+"taille": 716,
+"sha256": "2f272176f5ac730359aec09bb33771581f882f797d15b9a387b8fdef244b2990"
+},
+{
+"chemin": "models/sterling/enhanced_handcuffs.sw.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 33169,
+"sha256": "a2f8667ad92622ee2ddd0b8eda817ce81b32a75df621bc285a99af04ffd7114a"
+},
+{
+"chemin": "models/sterling/enhanced_handcuffs.vvd",
+"addon": "bricks_enchanced_sweps",
+"taille": 141632,
+"sha256": "484c7d6d33d520e7d5beb75aa5cbc7afd1d30cc29e9d835b5bb94ffe1e114ad5"
+},
+{
+"chemin": "models/sterling/enhanced_homekey.dx80.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 37515,
+"sha256": "f41a549652e4ee2994c915838ffc1b4379ef01ad27415492f8eac6d80b12ad4a"
+},
+{
+"chemin": "models/sterling/enhanced_homekey.dx90.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 37515,
+"sha256": "bb0a8ba6da265e1dd76403586db2bc5e168d0b678acbc43103d0b1fb62fa2e55"
+},
+{
+"chemin": "models/sterling/enhanced_homekey.mdl",
+"addon": "bricks_enchanced_sweps",
+"taille": 2044,
+"sha256": "7b48acb1e34bfb68838c8780a87acade4b287ac842f20a477483f37e84cd34b1"
+},
+{
+"chemin": "models/sterling/enhanced_homekey.phy",
+"addon": "bricks_enchanced_sweps",
+"taille": 1576,
+"sha256": "9b48d50aa318b36671f7b7bf2e2a5a39bbbb6eb46557e0fed067f8755c054ca9"
+},
+{
+"chemin": "models/sterling/enhanced_homekey.sw.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 37499,
+"sha256": "18134ed3b069b9d9c101bcda948ee5d9c564d6d2cdb7f907b3f8cd867a3b8fdf"
+},
+{
+"chemin": "models/sterling/enhanced_homekey.vvd",
+"addon": "bricks_enchanced_sweps",
+"taille": 156800,
+"sha256": "44bea759a266133eaccd298aa51028c72cdc3fe3749dc9b87989fd41d7ca05e2"
+},
+{
+"chemin": "models/sterling/enhanced_lockpicks.dx80.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 10032,
+"sha256": "7817b9bcb6a696687fbd8e2ebb3e57fd385527f4072e710712e0a6acbbf0ae5e"
+},
+{
+"chemin": "models/sterling/enhanced_lockpicks.dx90.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 10032,
+"sha256": "4f8e7c3b763c7a247b59d2617b2f1d1e1545053506c92d43698e504def3de718"
+},
+{
+"chemin": "models/sterling/enhanced_lockpicks.mdl",
+"addon": "bricks_enchanced_sweps",
+"taille": 1840,
+"sha256": "ea88aee07b1e953fa82b2e78c51389a4e073e047d15662c187018c5361a77f9c"
+},
+{
+"chemin": "models/sterling/enhanced_lockpicks.phy",
+"addon": "bricks_enchanced_sweps",
+"taille": 1445,
+"sha256": "096bdbf1f85134ba3180c9c9a8e429c4ac3272bc8ba274ef09350c4fb59c7d24"
+},
+{
+"chemin": "models/sterling/enhanced_lockpicks.sw.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 10024,
+"sha256": "01b9c354aae0918494153e2f33c05232ecebf83f7323755cf89777b55d841a13"
+},
+{
+"chemin": "models/sterling/enhanced_lockpicks.vvd",
+"addon": "bricks_enchanced_sweps",
+"taille": 43392,
+"sha256": "4cbe5cdcf8eb6fa87fef9f168eb531abe16b6b92e8f3f3eefc63e9d88f368109"
+},
+{
+"chemin": "models/sterling/enhanced_megaphone.dx80.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 17589,
+"sha256": "73934a031129e477cfc19fdd255e734a06a9645e94180dd7253e52058682379e"
+},
+{
+"chemin": "models/sterling/enhanced_megaphone.dx90.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 17589,
+"sha256": "ac45f2e3a05df94b006cef18cb11fc74bb4ec624ef7303a89f92abf906c1075c"
+},
+{
+"chemin": "models/sterling/enhanced_megaphone.mdl",
+"addon": "bricks_enchanced_sweps",
+"taille": 1844,
+"sha256": "29a812ac210c1120bb848473b6d5a1f6c407c850f31e2da9080d331cdce6ee04"
+},
+{
+"chemin": "models/sterling/enhanced_megaphone.phy",
+"addon": "bricks_enchanced_sweps",
+"taille": 4544,
+"sha256": "91279ec24bc0febbaa42d34eec22302499c3dcd129bb6ee4287d422db5a7e965"
+},
+{
+"chemin": "models/sterling/enhanced_megaphone.sw.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 17581,
+"sha256": "0cffff09194966d0a051e2ec81423bfdbb5eabaf172840e7cbd57e694375ee7c"
+},
+{
+"chemin": "models/sterling/enhanced_megaphone.vvd",
+"addon": "bricks_enchanced_sweps",
+"taille": 71488,
+"sha256": "bb9c5cdd9f2957dccd785af0475a352ee24efa886818ee6368e077038c6f4205"
+},
+{
+"chemin": "models/sterling/enhanced_metaldetector.dx80.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 5330,
+"sha256": "0dafbdac8e24508dd3dcc1f83bce468bbd165765ba1660ff3c092ac007319373"
+},
+{
+"chemin": "models/sterling/enhanced_metaldetector.dx90.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 5330,
+"sha256": "61c50bf6146bcff8d02eb735825e9fc4a0cca4edeb48d0ce6b97a3cda97a6dfe"
+},
+{
+"chemin": "models/sterling/enhanced_metaldetector.mdl",
+"addon": "bricks_enchanced_sweps",
+"taille": 2660,
+"sha256": "7ad8580933a20f7546b1e58bf4574f830f0bace7c4a5c6a3265155bc5419b1d2"
+},
+{
+"chemin": "models/sterling/enhanced_metaldetector.phy",
+"addon": "bricks_enchanced_sweps",
+"taille": 1970,
+"sha256": "a57f1f139b16a26f5d9117fb59c00276bf4826cd58d2cab24bfa8f88fc2348bc"
+},
+{
+"chemin": "models/sterling/enhanced_metaldetector.sw.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 5306,
+"sha256": "866a936a9a0b091fb7eb818395272127bac096a68a0967f7458fbc29b4257f3b"
+},
+{
+"chemin": "models/sterling/enhanced_metaldetector.vvd",
+"addon": "bricks_enchanced_sweps",
+"taille": 24064,
+"sha256": "099ca8620bda4f25a435f59cc468f0acaa5dbfe7288017c8752b39fc7601a997"
+},
+{
+"chemin": "models/sterling/enhanced_taser.dx80.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 33474,
+"sha256": "3820b3a46d5b0c27a43b736f95548325c5a0a2a1aeac1fc1dc95a74b59d1952e"
+},
+{
+"chemin": "models/sterling/enhanced_taser.dx90.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 33474,
+"sha256": "aa6dff283fa79a40692ab50bbd4a6dad85d778e485e9c90e46f5851ec59dbea0"
+},
+{
+"chemin": "models/sterling/enhanced_taser.mdl",
+"addon": "bricks_enchanced_sweps",
+"taille": 2356,
+"sha256": "b3664e89fb568db2598743577c4df218e28fc06c8d838be25686d2227f55c0a2"
+},
+{
+"chemin": "models/sterling/enhanced_taser.phy",
+"addon": "bricks_enchanced_sweps",
+"taille": 1442,
+"sha256": "2804b9166b898ffb70f1a7bf6d56b86df76d087f1d25c42cc799d2468d37e600"
+},
+{
+"chemin": "models/sterling/enhanced_taser.sw.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 33458,
+"sha256": "fbbe6dccc71b8ffa41470e46ac5782ef95343aa46f3066436adda470c58d0df0"
+},
+{
+"chemin": "models/sterling/enhanced_taser.vvd",
+"addon": "bricks_enchanced_sweps",
+"taille": 153408,
+"sha256": "c6f1b61b741c20b2062a7d0e7c2faa11ecba65b2e0b17d4ada3c4abc7d8c7aa1"
+},
+{
+"chemin": "models/sterling/enhanced_taser_ammo.dx80.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 2343,
+"sha256": "830c2c05189d68449b84deb3108b3cc5809a2d84adbbc4c287ad17ede4eb55d4"
+},
+{
+"chemin": "models/sterling/enhanced_taser_ammo.dx90.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 2343,
+"sha256": "b41caaf8245a323b030b036de41fcb2be77306a91dbabbdbb065d6665bf919c9"
+},
+{
+"chemin": "models/sterling/enhanced_taser_ammo.mdl",
+"addon": "bricks_enchanced_sweps",
+"taille": 1844,
+"sha256": "4ecca32a3e433d73e36dac5c98d89e7c0c8a5e690f7133405732fa95a946a33f"
+},
+{
+"chemin": "models/sterling/enhanced_taser_ammo.phy",
+"addon": "bricks_enchanced_sweps",
+"taille": 717,
+"sha256": "90a5b932b871b8c3e771879f32d3ce68502655e5430eb05cb8150559d4f085ee"
+},
+{
+"chemin": "models/sterling/enhanced_taser_ammo.sw.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 2335,
+"sha256": "a5ea1819b8ae8af664bb2c523bad0dcdae1f58b1eafc3a6f33c7e01140fd9413"
+},
+{
+"chemin": "models/sterling/enhanced_taser_ammo.vvd",
+"addon": "bricks_enchanced_sweps",
+"taille": 10176,
+"sha256": "b9365b25339ddd872005b0cf9c3d6713e809bb13d99448af5924b464cd6c5d04"
+},
+{
+"chemin": "models/sterling/enhanced_taser_ammobox.dx80.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 10152,
+"sha256": "07af043f1eb93fbaf6c080be1f7e4f89ee7b1d2c3971014647fad6a6d30f2702"
+},
+{
+"chemin": "models/sterling/enhanced_taser_ammobox.dx90.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 10152,
+"sha256": "0c54532a668f749474fb157a4c573c3cca2136bc9e8fd03fd4e0d929f7f2f1e6"
+},
+{
+"chemin": "models/sterling/enhanced_taser_ammobox.mdl",
+"addon": "bricks_enchanced_sweps",
+"taille": 2376,
+"sha256": "61d662c9ff3be39e545d4f9fdae30df25de38bdc6abfe9e1d4bee7132b8d6042"
+},
+{
+"chemin": "models/sterling/enhanced_taser_ammobox.phy",
+"addon": "bricks_enchanced_sweps",
+"taille": 722,
+"sha256": "ec1f95df01cbbf44295e751265c53282b47c22589cbd07f04e9de27c5bd7017c"
+},
+{
+"chemin": "models/sterling/enhanced_taser_ammobox.sw.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 10136,
+"sha256": "0ebc3a9411eb6212b3efc6bcc0ee43a6e67a34272d5ef7d2cb8343ee22863925"
+},
+{
+"chemin": "models/sterling/enhanced_taser_ammobox.vvd",
+"addon": "bricks_enchanced_sweps",
+"taille": 45248,
+"sha256": "8492486c25da8b1d73374c2b4e0c1eefb9ff0b1910f080cc1f85faaf5381a542"
+},
+{
+"chemin": "models/sterling/w_enhanced_batteringram.dx80.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 12867,
+"sha256": "e0b2638701786652866357882fc900dff7e593bf0243615c574537fe7411cfa5"
+},
+{
+"chemin": "models/sterling/w_enhanced_batteringram.dx90.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 12867,
+"sha256": "046f0eac5bcd70105c5dc4a5f3de34cd78ec4c0f46526e1dad2d26d5d81e1e6f"
+},
+{
+"chemin": "models/sterling/w_enhanced_batteringram.mdl",
+"addon": "bricks_enchanced_sweps",
+"taille": 1876,
+"sha256": "d2a86db8e317ec36b2f6bd46d24f2b9759cf6b5e825581590551eb7d87acca39"
+},
+{
+"chemin": "models/sterling/w_enhanced_batteringram.phy",
+"addon": "bricks_enchanced_sweps",
+"taille": 2552,
+"sha256": "1e0b55b4e32f70483efa66506416bdafa9a3eb2a50576ae272f665bf2989630e"
+},
+{
+"chemin": "models/sterling/w_enhanced_batteringram.sw.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 12859,
+"sha256": "c1f2bc691fc318603f13d22d07022d60bd39d7a25b9c19d6a1e1f697bf57f4ef"
+},
+{
+"chemin": "models/sterling/w_enhanced_batteringram.vvd",
+"addon": "bricks_enchanced_sweps",
+"taille": 57024,
+"sha256": "7c752518fe7b967e3e26358597e136ddab6cbbfbd6ce770c0906afa7ef294db5"
+},
+{
+"chemin": "models/sterling/w_enhanced_firstaidkit.dx80.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 34267,
+"sha256": "b7f7a4ce4a443f4ce71578aacfb947e96ab28b7ad7c02cf225c98c4510de1974"
+},
+{
+"chemin": "models/sterling/w_enhanced_firstaidkit.dx90.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 34267,
+"sha256": "9ae13de1989638da04bab8c9035e31d8d219c6a41c378d928c371e62c1873474"
+},
+{
+"chemin": "models/sterling/w_enhanced_firstaidkit.mdl",
+"addon": "bricks_enchanced_sweps",
+"taille": 2248,
+"sha256": "c429ae0d2a2edeb1c5e6435adefd111949a9928133483abedbef022c65cbac65"
+},
+{
+"chemin": "models/sterling/w_enhanced_firstaidkit.phy",
+"addon": "bricks_enchanced_sweps",
+"taille": 719,
+"sha256": "658d3cf6873799f046c552c2bb770ce8266279463f718aed01c328698faac272"
+},
+{
+"chemin": "models/sterling/w_enhanced_firstaidkit.sw.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 34251,
+"sha256": "23066aa1f8850dae0afc14e6caaac222c2cf0efff1d35e65953ca022439442f5"
+},
+{
+"chemin": "models/sterling/w_enhanced_firstaidkit.vvd",
+"addon": "bricks_enchanced_sweps",
+"taille": 131968,
+"sha256": "a72fbcd0d9dcb80b0fe7800fb02c516a7d74fb4d7849fc45223c8e73d7b60719"
+},
+{
+"chemin": "models/sterling/w_enhanced_handcuffs.dx80.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 33177,
+"sha256": "50aea6491aa69a0b1824e4ba8346d12259dde9a6647bbe449146760df82d2ba9"
+},
+{
+"chemin": "models/sterling/w_enhanced_handcuffs.dx90.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 33177,
+"sha256": "cfba4ca6a8477dabab810cc731b1f78f44742268565452000e763f87c582ea05"
+},
+{
+"chemin": "models/sterling/w_enhanced_handcuffs.mdl",
+"addon": "bricks_enchanced_sweps",
+"taille": 1872,
+"sha256": "534771580269a3e3264d610b2b69027b3c79dc56db4366015589bd22c9d462c0"
+},
+{
+"chemin": "models/sterling/w_enhanced_handcuffs.phy",
+"addon": "bricks_enchanced_sweps",
+"taille": 716,
+"sha256": "7f4fcf161e2699623a5fd0bb6f1640bef1b2287a2f2fde13e5e4858f7b599c8c"
+},
+{
+"chemin": "models/sterling/w_enhanced_handcuffs.sw.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 33169,
+"sha256": "4f4517d96d03e988a40d38533ec2cc7381eefb4dc89bbc47b8b02c295b1168b0"
+},
+{
+"chemin": "models/sterling/w_enhanced_handcuffs.vvd",
+"addon": "bricks_enchanced_sweps",
+"taille": 141632,
+"sha256": "43e7d8df59b6f6c84518bf7ec1c33a06a5e2c806cc403df53656aab0dcfb4802"
+},
+{
+"chemin": "models/sterling/w_enhanced_keys.dx80.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 37515,
+"sha256": "3dd94ebb9a3909553fcfffeff47f54602b449b260cd8dff0590be168008c7c2e"
+},
+{
+"chemin": "models/sterling/w_enhanced_keys.dx90.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 37515,
+"sha256": "f3f1fea35f9fa4276acc548a77995260f25887165138da22be746e9cd25add2e"
+},
+{
+"chemin": "models/sterling/w_enhanced_keys.mdl",
+"addon": "bricks_enchanced_sweps",
+"taille": 2068,
+"sha256": "f2efcb0db2c7db93a9b7125df4ac10928a3ef09fb76ea1d0cd75d9e3a62cd10d"
+},
+{
+"chemin": "models/sterling/w_enhanced_keys.phy",
+"addon": "bricks_enchanced_sweps",
+"taille": 1512,
+"sha256": "eb1235b085c72569286dffb6def459e5fc4772ab977bc7b700f25210de19fe63"
+},
+{
+"chemin": "models/sterling/w_enhanced_keys.sw.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 37499,
+"sha256": "9d946ebf8052af1b67c0311abd144f2a14502ce97eef3be047f98eff479fbe6c"
+},
+{
+"chemin": "models/sterling/w_enhanced_keys.vvd",
+"addon": "bricks_enchanced_sweps",
+"taille": 156800,
+"sha256": "6a1b58e1082b8e7cda60dc79a56d70ca838aa0e1d5456008dac2567cbe3adbfb"
+},
+{
+"chemin": "models/sterling/w_enhanced_lockpicks.dx80.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 10040,
+"sha256": "b5ca87899a73f0cf571c319bb7287d0a19564b704a45b93203913efca4ee6991"
+},
+{
+"chemin": "models/sterling/w_enhanced_lockpicks.dx90.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 10040,
+"sha256": "479c9b055822cfbec4cecc50d52b4201b205646cfe2365ae0c5f165952744512"
+},
+{
+"chemin": "models/sterling/w_enhanced_lockpicks.mdl",
+"addon": "bricks_enchanced_sweps",
+"taille": 2552,
+"sha256": "fccb251a861beea3b1dd74d00f403eafd3210ad72fd7e30f51f6fe289b2cf6c0"
+},
+{
+"chemin": "models/sterling/w_enhanced_lockpicks.phy",
+"addon": "bricks_enchanced_sweps",
+"taille": 813,
+"sha256": "5967e2d87422f8a4e24815234d24f7ec3ea0c4705af45f98c6122269c23474fb"
+},
+{
+"chemin": "models/sterling/w_enhanced_lockpicks.sw.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 10024,
+"sha256": "1b8e4d60ce2a1be83b02163e4dd014bc38db9e09d7a7b85010ae616ef506d611"
+},
+{
+"chemin": "models/sterling/w_enhanced_lockpicks.vvd",
+"addon": "bricks_enchanced_sweps",
+"taille": 43392,
+"sha256": "c44a3c034d7fe8b2d4b323b8db95cffe31c190a1a4844a6d40e56588a4798b90"
+},
+{
+"chemin": "models/sterling/w_enhanced_megaphone.dx80.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 17589,
+"sha256": "b87c58755a55bcf969508e968d62fda16cda2ede0e6f20a11d535369dae5c8db"
+},
+{
+"chemin": "models/sterling/w_enhanced_megaphone.dx90.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 17589,
+"sha256": "02e6202a264564c9ef54ecbcab234e353c0cfad6febacbf2bd0f93e331242de3"
+},
+{
+"chemin": "models/sterling/w_enhanced_megaphone.mdl",
+"addon": "bricks_enchanced_sweps",
+"taille": 1872,
+"sha256": "b8bc30089afd6464d58c35076ec4435fb351e47625d1f455c52ea41563b449e4"
+},
+{
+"chemin": "models/sterling/w_enhanced_megaphone.phy",
+"addon": "bricks_enchanced_sweps",
+"taille": 4192,
+"sha256": "35b1fcfbeb6be4f0966aa60f76cdb0d13419382d5c28d3bb23478253aed67969"
+},
+{
+"chemin": "models/sterling/w_enhanced_megaphone.sw.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 17581,
+"sha256": "640cebfcdaf926cf5999dbeeb342958a90a22e1ac0cf7759bdd2d5d0ec77d0c1"
+},
+{
+"chemin": "models/sterling/w_enhanced_megaphone.vvd",
+"addon": "bricks_enchanced_sweps",
+"taille": 71488,
+"sha256": "93c51dc10b1e233bd0744fcd77704e9e59b9c534f1d8cb6358f5fb93a2ad37ff"
+},
+{
+"chemin": "models/sterling/w_enhanced_metaldetector.dx80.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 5042,
+"sha256": "4fd4590aa1b8070e58846b4b0fc98042cc9bf5d80e77205033d5ffef95d8d66c"
+},
+{
+"chemin": "models/sterling/w_enhanced_metaldetector.dx90.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 5042,
+"sha256": "6b69d89f07dabf4c21856dfe0f93a05455a344f32348815f37717a4aaac62cd5"
+},
+{
+"chemin": "models/sterling/w_enhanced_metaldetector.mdl",
+"addon": "bricks_enchanced_sweps",
+"taille": 2688,
+"sha256": "dccf6156de4dd11250ccfff7ab50076d427647fe3bb8bb0bb5e623130aac2231"
+},
+{
+"chemin": "models/sterling/w_enhanced_metaldetector.phy",
+"addon": "bricks_enchanced_sweps",
+"taille": 1970,
+"sha256": "919ac0969660218edf8fa46fce714444955250f635479552c3312891ce40f37c"
+},
+{
+"chemin": "models/sterling/w_enhanced_metaldetector.sw.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 5018,
+"sha256": "a31c9dcb449712345d0fefb67b265bbc1478c3339761388f4517798a42067f8d"
+},
+{
+"chemin": "models/sterling/w_enhanced_metaldetector.vvd",
+"addon": "bricks_enchanced_sweps",
+"taille": 22016,
+"sha256": "6aba077501a989716de28fb0afd77ad330f0fe49cfc55553e7986da58ccfd8e6"
+},
+{
+"chemin": "models/sterling/w_enhanced_taser.dx80.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 23816,
+"sha256": "9cec1adfa630f8303daf789f0adb2a7d87d23d92783f8cf742b239c1138507e1"
+},
+{
+"chemin": "models/sterling/w_enhanced_taser.dx90.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 23816,
+"sha256": "0dd19dde614b37bd0f78ac4c473d939281605aaa17403bbf317e3809e2a83daf"
+},
+{
+"chemin": "models/sterling/w_enhanced_taser.mdl",
+"addon": "bricks_enchanced_sweps",
+"taille": 2740,
+"sha256": "3f484a2057bea8d479e09e058901c8edbbecf3255f2637a1ed620ba5a405896b"
+},
+{
+"chemin": "models/sterling/w_enhanced_taser.phy",
+"addon": "bricks_enchanced_sweps",
+"taille": 1442,
+"sha256": "cadb5e95e4f3f24b4d0d4cac302af51f7a386e97e4b7a9b6e73ba25dd1b2ebb0"
+},
+{
+"chemin": "models/sterling/w_enhanced_taser.sw.vtx",
+"addon": "bricks_enchanced_sweps",
+"taille": 23792,
+"sha256": "fa67e572dbbc5d934898c1c12c0ccb5d85f5c43b5adbc92d5a8443f4a494bece"
+},
+{
+"chemin": "models/sterling/w_enhanced_taser.vvd",
+"addon": "bricks_enchanced_sweps",
+"taille": 101824,
+"sha256": "5d3337069ba22283faed5b5b1e9b400fd138133fd218a657ba3c5e972042dcf4"
+},
+{
+"chemin": "resource/fonts/bricksenchancedsweps/uni-sans.heavy-caps.otf",
+"addon": "bricks_enchanced_sweps",
+"taille": 113772,
+"sha256": "43ec5e8deb966caee884f63a5e955bd1268e6ec0ac61bfb7f57e322a57c7aa94"
+},
+{
+"chemin": "resource/fonts/bricksenchancedsweps/whitney-medium.ttf",
+"addon": "bricks_enchanced_sweps",
+"taille": 62556,
+"sha256": "00bb0d0ffdec29d1a0679acc84f63f43793851c9de7e4a06dad12e43b008f300"
+},
+{
+"chemin": "sound/bricksenhancedsweps/beep.wav",
+"addon": "bricks_enchanced_sweps",
+"taille": 14044,
+"sha256": "8dba8106e35f468ece6b4c7d97b5fe94c7c3103a79142b2ab1e5a5994cbb8353"
+},
+{
+"chemin": "sound/bricksenhancedsweps/car_lock.wav",
+"addon": "bricks_enchanced_sweps",
+"taille": 270414,
+"sha256": "70e216a4767ba86b877cd8f9ddfc09449b506e8ee4afd94aaa37908f1e896dac"
+},
+{
+"chemin": "materials/sterling/ubs_alarm_broken.vmt",
+"addon": "cash_logistics_system",
+"taille": 389,
+"sha256": "f948b4b669db046b8fe64facbfd66db1591da4c6b9ac059c3d6904ae8a882be3"
+},
+{
+"chemin": "materials/sterling/ubs_alarm_broken.vtf",
+"addon": "cash_logistics_system",
+"taille": 349760,
+"sha256": "127394e301e96874bf4ffc0c0e0195842f86212a353173cf9ce59dd7bb446f9c"
+},
+{
+"chemin": "materials/sterling/ubs_alarm_broken_norm.vtf",
+"addon": "cash_logistics_system",
+"taille": 174984,
+"sha256": "7350cc896a374347262ba9d934f6e73e3f4189e70f40686c75087c105cff14fa"
+},
+{
+"chemin": "materials/sterling/ubs_alarm_main.vmt",
+"addon": "cash_logistics_system",
+"taille": 380,
+"sha256": "c59306a6deb46a012d7d5cf09365f319be8fd91c66b47ca4539c5aefd54b37d9"
+},
+{
+"chemin": "materials/sterling/ubs_alarm_main.vtf",
+"addon": "cash_logistics_system",
+"taille": 1398336,
+"sha256": "8b57e2272f7058c069ed0f29d85a2617aad5a56dea78b8d87d2ffe0911ca733f"
+},
+{
+"chemin": "materials/sterling/ubs_alarm_norm.vtf",
+"addon": "cash_logistics_system",
+"taille": 174984,
+"sha256": "7b66bba37b17b82805c05c9b1354b93a79bde43b4551d08efdd5640f3f7d0ee6"
+},
+{
+"chemin": "materials/sterling/ubs_briefcase_broken.vmt",
+"addon": "cash_logistics_system",
+"taille": 495,
+"sha256": "8eda574dd91e4dd216857e0466f1ab6f45ca3e6894947f7f51bb488e692220f8"
+},
+{
+"chemin": "materials/sterling/ubs_briefcase_broken.vtf",
+"addon": "cash_logistics_system",
+"taille": 349760,
+"sha256": "9876ad0a504d90875fd02698c444c291ae939d3891a41477feaa8a6345098b71"
+},
+{
+"chemin": "materials/sterling/ubs_briefcase_main.vmt",
+"addon": "cash_logistics_system",
+"taille": 388,
+"sha256": "504c3f80f565cdcecdef3d0eb872e55af2962b6cdf6b2b9f84b677d431f1e3f8"
+},
+{
+"chemin": "materials/sterling/ubs_briefcase_main.vtf",
+"addon": "cash_logistics_system",
+"taille": 1398336,
+"sha256": "6b3b000913fddb8cc05934f507e1f5591649d7b4a198bdfb6896d1e3ab35f51f"
+},
+{
+"chemin": "materials/sterling/ubs_briefcase_norm.vmt",
+"addon": "cash_logistics_system",
+"taille": 75,
+"sha256": "4bfc2a76256f6d8e4a61d6e4298590e1f31c717c6167017dafdc338fc3de8d2c"
+},
+{
+"chemin": "materials/sterling/ubs_briefcase_norm.vtf",
+"addon": "cash_logistics_system",
+"taille": 1398336,
+"sha256": "dc5476633e42038ae8c62ff2037b21e207737505feb8a1a3c48c59ba993236cb"
+},
+{
+"chemin": "materials/sterling/ubs_money_band.vmt",
+"addon": "cash_logistics_system",
+"taille": 69,
+"sha256": "70e150e3e95b42dded13a2363c9a7e681dee28d2547b4620462e55c437c1dfd3"
+},
+{
+"chemin": "materials/sterling/ubs_money_band.vtf",
+"addon": "cash_logistics_system",
+"taille": 349760,
+"sha256": "0d28c71c285b69a2921cef3a4fcd59d90c996b8cabc045056e870dc3dfb22f47"
+},
+{
+"chemin": "materials/sterling/ubs_money_main.vmt",
+"addon": "cash_logistics_system",
+"taille": 69,
+"sha256": "37fb1be2d467f777158d9eb924cc197b29e01f3d4bfc6265eda5607c921a3946"
+},
+{
+"chemin": "materials/sterling/ubs_money_main.vtf",
+"addon": "cash_logistics_system",
+"taille": 349760,
+"sha256": "8bd1d1bb22632d4622106a2c17ab58955e3785992b60ac8b3d41c7c013ccfa84"
+},
+{
+"chemin": "materials/sterling/ubs_money_norm.vtf",
+"addon": "cash_logistics_system",
+"taille": 174984,
+"sha256": "37315447618ea1ba13fd320792cf3f1079b979f88593a2d5ad285ffd1fc68816"
+},
+{
+"chemin": "materials/sterling/ubs_safe_norm.vtf",
+"addon": "cash_logistics_system",
+"taille": 2952,
+"sha256": "349cd06f5c14b54f11f76aaddae65a8b0d673f3daa904707d91fa72be84e5901"
+},
+{
+"chemin": "materials/sterling/ubs_safedoor_main.vmt",
+"addon": "cash_logistics_system",
+"taille": 310,
+"sha256": "9393dc8c05e857b9d9f4f2d0de4722f5b95604e03883cde08e384cf312d4940b"
+},
+{
+"chemin": "materials/sterling/ubs_safedoor_main.vtf",
+"addon": "cash_logistics_system",
+"taille": 1398336,
+"sha256": "fe48b7ce274f4abc48901484fc63f1d7b3fb710a9aa6a92d66fd553d40d846d6"
+},
+{
+"chemin": "materials/sterling/ubs_safeframe_main.vmt",
+"addon": "cash_logistics_system",
+"taille": 383,
+"sha256": "9d275bae3cedbf60dcd3318f2d4e327729e97ba307ed010a1ed2efacbb80cc92"
+},
+{
+"chemin": "materials/sterling/ubs_safeframe_main.vtf",
+"addon": "cash_logistics_system",
+"taille": 1398336,
+"sha256": "4ab6e83d8415735b6a6e4a7ee9aaa5fa0ce938dd09778cf8ec53a87b0c30d90b"
+},
+{
+"chemin": "materials/sterling/ubs_safehandle_main.vmt",
+"addon": "cash_logistics_system",
+"taille": 384,
+"sha256": "fc904ffc818e4d748702353e70a943d7001b07e558250f6ec175cc4ca648eb30"
+},
+{
+"chemin": "materials/sterling/ubs_safehandle_main.vtf",
+"addon": "cash_logistics_system",
+"taille": 1398336,
+"sha256": "4bf764c2321e4ef12b621807cc837221f80dacf11918dffdd1fb568f20e44181"
+},
+{
+"chemin": "materials/ultimate_brinks_system/accept_64p.png",
+"addon": "cash_logistics_system",
+"taille": 1557,
+"sha256": "b56899647eb4f7b6a74d27304ea8b6763fbc11bf4d4d0244aeb0a7bcbd2115c5"
+},
+{
+"chemin": "materials/ultimate_brinks_system/cancel_64p.png",
+"addon": "cash_logistics_system",
+"taille": 1561,
+"sha256": "b572258805d36919be4040f707475c48a98a4d8b62c237f0763f5f1955da074f"
+},
+{
+"chemin": "materials/ultimate_brinks_system/circle_empty_128p.png",
+"addon": "cash_logistics_system",
+"taille": 1584,
+"sha256": "8c4fdd93df9b1cc45879eb55836e21286b7694df28c46c78c99ce0dba209294f"
+},
+{
+"chemin": "materials/ultimate_brinks_system/circle_full_128p.png",
+"addon": "cash_logistics_system",
+"taille": 1382,
+"sha256": "77f4c95def02e8e8513277a6e6120c6457331d453461de6b0b4ae079790e3bd2"
+},
+{
+"chemin": "materials/ultimate_brinks_system/circle_load_128p.png",
+"addon": "cash_logistics_system",
+"taille": 1070,
+"sha256": "00e5f415599f24765217a2fd31b1df5d02f8a09ce4fa62cfd52332ebfc02ba21"
+},
+{
+"chemin": "materials/ultimate_brinks_system/manager_64p.png",
+"addon": "cash_logistics_system",
+"taille": 1185,
+"sha256": "9113fc4079314ae6215f8aa01dd6254c86a900ce18e5c6e7652b474b3c515c6e"
+},
+{
+"chemin": "materials/ultimate_brinks_system/rightArrow_64p.png",
+"addon": "cash_logistics_system",
+"taille": 569,
+"sha256": "716c4c11ae9c3a9881032bbe564fcf8a21f543e6239b5c8dd0b0534fb04dd8a9"
+},
+{
+"chemin": "materials/ultimate_brinks_system/safebox_64p.png",
+"addon": "cash_logistics_system",
+"taille": 1348,
+"sha256": "f32384876dbadf7d5a47e777057e861e7b8fb81c0fa33705b63e617a4740dccd"
+},
+{
+"chemin": "materials/ultimate_brinks_system/van_64p.png",
+"addon": "cash_logistics_system",
+"taille": 1005,
+"sha256": "7d7e0910d20aad62d8976f0d26a7755c6dfdbcdc3870af61428355fe3d2643d7"
+},
+{
+"chemin": "models/sterling/c_ubs_money.dx80.vtx",
+"addon": "cash_logistics_system",
+"taille": 449,
+"sha256": "5360dc081bd6e0d450430f72e1898b5635017a95ab2c93ae9e81300c202a27a5"
+},
+{
+"chemin": "models/sterling/c_ubs_money.dx90.vtx",
+"addon": "cash_logistics_system",
+"taille": 449,
+"sha256": "3466e9df906a294ecac0b685c9af2f52b70bdf621f3c4e1a9a56607865c062c0"
+},
+{
+"chemin": "models/sterling/c_ubs_money.mdl",
+"addon": "cash_logistics_system",
+"taille": 21828,
+"sha256": "555ffd192be19755dbf51d88776081e27fff13f67928c3881da0341988c28dba"
+},
+{
+"chemin": "models/sterling/c_ubs_money.sw.vtx",
+"addon": "cash_logistics_system",
+"taille": 441,
+"sha256": "7d4144714b8f517ed2b54629112ee27ed8f28652c0577abeb717e5ba646fe42e"
+},
+{
+"chemin": "models/sterling/c_ubs_money.vvd",
+"addon": "cash_logistics_system",
+"taille": 1600,
+"sha256": "ff15f5cea1eff09f0d7d7021b1e6bca6ce056c5b7361188115b1cdd099d7773e"
+},
+{
+"chemin": "models/sterling/ubs_alarm.dx80.vtx",
+"addon": "cash_logistics_system",
+"taille": 2666,
+"sha256": "73d2f06d3b5e7919c459989cdc462ab61e967cde41d1212c3d5b5f7d969eeedf"
+},
+{
+"chemin": "models/sterling/ubs_alarm.dx90.vtx",
+"addon": "cash_logistics_system",
+"taille": 2666,
+"sha256": "3e5ef52572cf78b298eda37916109da8a0dab58c1498029c8d1fd1f720f3db56"
+},
+{
+"chemin": "models/sterling/ubs_alarm.mdl",
+"addon": "cash_logistics_system",
+"taille": 3008,
+"sha256": "4f95712301ee086dec8a52a95fd8a5b8338cd3207ee4f89424d80d1fecac1980"
+},
+{
+"chemin": "models/sterling/ubs_alarm.phy",
+"addon": "cash_logistics_system",
+"taille": 1437,
+"sha256": "4f0ac82070b3e7b047ae5d2458a9ddadcaf899102e9be0f9acbb2790600b5b19"
+},
+{
+"chemin": "models/sterling/ubs_alarm.sw.vtx",
+"addon": "cash_logistics_system",
+"taille": 2650,
+"sha256": "145b37eda24655cf1767854976c2cf3edfdf623fd5c510c4c902ed06a81a3357"
+},
+{
+"chemin": "models/sterling/ubs_alarm.vvd",
+"addon": "cash_logistics_system",
+"taille": 10624,
+"sha256": "8556bcd200a0d405cba6c4839db945042212eb9e23f0220a1c8d8261675f26ea"
+},
+{
+"chemin": "models/sterling/ubs_briefcase.dx80.vtx",
+"addon": "cash_logistics_system",
+"taille": 54165,
+"sha256": "fd9896e1db1888b95ce6697090daeda695857eb7a7a6cb6ff8c3965cac81bf76"
+},
+{
+"chemin": "models/sterling/ubs_briefcase.dx90.vtx",
+"addon": "cash_logistics_system",
+"taille": 54165,
+"sha256": "877a8ce906b9a93952b9ef0855bf5db9c07e7fe36f130840cc28cb704f51d60f"
+},
+{
+"chemin": "models/sterling/ubs_briefcase.mdl",
+"addon": "cash_logistics_system",
+"taille": 6116,
+"sha256": "6cb89d44ae3241c0661c4944d91c54bbd4dddad4f73ee4bf53ddb413ca494007"
+},
+{
+"chemin": "models/sterling/ubs_briefcase.phy",
+"addon": "cash_logistics_system",
+"taille": 715,
+"sha256": "c06a2480d2fd0860cbb80dfd5f64a1323c18cac1bb49a9be7417a5c69a4ca503"
+},
+{
+"chemin": "models/sterling/ubs_briefcase.sw.vtx",
+"addon": "cash_logistics_system",
+"taille": 54069,
+"sha256": "2e5e36c76e1fdd69eed8b57fd7460a1a91518d1ad67913b5983a8231d17c3405"
+},
+{
+"chemin": "models/sterling/ubs_briefcase.vvd",
+"addon": "cash_logistics_system",
+"taille": 254592,
+"sha256": "1dcb0a761b4079ff2b029f89d60330255815637730ef6bffac3eefac730d3c79"
+},
+{
+"chemin": "models/sterling/ubs_money.dx80.vtx",
+"addon": "cash_logistics_system",
+"taille": 429,
+"sha256": "7f2e31f9478e6776a301384ae7c1c4fba5bc500c50bba75a9ed6e23e3d9412c9"
+},
+{
+"chemin": "models/sterling/ubs_money.dx90.vtx",
+"addon": "cash_logistics_system",
+"taille": 429,
+"sha256": "a97386374d04b531e03dcee01a3315d45a9d1c54b340dc7ed79e1378f15b86a0"
+},
+{
+"chemin": "models/sterling/ubs_money.mdl",
+"addon": "cash_logistics_system",
+"taille": 1764,
+"sha256": "701c7b8a096ae8f3d44a8a92e119f014d38ca4a2844d2cf675ff21aabca9a38c"
+},
+{
+"chemin": "models/sterling/ubs_money.phy",
+"addon": "cash_logistics_system",
+"taille": 705,
+"sha256": "3e983c9421d9958c66c0b1d6dca120e676dc381edad950ef3a30dc1305921f52"
+},
+{
+"chemin": "models/sterling/ubs_money.sw.vtx",
+"addon": "cash_logistics_system",
+"taille": 421,
+"sha256": "dcc34583a6e0e9e8df96efe66a1546cd0806eaad6659145101c136cc4c775736"
+},
+{
+"chemin": "models/sterling/ubs_money.vvd",
+"addon": "cash_logistics_system",
+"taille": 1600,
+"sha256": "9a4fde965eb305c25c92997e26d75d99f0a03fb6570e1bed272a91a0d70ee466"
+},
+{
+"chemin": "models/sterling/ubs_moneyband.dx80.vtx",
+"addon": "cash_logistics_system",
+"taille": 429,
+"sha256": "677633dffe771d803f5b91ef7fb78d85a41cfd7fb3df567513d6c203d903d2f4"
+},
+{
+"chemin": "models/sterling/ubs_moneyband.dx90.vtx",
+"addon": "cash_logistics_system",
+"taille": 429,
+"sha256": "c2e866d61b5f25b4639ee2a4fbcf725496562dca73c5b2468fd29955c8c56bd7"
+},
+{
+"chemin": "models/sterling/ubs_moneyband.mdl",
+"addon": "cash_logistics_system",
+"taille": 1768,
+"sha256": "3d312c23c6ed746d0cdd5576d2f5f7ea7fcf6d6a82368b8a0e3431ccabc69fdb"
+},
+{
+"chemin": "models/sterling/ubs_moneyband.phy",
+"addon": "cash_logistics_system",
+"taille": 705,
+"sha256": "045d2cc7e0702f46f216acfdedb272a2c89cc3c9302b30eac3f8bce6557d8f66"
+},
+{
+"chemin": "models/sterling/ubs_moneyband.sw.vtx",
+"addon": "cash_logistics_system",
+"taille": 421,
+"sha256": "bd886c030bd882be2ae9b3119c1854be9f68e5b8016381417e264fe7a475ae94"
+},
+{
+"chemin": "models/sterling/ubs_moneyband.vvd",
+"addon": "cash_logistics_system",
+"taille": 1600,
+"sha256": "92ac4b91191525d87438ff13a5829071c1adad4d11b4f96b226d61f5fe6118b2"
+},
+{
+"chemin": "models/sterling/ubs_safe.dx80.vtx",
+"addon": "cash_logistics_system",
+"taille": 130799,
+"sha256": "c2b1406eb1f91663ee716fd8330e8890afb43b0c784ca9dbe8b555d136f14a2c"
+},
+{
+"chemin": "models/sterling/ubs_safe.dx90.vtx",
+"addon": "cash_logistics_system",
+"taille": 130799,
+"sha256": "ea8fade01911f31bc577818ed6bbc4d407953fa431b36e4cabaa3363822e3b8e"
+},
+{
+"chemin": "models/sterling/ubs_safe.mdl",
+"addon": "cash_logistics_system",
+"taille": 7760,
+"sha256": "add2a01f160a0fa3edddca549dd826631d36e0768c73e3a93936124578f26ec4"
+},
+{
+"chemin": "models/sterling/ubs_safe.phy",
+"addon": "cash_logistics_system",
+"taille": 706,
+"sha256": "258bf64ee93114b3da615fbfe0104f5fefb9dab67832fc5fee7f8daf3eade23f"
+},
+{
+"chemin": "models/sterling/ubs_safe.sw.vtx",
+"addon": "cash_logistics_system",
+"taille": 130719,
+"sha256": "01569edf58ababbe47dabefe58e56ccb47ff91deac5c4345fd393c462155642b"
+},
+{
+"chemin": "models/sterling/ubs_safe.vvd",
+"addon": "cash_logistics_system",
+"taille": 556096,
+"sha256": "2fbc59907807666ea2d90686d7ad96b35d776c7c0e1192a3a75a24e4f17b601f"
+},
+{
+"chemin": "models/sterling/w_ubs_money.dx80.vtx",
+"addon": "cash_logistics_system",
+"taille": 429,
+"sha256": "89dd248644486aa82d99cd7d3c34842e124fc7e6a9dec59336b83499cfc4946e"
+},
+{
+"chemin": "models/sterling/w_ubs_money.dx90.vtx",
+"addon": "cash_logistics_system",
+"taille": 429,
+"sha256": "b856e1a850156ef8af2ce212495acbe15426c0d606ec708895d99be417468e69"
+},
+{
+"chemin": "models/sterling/w_ubs_money.mdl",
+"addon": "cash_logistics_system",
+"taille": 1776,
+"sha256": "2b87eef30dda3d1a3344dfae265c68ed531636dfe42a0f337dd79eaf5de2d934"
+},
+{
+"chemin": "models/sterling/w_ubs_money.phy",
+"addon": "cash_logistics_system",
+"taille": 699,
+"sha256": "47f6bb2c6d761e8045e927ce14782248b00d3c0d8dd02c499743b361804b07a6"
+},
+{
+"chemin": "models/sterling/w_ubs_money.sw.vtx",
+"addon": "cash_logistics_system",
+"taille": 421,
+"sha256": "c8f531ebca8b3b11ee5372a03accf18645981db0fba48441bd337f92ae769854"
+},
+{
+"chemin": "models/sterling/w_ubs_money.vvd",
+"addon": "cash_logistics_system",
+"taille": 1600,
+"sha256": "94552faea0193c81fb281a007fffc8f3173a826c988e517693a56e19d9e0de1b"
+},
+{
+"chemin": "resource/fonts/Rajdhani-Bold.ttf",
+"addon": "cash_logistics_system",
+"taille": 400680,
+"sha256": "691470dd3286a14e9677940d0bf75796179841ba5215cbda1a2c8910a3226afd"
+},
+{
+"chemin": "resource/fonts/Rajdhani-Regular.ttf",
+"addon": "cash_logistics_system",
+"taille": 377860,
+"sha256": "6e1fc228a8318251a6e569502ec57bac1e4656c582f92f59ccecc4688e039b98"
+},
+{
+"chemin": "sound/ultimate_brinks_system/ubs_robberymusic.mp3",
+"addon": "cash_logistics_system",
+"taille": 517059,
+"sha256": "269b8ef7570edfb7cae9c59e108e25fdd406214f5268aa10aba19b1c4906d708"
+},
+{
+"chemin": "sound/ultimate_brinks_system/ubs_safeopen.mp3",
+"addon": "cash_logistics_system",
+"taille": 22613,
+"sha256": "4423088f59ece27f496bc6daaa75149e96a5a2ce37f3a0d49c553c18a2f04d93"
+},
+{
+"chemin": "sound/ultimate_brinks_system/ubs_success.mp3",
+"addon": "cash_logistics_system",
+"taille": 52706,
+"sha256": "b0df6755f34980ee3c058f89bc36e4ee97b0592c5693b3f8f6d23253a1294cd8"
+},
+{
+"chemin": "materials/blackout_f4/jobs/agriculteur.png",
+"addon": "f4_blackout-restyled",
+"taille": 96967,
+"sha256": "a8d7636a0ed036d1ffb18511bd139e8a6170ef7a21258e15181f55ff839183b1"
+},
+{
+"chemin": "materials/blackout_f4/jobs/avocat.png",
+"addon": "f4_blackout-restyled",
+"taille": 65085,
+"sha256": "7a5e805fd1b8fe73c2aaaa02c1dd8ca6a567565d35da15407626489c0ca15cf1"
+},
+{
+"chemin": "materials/blackout_f4/jobs/banquier.png",
+"addon": "f4_blackout-restyled",
+"taille": 61751,
+"sha256": "7fb135df6a17aa1ce569f65f495ffa69297fc0d79dff637aaf2af4d8ed17a023"
+},
+{
+"chemin": "materials/blackout_f4/jobs/braqueur.png",
+"addon": "f4_blackout-restyled",
+"taille": 79681,
+"sha256": "fd05b605df77bf10199dbfce0c6a10ddda7939a26c444338475dcc6dcd70a781"
+},
+{
+"chemin": "materials/blackout_f4/jobs/depanneur.png",
+"addon": "f4_blackout-restyled",
+"taille": 67780,
+"sha256": "1f137999453b7b358b1386718e50ebb2ec7de4644ffd81e2ba9c5984a033c72e"
+},
+{
+"chemin": "materials/blackout_f4/jobs/eboueur.png",
+"addon": "f4_blackout-restyled",
+"taille": 68287,
+"sha256": "43e6e0465bfd2e628e06b67c33363d531b9724bf02d34ef2605daa287937c56c"
+},
+{
+"chemin": "materials/blackout_f4/jobs/fabricant-de-meth.png",
+"addon": "f4_blackout-restyled",
+"taille": 64876,
+"sha256": "d59bedbaa0e86e5b951c10075e2ce544f767dfb8bae880dd2c60a1d86af96fc4"
+},
+{
+"chemin": "materials/blackout_f4/jobs/gangster.png",
+"addon": "f4_blackout-restyled",
+"taille": 71493,
+"sha256": "1a7a216a314bf8d2a79439ef97e34a2fbeade770114fcb9d78c19fc08f052615"
+},
+{
+"chemin": "materials/blackout_f4/jobs/gendarme-adjoint-volontaire.png",
+"addon": "f4_blackout-restyled",
+"taille": 50338,
+"sha256": "4657abd879de4c111a98bfae36a8a53a7c7f0a6ee2b37d9fc21373946e0d83b8"
+},
+{
+"chemin": "materials/blackout_f4/jobs/gendarme.png",
+"addon": "f4_blackout-restyled",
+"taille": 55071,
+"sha256": "bc05967212f9aae6275f2895c152532942eab4fa368943976d4f570895b868ff"
+},
+{
+"chemin": "materials/blackout_f4/jobs/gign.png",
+"addon": "f4_blackout-restyled",
+"taille": 71087,
+"sha256": "1b4df78e315e1afee4f5c0499701216a05f49bb4c9fefe03ef4c321b7f81d6b5"
+},
+{
+"chemin": "materials/blackout_f4/jobs/habitant.png",
+"addon": "f4_blackout-restyled",
+"taille": 65500,
+"sha256": "8e0e771bd3e4fe95f3c9cdff0f083fc3fb017bf318908a5306936470cde969a6"
+},
+{
+"chemin": "materials/blackout_f4/jobs/logo.png",
+"addon": "f4_blackout-restyled",
+"taille": 42255,
+"sha256": "aecf4d84a247b1881a90cfeab71cc6f2552ebb2051f51d80ab2d2c44ca9747c5"
+},
+{
+"chemin": "materials/blackout_f4/jobs/psig.png",
+"addon": "f4_blackout-restyled",
+"taille": 64178,
+"sha256": "549cd6b01bae047bb57fc71e39be975ff83beee9d5f6e6364d6f59086c1f2442"
+},
+{
+"chemin": "materials/blackout_f4/jobs/samu.png",
+"addon": "f4_blackout-restyled",
+"taille": 59369,
+"sha256": "b5b500da9409f5928a2141fb49d18d6c940a8ffb9316c0cbb04e621a62d8121d"
+},
+{
+"chemin": "materials/blackout_f4/jobs/staff.png",
+"addon": "f4_blackout-restyled",
+"taille": 80386,
+"sha256": "f8f7e1e2abed0791926065c673f4361ae2d85656182b4b8f3dafe7ac436cc960"
+},
+{
+"chemin": "materials/blackout_f4/jobs/yakuza.png",
+"addon": "f4_blackout-restyled",
+"taille": 67286,
+"sha256": "63212e5b8890019dcf478b64d2ea25c2a83473120793d14b4f7f6a219dc11591"
+},
+{
+"chemin": "resource/fonts/Rajdhani-Bold.ttf",
+"addon": "improved_admin_system",
+"taille": 373192,
+"sha256": "fa91f4986c007800dedc99ca1444298a0f06122f65085fa7cbce724e356aa964"
+},
+{
+"chemin": "resource/fonts/Rajdhani-Medium.ttf",
+"addon": "improved_admin_system",
+"taille": 357884,
+"sha256": "d119c8f8ab649ada6a925e21a1636ffedc8ccd762d877076c2feaf3a39c98461"
+},
+{
+"chemin": "materials/models/lockpeek/lockpick.vmt",
+"addon": "lockpeek",
+"taille": 509,
+"sha256": "b5ccebd476c9b194f2658c32770ee20c09879501d7d80744168ed22dc09f7ed8"
+},
+{
+"chemin": "materials/models/lockpeek/lockpick.vtf",
+"addon": "lockpeek",
+"taille": 1398336,
+"sha256": "d6a2fbcda232710d3734b9448b177dc2b2f88a25dada3251e753086bd844fb11"
+},
+{
+"chemin": "materials/models/lockpeek/lockpick_height.vtf",
+"addon": "lockpeek",
+"taille": 699272,
+"sha256": "4d6ff43e4ec0c244f1d9db477d6f1cfe8e7deebfe4494322f503e2cc01aab7a6"
+},
+{
+"chemin": "materials/models/lockpeek/lockpick_normal.vtf",
+"addon": "lockpeek",
+"taille": 699272,
+"sha256": "0e5d10d7d86843dfe80637b9b82fa3a589e7ef1a9dc22246c3dee2fe1ecb2810"
+},
+{
+"chemin": "materials/models/lockpeek/lockpick_specular.vtf",
+"addon": "lockpeek",
+"taille": 699272,
+"sha256": "16df4ade6a87718199169a414897819409109effbfeb3087fd9149da9d8382ef"
+},
+{
+"chemin": "materials/models/lockpeek/pristine_lockpick.vmt",
+"addon": "lockpeek",
+"taille": 528,
+"sha256": "52c862f4b2f171b29642701838efbc6ebba06c784ddea56c30cfcb27ef8f484c"
+},
+{
+"chemin": "materials/models/lockpeek/pristine_lockpick.vtf",
+"addon": "lockpeek",
+"taille": 1398352,
+"sha256": "065a056fe393ac11b7ba615c8440e59618e7ba1743bcaa60fbc7a286f850b484"
+},
+{
+"chemin": "materials/models/lockpeek/pristine_lockpick_height.vtf",
+"addon": "lockpeek",
+"taille": 1398352,
+"sha256": "4110fe3bb08882bcae35fc5583ab30c407687decf23dfa1e78c6f8262003b7d3"
+},
+{
+"chemin": "materials/models/lockpeek/pristine_lockpick_normal.vtf",
+"addon": "lockpeek",
+"taille": 1398352,
+"sha256": "9c72767fb20ffacb1a404765c3f4a3eb7321afe1a3b73700f4529deaa3d041a7"
+},
+{
+"chemin": "materials/models/lockpeek/pristine_lockpick_specular.vtf",
+"addon": "lockpeek",
+"taille": 1398352,
+"sha256": "8866807f4bab16e1f987e36032c91f552fb10756728087298d121a7f3ee911f9"
+},
+{
+"chemin": "materials/models/lockpeek/rusty_lockpick.vmt",
+"addon": "lockpeek",
+"taille": 541,
+"sha256": "6e4b2e45904c3055fbda8857c64b7d60f4e2be2294268f34d5718d2f9f7d6db5"
+},
+{
+"chemin": "materials/models/lockpeek/rusty_lockpick.vtf",
+"addon": "lockpeek",
+"taille": 1398352,
+"sha256": "0d6010ae83bd819204200a8713baf13e9b0ffc2c59580b240255e6322d5bd9b9"
+},
+{
+"chemin": "materials/models/lockpeek/rusty_lockpick_height.vtf",
+"addon": "lockpeek",
+"taille": 1398352,
+"sha256": "9e485d4057a6f04cf8924504a46bc17b112e454c4d056b1a9cb7ae2c686ef7c8"
+},
+{
+"chemin": "materials/models/lockpeek/rusty_lockpick_normal.vtf",
+"addon": "lockpeek",
+"taille": 1398352,
+"sha256": "87a0d3a429f599d5da9e450a510accbdbde37b5c96fa33ce8a624d3fec18557c"
+},
+{
+"chemin": "materials/models/lockpeek/rusty_lockpick_specular.vtf",
+"addon": "lockpeek",
+"taille": 1398352,
+"sha256": "6bfdf7f8d1b8ecc29bfb0371164fe28ed2576fc30af051ca216a851ad6bbc078"
+},
+{
+"chemin": "materials/models/lockpeek/screwdriver.vmt",
+"addon": "lockpeek",
+"taille": 480,
+"sha256": "ed81088f2e7d0531a403a3fbb4f8e0bbdaceac5904dd110ad9cff346f3a60282"
+},
+{
+"chemin": "materials/models/lockpeek/screwdriver.vtf",
+"addon": "lockpeek",
+"taille": 2796424,
+"sha256": "0643f0fc92c6e12af5accd7b9c89507911ad89eca2d39e2e422309c9530c1034"
+},
+{
+"chemin": "materials/models/lockpeek/screwdriver_height.vtf",
+"addon": "lockpeek",
+"taille": 2796424,
+"sha256": "12265a612b1048d6bc67b1b57b6f472ae8cb60e234a6c92e9172c3818a165d56"
+},
+{
+"chemin": "materials/models/lockpeek/screwdriver_normal.vtf",
+"addon": "lockpeek",
+"taille": 2796424,
+"sha256": "09d409303dde50427b1bb891da41261bd387fa051ff74c46dfd5353f8485ff8b"
+},
+{
+"chemin": "materials/models/lockpeek/screwdriver_specular.vtf",
+"addon": "lockpeek",
+"taille": 2796424,
+"sha256": "6a03789d32ec183113966cec07876c467248442832cebbcff13c418b44d607c8"
+},
+{
+"chemin": "materials/vgui/entities/lockpick.vmt",
+"addon": "lockpeek",
+"taille": 104,
+"sha256": "c7dec736fd12f6d9ef06a67df2e1987300e82587f182bbb3fc3496e93eb5f095"
+},
+{
+"chemin": "materials/vgui/entities/lockpick.vtf",
+"addon": "lockpeek",
+"taille": 349760,
+"sha256": "799afd1d9ec9ace4fbf4c43f4bea88e398a497639d1efbe2e025e79ab06f3e95"
+},
+{
+"chemin": "models/lockpeek/c_screwdriver.dx80.vtx",
+"addon": "lockpeek",
+"taille": 77766,
+"sha256": "bb56390fc8f33267656faf3a9b1608f89e3b41429f1dd1a818c7daeb2dd20d27"
+},
+{
+"chemin": "models/lockpeek/c_screwdriver.dx90.vtx",
+"addon": "lockpeek",
+"taille": 77766,
+"sha256": "7dd90ad141d0be624745b458aeb754f92126a2f2c362d06566f36b61572427fc"
+},
+{
+"chemin": "models/lockpeek/c_screwdriver.mdl",
+"addon": "lockpeek",
+"taille": 22544,
+"sha256": "47c77b041c89f008db824579dc0c32b49a05cb4f0aacb08106be31dfd2993024"
+},
+{
+"chemin": "models/lockpeek/c_screwdriver.sw.vtx",
+"addon": "lockpeek",
+"taille": 77758,
+"sha256": "1b99c82fbfad0e4255cb0c7458a574456ef482dd12dd57b3fbff4ddc81ea46a6"
+},
+{
+"chemin": "models/lockpeek/c_screwdriver.vvd",
+"addon": "lockpeek",
+"taille": 253056,
+"sha256": "ff25334d36b718e57afe26ff6e039961cf6a79e02a3a9a9643b8de58871052f6"
+},
+{
+"chemin": "models/lockpeek/lockpick.dx80.vtx",
+"addon": "lockpeek",
+"taille": 115050,
+"sha256": "8c3ba29d19e2994b84e486f95b7c318f9a2861bbc791c069ce2a83237acbc0ab"
+},
+{
+"chemin": "models/lockpeek/lockpick.dx90.vtx",
+"addon": "lockpeek",
+"taille": 115050,
+"sha256": "d472088620d7daddafab1ce3ba24d0dfbf7033aced9ce56dd3715f1afb814e38"
+},
+{
+"chemin": "models/lockpeek/lockpick.mdl",
+"addon": "lockpeek",
+"taille": 4888,
+"sha256": "49efae712fa1de29101b03b593415bc7e38558c306b328f5c123452cc5055e2b"
+},
+{
+"chemin": "models/lockpeek/lockpick.phy",
+"addon": "lockpeek",
+"taille": 1024,
+"sha256": "afc38d10194cb615ea0fc5b532dcdb8ccbfc5be572695dee7f8b7999ac344807"
+},
+{
+"chemin": "models/lockpeek/lockpick.sw.vtx",
+"addon": "lockpeek",
+"taille": 115018,
+"sha256": "040b3f5873c8e14ae798652d5e44557527bf3136401287aab44144c1bd5257a9"
+},
+{
+"chemin": "models/lockpeek/lockpick.vvd",
+"addon": "lockpeek",
+"taille": 388992,
+"sha256": "abd33d9a6847dcd4ecfeb0ccdc5062cf302484806ce10e78ca7aa5266b24777d"
+},
+{
+"chemin": "models/lockpeek/w_screwdriver.dx80.vtx",
+"addon": "lockpeek",
+"taille": 77766,
+"sha256": "3af2830cadb15a5b24831495e8da4d8d812cfb07e69f3cf11cb55d7d63787afc"
+},
+{
+"chemin": "models/lockpeek/w_screwdriver.dx90.vtx",
+"addon": "lockpeek",
+"taille": 77766,
+"sha256": "98433ea64c6e28dd0f6eb9e506d23a98562f43b0deb26042cb254d8ed9bdbe0e"
+},
+{
+"chemin": "models/lockpeek/w_screwdriver.mdl",
+"addon": "lockpeek",
+"taille": 1824,
+"sha256": "aaaca4d529c9355470c576fca431032766acece078aca2604200a594505a0f65"
+},
+{
+"chemin": "models/lockpeek/w_screwdriver.phy",
+"addon": "lockpeek",
+"taille": 1277,
+"sha256": "d1b2c7c862eed2305c26adc17437e5f0dfc3be24c2c09a68f79def7cf40b6a71"
+},
+{
+"chemin": "models/lockpeek/w_screwdriver.sw.vtx",
+"addon": "lockpeek",
+"taille": 77758,
+"sha256": "7bc4355b52bd3c4eb240910b6795f36ccea6fc5fd452b6d36e09953a258ad999"
+},
+{
+"chemin": "models/lockpeek/w_screwdriver.vvd",
+"addon": "lockpeek",
+"taille": 253056,
+"sha256": "09ec91bbb58f883796aa563c684fbd4fd61d9b31f765ae1e8969782b31408be0"
+},
+{
+"chemin": "sound/lockpeek/cylindersqueak/ui_lockpicking_cylindersqueak_01.wav",
+"addon": "lockpeek",
+"taille": 26446,
+"sha256": "fcb8e8992bce8f25340ba2c3670004ddafc4ffc519ffe1758fded7ba0407f6b7"
+},
+{
+"chemin": "sound/lockpeek/cylindersqueak/ui_lockpicking_cylindersqueak_02.wav",
+"addon": "lockpeek",
+"taille": 25710,
+"sha256": "78dd0c4875ee968d96cee684170492edc65b5784cc41a6b406491ff27231cf2f"
+},
+{
+"chemin": "sound/lockpeek/cylindersqueak/ui_lockpicking_cylindersqueak_03.wav",
+"addon": "lockpeek",
+"taille": 27716,
+"sha256": "918e3cf624ea9474dd0c635b4dba99b234a18400ebe15bd04e35c7f160691e6c"
+},
+{
+"chemin": "sound/lockpeek/cylindersqueak/ui_lockpicking_cylindersqueak_04.wav",
+"addon": "lockpeek",
+"taille": 25940,
+"sha256": "a6099aad3f05e43dc2c539c62435d7401b892ec22f81bcb394ae8719c450f3bb"
+},
+{
+"chemin": "sound/lockpeek/cylindersqueak/ui_lockpicking_cylindersqueak_05.wav",
+"addon": "lockpeek",
+"taille": 21428,
+"sha256": "c6d18079a2e8f3119c6e9b39231cd30b7affec52ef6bf865903625b8eef1f38b"
+},
+{
+"chemin": "sound/lockpeek/cylindersqueak/ui_lockpicking_cylindersqueak_06.wav",
+"addon": "lockpeek",
+"taille": 29966,
+"sha256": "62158a78018fd1fdac2c669866d3f84c9e6eb77579d7bc0cf97fd3a09a2c4178"
+},
+{
+"chemin": "sound/lockpeek/cylindersqueak/ui_lockpicking_cylindersqueak_07.wav",
+"addon": "lockpeek",
+"taille": 41664,
+"sha256": "6b11cfd5dcdb77efc8e83d67c8ceff8684593e91f06376eef6c0d7d8646684d6"
+},
+{
+"chemin": "sound/lockpeek/cylinderturn/ui_lockpicking_cylinderturn_01.wav",
+"addon": "lockpeek",
+"taille": 44904,
+"sha256": "a7a738517454e97a3937eead3df5db339debcd2f36cc59ca277832542dacec66"
+},
+{
+"chemin": "sound/lockpeek/cylinderturn/ui_lockpicking_cylinderturn_02.wav",
+"addon": "lockpeek",
+"taille": 39732,
+"sha256": "918e32833ff5a3e64366b0368bdfda60b472ede34d10ada4ef5ebefab0204ca9"
+},
+{
+"chemin": "sound/lockpeek/cylinderturn/ui_lockpicking_cylinderturn_03.wav",
+"addon": "lockpeek",
+"taille": 39912,
+"sha256": "757e31d39e75f4505625a9a23282d5a91e7d01e40de3bea818a3b350cd92f07d"
+},
+{
+"chemin": "sound/lockpeek/cylinderturn/ui_lockpicking_cylinderturn_04.wav",
+"addon": "lockpeek",
+"taille": 38318,
+"sha256": "5caf80cb98dad80ae64434a8a536a6e19855cd475a4963454a6039064ef96b50"
+},
+{
+"chemin": "sound/lockpeek/cylinderturn/ui_lockpicking_cylinderturn_05.wav",
+"addon": "lockpeek",
+"taille": 44874,
+"sha256": "60d03a177ef790952e007df9a47e191a8d146067afa1a21f4cff5787ea8ba793"
+},
+{
+"chemin": "sound/lockpeek/cylinderturn/ui_lockpicking_cylinderturn_06.wav",
+"addon": "lockpeek",
+"taille": 45298,
+"sha256": "1f78a55cfffed2507ea3df6f779b595c739215f8a4194a2dff7b2acffa5291dc"
+},
+{
+"chemin": "sound/lockpeek/cylinderturn/ui_lockpicking_cylinderturn_07.wav",
+"addon": "lockpeek",
+"taille": 39096,
+"sha256": "b22a95f1e40385cef58ec7d7eedae481359e229c40cc30edf57301e09a989303"
+},
+{
+"chemin": "sound/lockpeek/cylinderturn/ui_lockpicking_cylinderturn_08.wav",
+"addon": "lockpeek",
+"taille": 49308,
+"sha256": "4a9afbb2f65deb4f3f931c95279851150bc3136387a4b2dc014f2f82d29bafca"
+},
+{
+"chemin": "sound/lockpeek/enter/ui_lockpicking_enter_01.wav",
+"addon": "lockpeek",
+"taille": 116598,
+"sha256": "8a58f42508072bef65ab33a73bd29106635fbe194bcbe761a79634347bc3d293"
+},
+{
+"chemin": "sound/lockpeek/pickbreak/ui_lockpicking_pickbreak_01.wav",
+"addon": "lockpeek",
+"taille": 72018,
+"sha256": "25b40cd37f2028cf0084b1a96754432e5dc2906ae44ea33fa2602d3de23b8f06"
+},
+{
+"chemin": "sound/lockpeek/pickbreak/ui_lockpicking_pickbreak_02.wav",
+"addon": "lockpeek",
+"taille": 64102,
+"sha256": "7f8a1acec6d7b36f3ca44b8fdcd290fa8227c197902c561b7b3b916627a58d22"
+},
+{
+"chemin": "sound/lockpeek/pickbreak/ui_lockpicking_pickbreak_03.wav",
+"addon": "lockpeek",
+"taille": 69382,
+"sha256": "37a6f0f431624ebc02114c55cb5a805dcefd9220146de17ff8cf5577d30a2879"
+},
+{
+"chemin": "sound/lockpeek/pickmovement/ui_lockpicking_pickmovement_01.wav",
+"addon": "lockpeek",
+"taille": 51414,
+"sha256": "cd87addc954fa82aabdf8352da1aecd2668f838d88c0851c9e2de5e1ba52579d"
+},
+{
+"chemin": "sound/lockpeek/pickmovement/ui_lockpicking_pickmovement_02.wav",
+"addon": "lockpeek",
+"taille": 40984,
+"sha256": "0a18cafc27ab0a1520eb54550ac714790eb005944384c889903b34df56cad9da"
+},
+{
+"chemin": "sound/lockpeek/pickmovement/ui_lockpicking_pickmovement_03.wav",
+"addon": "lockpeek",
+"taille": 54510,
+"sha256": "6f6a9206eac6841e7d688c710b8a0720e9fe76aa7a03bd0f892dbd991f22f89d"
+},
+{
+"chemin": "sound/lockpeek/pickmovement/ui_lockpicking_pickmovement_04.wav",
+"addon": "lockpeek",
+"taille": 49790,
+"sha256": "941dc569f4780b6a54922de532a4eb58b22dd7874ed918389ad717dc06ee1099"
+},
+{
+"chemin": "sound/lockpeek/pickmovement/ui_lockpicking_pickmovement_05.wav",
+"addon": "lockpeek",
+"taille": 42526,
+"sha256": "c93724d30d6a4eb95c8db9a5aabc730fd6ec1ab2fd5c064c57c9223758c263a2"
+},
+{
+"chemin": "sound/lockpeek/pickmovement/ui_lockpicking_pickmovement_06.wav",
+"addon": "lockpeek",
+"taille": 43260,
+"sha256": "7c572b84dfa6d96a6819dcce6a8510bf4d6ac6931646b4b445ce5d1bbe44c0ee"
+},
+{
+"chemin": "sound/lockpeek/pickmovement/ui_lockpicking_pickmovement_07.wav",
+"addon": "lockpeek",
+"taille": 48980,
+"sha256": "20acf0054c05da2e1657947b44bf611bb817019bd77a73df468d82fab9f12ea8"
+},
+{
+"chemin": "sound/lockpeek/pickmovement/ui_lockpicking_pickmovement_08.wav",
+"addon": "lockpeek",
+"taille": 36098,
+"sha256": "fe667404d4b69cb96ab51fd8104799e194101d0459e304b83bc600f64152a66c"
+},
+{
+"chemin": "sound/lockpeek/pickmovement/ui_lockpicking_pickmovement_09.wav",
+"addon": "lockpeek",
+"taille": 42778,
+"sha256": "53f7ea450e6a63783bd137e3d1085bf24afdfe32b031ede12d19769249e7c63f"
+},
+{
+"chemin": "sound/lockpeek/pickmovement/ui_lockpicking_pickmovement_10.wav",
+"addon": "lockpeek",
+"taille": 52796,
+"sha256": "0e0cf8cef35eaf62c5be740c0a2068583be4ab69f8b55bd9fadec4eaf442a3eb"
+},
+{
+"chemin": "sound/lockpeek/pickmovement/ui_lockpicking_pickmovement_11.wav",
+"addon": "lockpeek",
+"taille": 49202,
+"sha256": "7b6e498559d3989882f9cb4bb37234005f335fd9c74f9f922d1192e48ec17134"
+},
+{
+"chemin": "sound/lockpeek/pickmovement/ui_lockpicking_pickmovement_12.wav",
+"addon": "lockpeek",
+"taille": 63504,
+"sha256": "c2b7b52d4e692a8d2714560a200506b334770e16f871922955d2ed108a961ad2"
+},
+{
+"chemin": "sound/lockpeek/picktensionlpm/ui_lockpicking_picktension_01_lpm.wav",
+"addon": "lockpeek",
+"taille": 207838,
+"sha256": "898b11d2e6f10ef6ecef1720c79c948b7fbfa4b2242ebb67c9ee529f51a45db6"
+},
+{
+"chemin": "sound/lockpeek/unlock/ui_lockpicking_unlock_01.wav",
+"addon": "lockpeek",
+"taille": 105716,
+"sha256": "603a33a0e8db800908a8563e20c92fdcb4fcacd0770de4076dd3a8d25a7a9894"
+},
+{
+"chemin": "sound/lockpeek/unlock/ui_lockpicking_unlock_02.wav",
+"addon": "lockpeek",
+"taille": 83284,
+"sha256": "cba303bc6033291f6faa16b7f90be16310f6ea10c675de1a99d38fd10c8fce4d"
+},
+{
+"chemin": "sound/lockpeek/unlock/ui_lockpicking_unlock_03.wav",
+"addon": "lockpeek",
+"taille": 80662,
+"sha256": "a9ccd669e49c5351325764ef2bab4417a08e4fa9584c92e71c883470ffc5d856"
+},
+{
+"chemin": "materials/vgui/lordi/darkrp/police_radio_off.png",
+"addon": "police_radio",
+"taille": 3144,
+"sha256": "7c540cbd66f56c996d10126c75f8b5f466f4fe9fb308229135f77438e34c303a"
+},
+{
+"chemin": "materials/vgui/lordi/darkrp/police_radio_on.png",
+"addon": "police_radio",
+"taille": 4674,
+"sha256": "611960792606164023fe7870e632d113a344efbb59fa21ada1cd040878b39212"
+}
+]
+}
