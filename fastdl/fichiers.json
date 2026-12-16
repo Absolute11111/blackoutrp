@@ -1,0 +1,5347 @@
+{
+ "genere": "2026-12-16 23:21",
+ "sans_originaux": true,
+ "fichiers": [
+  {
+   "chemin": "materials/atc/atc_logo_big.png",
+   "addon": "atc_online_bank",
+   "taille": 2701,
+   "taille_bz2": 3119,
+   "sha256": "cd6fd14d004feb035faffe56d3d897de423417537317c1779193a69f9bf6a33f"
+  },
+  {
+   "chemin": "materials/atc/atc_logo_small.png",
+   "addon": "atc_online_bank",
+   "taille": 1060,
+   "taille_bz2": 1316,
+   "sha256": "af07990902b6bb065c1e7e6ad41a1481bacc8148e5e09bb7fff90d5a3fa6f10e"
+  },
+  {
+   "chemin": "materials/atc/card.png",
+   "addon": "atc_online_bank",
+   "taille": 1700,
+   "taille_bz2": 2009,
+   "sha256": "53ae50a7e17131bf9b071d9967c7b49119c4e38ec2e08581874150f5a8adc7ff"
+  },
+  {
+   "chemin": "materials/atc/card_black.png",
+   "addon": "atc_online_bank",
+   "taille": 22799,
+   "taille_bz2": 23268,
+   "sha256": "c17b8916acf58adf57694379fb2c2afe8a90e3b299d3d1712c477608f3688931"
+  },
+  {
+   "chemin": "materials/atc/card_gold.png",
+   "addon": "atc_online_bank",
+   "taille": 34495,
+   "taille_bz2": 34982,
+   "sha256": "0262c76b4a023b09b68314b21a3eb8053e6863a8ca00d184654b2ee56dd3b610"
+  },
+  {
+   "chemin": "materials/atc/card_red.png",
+   "addon": "atc_online_bank",
+   "taille": 33901,
+   "taille_bz2": 34396,
+   "sha256": "f2f0de2eab7d95c54abdb757505a50710fbab61f3c63dac0c1a525525738db24"
+  },
+  {
+   "chemin": "materials/atc/deposit.png",
+   "addon": "atc_online_bank",
+   "taille": 1847,
+   "taille_bz2": 2253,
+   "sha256": "c923d7fe8d899789620e64bb40aa098c85745bd44daa8c3a069fff9255cc343b"
+  },
+  {
+   "chemin": "materials/atc/deposits.png",
+   "addon": "atc_online_bank",
+   "taille": 2229,
+   "taille_bz2": 2525,
+   "sha256": "2002273cd39cefb07431ec4eb5c7cc2089940914a43b9ee3ec322b09db09a763"
+  },
+  {
+   "chemin": "materials/atc/history.png",
+   "addon": "atc_online_bank",
+   "taille": 5409,
+   "taille_bz2": 5870,
+   "sha256": "bac5e4179ef08f37a19d09621e67ea3aed2f1b830f4dd6ce8db5b54f769e0f00"
+  },
+  {
+   "chemin": "materials/atc/take_cash.png",
+   "addon": "atc_online_bank",
+   "taille": 2339,
+   "taille_bz2": 2735,
+   "sha256": "04055c4661e974a3cff668abdde1ee091f408172f47da9cf25b6f674f75ae2b5"
+  },
+  {
+   "chemin": "materials/atc/transfer.png",
+   "addon": "atc_online_bank",
+   "taille": 2844,
+   "taille_bz2": 3284,
+   "sha256": "659a3c907a305dc4b588ccda33bfc8d1f26ca970c2f810b1ec5250eefca68703"
+  },
+  {
+   "chemin": "materials/atlaschat/check.png",
+   "addon": "atlaschat",
+   "taille": 18852,
+   "taille_bz2": 2121,
+   "sha256": "3e15e5deb46393cdb1d24a89c31b5d035e499aec6b39717fe539930116a9a7a8"
+  },
+  {
+   "chemin": "materials/atlaschat/cross.png",
+   "addon": "atlaschat",
+   "taille": 21416,
+   "taille_bz2": 5290,
+   "sha256": "1c9485bbe80c8a45c55e70784faa62e4f2276ef88fc2612e00fb480038f8742a"
+  },
+  {
+   "chemin": "materials/atlaschat/emotes.png",
+   "addon": "atlaschat",
+   "taille": 18852,
+   "taille_bz2": 2205,
+   "sha256": "5486bf01edf711b8e7caab7df2f477dfb701bd7548b91acc46451f0341cb4a48"
+  },
+  {
+   "chemin": "materials/atlaschat/emoticons/gaben.png",
+   "addon": "atlaschat",
+   "taille": 10131,
+   "taille_bz2": 10535,
+   "sha256": "67784b41bf8ece7ec8b1f6a0024c21be7535d95af0fffd30c2fa58d63baa77c9"
+  },
+  {
+   "chemin": "materials/atlaschat/emoticons/garry.png",
+   "addon": "atlaschat",
+   "taille": 6708,
+   "taille_bz2": 7165,
+   "sha256": "90935911d8c7967852454e78c75b16164815e2849d841926cc1f0b2762083b76"
+  },
+  {
+   "chemin": "materials/atlaschat/emoticons/overrustle.png",
+   "addon": "atlaschat",
+   "taille": 3077,
+   "taille_bz2": 3532,
+   "sha256": "79e45f1da2aa3f72c57c18c27f75997ef3209cdf08fe2e0eba242ec8f0bb3952"
+  },
+  {
+   "chemin": "materials/atlaschat/plus.png",
+   "addon": "atlaschat",
+   "taille": 18852,
+   "taille_bz2": 1993,
+   "sha256": "e7a58a19d75ddf844b451a242488efc8f86eb1f3ee302ba37a24ea64c8840f15"
+  },
+  {
+   "chemin": "materials/atlaschat/settings.png",
+   "addon": "atlaschat",
+   "taille": 18840,
+   "taille_bz2": 2165,
+   "sha256": "338f42f1e52b6cc59576b52339aa71d9fddc416a3cd8bbe2810c5627b4f21f3b"
+  },
+  {
+   "chemin": "materials/atlaschat/users.png",
+   "addon": "atlaschat",
+   "taille": 18852,
+   "taille_bz2": 2149,
+   "sha256": "e779d0a8ec678c1174ed87825deefdc38854f4b630885d6f68f60ae57c1ee64f"
+  },
+  {
+   "chemin": "materials/blackout/atm/acier.png",
+   "addon": "blackout_atm",
+   "taille": 298767,
+   "taille_bz2": 300373,
+   "sha256": "636f6e13f3ba34f7fdb91449bd2f165118f381f473527a2c9b165c217ef0ace1"
+  },
+  {
+   "chemin": "materials/blackout/atm/atlas.png",
+   "addon": "blackout_atm",
+   "taille": 55923,
+   "taille_bz2": 51066,
+   "sha256": "47b2add3d22e4bcec3ef71e266d43d8ef5ba2c10efaab31fff74a23a7407c28a"
+  },
+  {
+   "chemin": "materials/blackout/atm/caoutchouc.png",
+   "addon": "blackout_atm",
+   "taille": 215750,
+   "taille_bz2": 216557,
+   "sha256": "3fe744155555b9ae82ce2ecf35c976dac66f5410f9719c99cf637c8f5b7d4e46"
+  },
+  {
+   "chemin": "materials/blackout/atm/ombre.png",
+   "addon": "blackout_atm",
+   "taille": 11958,
+   "taille_bz2": 12267,
+   "sha256": "4d128cfe2169a9b79e3a969343735445adf53d70bd922e8b1b245d3560e82886"
+  },
+  {
+   "chemin": "materials/blackout/atm/peinture.png",
+   "addon": "blackout_atm",
+   "taille": 211520,
+   "taille_bz2": 212417,
+   "sha256": "ab02786e7e774c086bae4f4f378e08bc84c24c16e355a8bfaa285ea6bafe6bb2"
+  },
+  {
+   "chemin": "materials/blackout/badges/admin.png",
+   "addon": "blackout_scoreboard",
+   "taille": 3177,
+   "taille_bz2": 3617,
+   "sha256": "8ec53ee94da9b78ff687d240ad319d15e85487cef9b0b4452873aaf0501d153b"
+  },
+  {
+   "chemin": "materials/blackout/badges/community.png",
+   "addon": "blackout_scoreboard",
+   "taille": 1672,
+   "taille_bz2": 1991,
+   "sha256": "99b405dbb679fa697cc89f4af55f982ded0d50572fcd57304fad07cedd977c4e"
+  },
+  {
+   "chemin": "materials/blackout/badges/developer.png",
+   "addon": "blackout_scoreboard",
+   "taille": 2696,
+   "taille_bz2": 3111,
+   "sha256": "ab4a63d22fc31ef7706dab1f2648b82eb71507e8b2b92ee75c5dca6cbe7adccc"
+  },
+  {
+   "chemin": "materials/blackout/badges/direction.png",
+   "addon": "blackout_scoreboard",
+   "taille": 2062,
+   "taille_bz2": 2438,
+   "sha256": "62bd012721e487694fab382435c6d81ab61f26c1533189d34bcf00e7d3f2ee38"
+  },
+  {
+   "chemin": "materials/blackout/badges/founder.png",
+   "addon": "blackout_scoreboard",
+   "taille": 2171,
+   "taille_bz2": 2549,
+   "sha256": "01ac67c19583a7922c0076ecc42e83a1cd22f18f329e3adbda4ef3119d9f1c70"
+  },
+  {
+   "chemin": "materials/blackout/badges/moderator.png",
+   "addon": "blackout_scoreboard",
+   "taille": 3916,
+   "taille_bz2": 4375,
+   "sha256": "04c91d2ccfb3b9edb5de68ae3a8480253de9b45eb469fa6fcdcf5a2b716ad81d"
+  },
+  {
+   "chemin": "materials/blackout/badges/pass_elite.png",
+   "addon": "blackout_scoreboard",
+   "taille": 20894,
+   "taille_bz2": 21289,
+   "sha256": "9c3e8987be164ac187c6026095b5b86cbff16380661d1ecf2ce50a0bcf5a1735"
+  },
+  {
+   "chemin": "materials/blackout/badges/pass_veteran.png",
+   "addon": "blackout_scoreboard",
+   "taille": 23120,
+   "taille_bz2": 23526,
+   "sha256": "ad7b806ab1495ec8a8bbe52c0b826f89328e5f3546070a3494b03b8851f9d8f7"
+  },
+  {
+   "chemin": "materials/blackout/badges/player.png",
+   "addon": "blackout_scoreboard",
+   "taille": 1134,
+   "taille_bz2": 1365,
+   "sha256": "d4d737aa66c2e506ff1de677d8967fd4b755b25ed44f76048bb515693efe889e"
+  },
+  {
+   "chemin": "materials/blackout/badges/support.png",
+   "addon": "blackout_scoreboard",
+   "taille": 1024,
+   "taille_bz2": 1228,
+   "sha256": "ec014193a0da01f5152b17ed866778f6697ed195389217d33d1f13b98fc243f5"
+  },
+  {
+   "chemin": "materials/blackout/badges/veteran.png",
+   "addon": "blackout_scoreboard",
+   "taille": 2073,
+   "taille_bz2": 2369,
+   "sha256": "b0f6b1faf30888bed7438b3e236b81bd31e0110e898cc57a6805aa464ee5fd29"
+  },
+  {
+   "chemin": "materials/blackout/badges/vip.png",
+   "addon": "blackout_scoreboard",
+   "taille": 3006,
+   "taille_bz2": 3422,
+   "sha256": "e4ddd25608cdcd6a176991d78d31c934cd197e35c4b83f275deec78195d644d5"
+  },
+  {
+   "chemin": "materials/blackout/branding/logo_mark.png",
+   "addon": "blackout_scoreboard",
+   "taille": 19645,
+   "taille_bz2": 19491,
+   "sha256": "185d97b2f3c925ca12ac949813b80472b768b3ccb27d0bb2d7580f54b7ed452b"
+  },
+  {
+   "chemin": "materials/blackout/branding/logo_mark_white.png",
+   "addon": "blackout_scoreboard",
+   "taille": 11440,
+   "taille_bz2": 11805,
+   "sha256": "681a55cf9139991ccd869e074d5125e4b41b95fb79773fb509b9259b833fb0f7"
+  },
+  {
+   "chemin": "materials/blackout/branding/logo_part_a.png",
+   "addon": "blackout_scoreboard",
+   "taille": 6264,
+   "taille_bz2": 6363,
+   "sha256": "19e2227b2f2931cb6258b03ca633588e5e42d96b65c8c5d88adba550d708251f"
+  },
+  {
+   "chemin": "materials/blackout/branding/logo_part_b.png",
+   "addon": "blackout_scoreboard",
+   "taille": 6688,
+   "taille_bz2": 6799,
+   "sha256": "f36eca063958eb8d838eaa9732bcde71a01d17cdbff2e8f4d00a4e75e1e44a84"
+  },
+  {
+   "chemin": "materials/blackout/branding/wordmark.png",
+   "addon": "blackout_scoreboard",
+   "taille": 68683,
+   "taille_bz2": 68349,
+   "sha256": "65886c00430451b3770b5466817562d0b11399da73af9b272b4642ad11796ffb"
+  },
+  {
+   "chemin": "materials/blackout/daily_rewards/blackout_emblem.png",
+   "addon": "nexus_daily_rewards",
+   "taille": 1514977,
+   "taille_bz2": 1518875,
+   "sha256": "17a2755d913c3f698460db1e2541947d1b92d2cc547ddfb5f933804d19826447"
+  },
+  {
+   "chemin": "materials/blackout/daily_rewards/elite_pass.png",
+   "addon": "nexus_daily_rewards",
+   "taille": 1912896,
+   "taille_bz2": 1917729,
+   "sha256": "bd8863e9bd1b0ccd785fd767df753359abac1fb136e0f84765369b7b647bdfff"
+  },
+  {
+   "chemin": "materials/blackout/daily_rewards/veteran_pass.png",
+   "addon": "nexus_daily_rewards",
+   "taille": 2013729,
+   "taille_bz2": 2016912,
+   "sha256": "6ee4eabdbfbf2590e6677ae77d7feb6af5549d2589f98236b0b717fef634607c"
+  },
+  {
+   "chemin": "materials/blackout/gradients/down.png",
+   "addon": "blackout_scoreboard",
+   "taille": 199,
+   "taille_bz2": 272,
+   "sha256": "ec42af71ffed3d5c2e87e88444251d2e370a108bd3e34ce2beb2310a2c1944e0"
+  },
+  {
+   "chemin": "materials/blackout/gradients/glow.png",
+   "addon": "blackout_scoreboard",
+   "taille": 3780,
+   "taille_bz2": 4236,
+   "sha256": "f477d8c798ef77dfe2434df0cdab22e364beb436ee63ac55b1a39bc465e3aa2e"
+  },
+  {
+   "chemin": "materials/blackout/gradients/left.png",
+   "addon": "blackout_scoreboard",
+   "taille": 180,
+   "taille_bz2": 239,
+   "sha256": "423e282a4a23b10b16f5c3db299da647cb5b7ab96dc89b74634d2a53e5f8679b"
+  },
+  {
+   "chemin": "materials/blackout/gradients/line.png",
+   "addon": "blackout_scoreboard",
+   "taille": 119,
+   "taille_bz2": 186,
+   "sha256": "0b5ca14135df8b9769c6d7aa6d8883f00873f516afd93b3a3c0c6b6e66268e6a"
+  },
+  {
+   "chemin": "materials/blackout/gradients/right.png",
+   "addon": "blackout_scoreboard",
+   "taille": 182,
+   "taille_bz2": 239,
+   "sha256": "690d2b781aba6755faee04f716a5503e0d24ff7e4addf2ead95903b70a5a7984"
+  },
+  {
+   "chemin": "materials/blackout/gradients/sweep.png",
+   "addon": "blackout_scoreboard",
+   "taille": 228,
+   "taille_bz2": 347,
+   "sha256": "6b6645be74ffa00594d0cc60c8d16f8cb717ac0db9c6e4ca90aea3cbb5c74c27"
+  },
+  {
+   "chemin": "materials/blackout/gradients/up.png",
+   "addon": "blackout_scoreboard",
+   "taille": 197,
+   "taille_bz2": 261,
+   "sha256": "c71fc94484e0ff5c8190645090a2dfd14621ddcf5e184a9d885d6f52427c400d"
+  },
+  {
+   "chemin": "materials/blackout/gradients/vignette.png",
+   "addon": "blackout_scoreboard",
+   "taille": 11261,
+   "taille_bz2": 11645,
+   "sha256": "d04ee6f32712af747697d0fe11298125b42d630f6508c1682cba2937315ddd3b"
+  },
+  {
+   "chemin": "materials/blackout/hud/alert.png",
+   "addon": "blackout_hud",
+   "taille": 1022,
+   "taille_bz2": 1295,
+   "sha256": "5fd2ff9a55300df1977dd20a64561133fda3e8ff0554f26e94eb9e7d8291f44f"
+  },
+  {
+   "chemin": "materials/blackout/hud/badges.png",
+   "addon": "blackout_hud",
+   "taille": 419319,
+   "taille_bz2": 417239,
+   "sha256": "1ef995b7cf35b39c0def70505bc688463f42f98264b0d458d3a5e342708a93c0"
+  },
+  {
+   "chemin": "materials/blackout/hud/book.png",
+   "addon": "blackout_hud",
+   "taille": 305,
+   "taille_bz2": 429,
+   "sha256": "0684ad296fe6da504f698d070e21d7fc323d6e76a00cd3e39407e44db21f1985"
+  },
+  {
+   "chemin": "materials/blackout/hud/chat.png",
+   "addon": "blackout_hud",
+   "taille": 427,
+   "taille_bz2": 562,
+   "sha256": "abb58f34e74ef9e1fba080d17867adab4b91637a5c5f29ff09cc8a383aafbcae"
+  },
+  {
+   "chemin": "materials/blackout/hud/check.png",
+   "addon": "blackout_hud",
+   "taille": 898,
+   "taille_bz2": 1137,
+   "sha256": "cada19d158b3ad48e29ae5f85cf452fd812841709b8a7fd044b8a4f642e74de5"
+  },
+  {
+   "chemin": "materials/blackout/hud/close.png",
+   "addon": "blackout_hud",
+   "taille": 571,
+   "taille_bz2": 728,
+   "sha256": "9ab51c8a1b991c519de938827322e1f309033d2325a57e07236c73bbff9abbba"
+  },
+  {
+   "chemin": "materials/blackout/hud/corner.png",
+   "addon": "blackout_hud",
+   "taille": 353,
+   "taille_bz2": 464,
+   "sha256": "022559a71f18617e467fa12b74b7613d83f50c15ca506e53185d0f41e021c077"
+  },
+  {
+   "chemin": "materials/blackout/hud/dot.png",
+   "addon": "blackout_hud",
+   "taille": 281,
+   "taille_bz2": 423,
+   "sha256": "2f82c7d6a57b250950248fc88cbc316dcff2e45527b6edf81ba0a46fd1a1a8a9"
+  },
+  {
+   "chemin": "materials/blackout/hud/food.png",
+   "addon": "blackout_hud",
+   "taille": 602,
+   "taille_bz2": 780,
+   "sha256": "044d0dff7dbed98738865ebae8b18aac0655d634099d06bba19ba6458d1a46ce"
+  },
+  {
+   "chemin": "materials/blackout/hud/fuel.png",
+   "addon": "blackout_hud",
+   "taille": 990,
+   "taille_bz2": 1277,
+   "sha256": "dc5d071fdde0d1c7f7c51e899da89765933be2eed3e3565042b2d34deeef6f4f"
+  },
+  {
+   "chemin": "materials/blackout/hud/glow.png",
+   "addon": "blackout_hud",
+   "taille": 14467,
+   "taille_bz2": 14791,
+   "sha256": "56998a890e18fb79d232d7f10f8692bd23c8a1df8b762d1d378f13b48e02d09b"
+  },
+  {
+   "chemin": "materials/blackout/hud/heart.png",
+   "addon": "blackout_hud",
+   "taille": 896,
+   "taille_bz2": 1129,
+   "sha256": "ddfb60c0a4a29f3998cfcef812139dbcad1ea4c0fc6dfb4845d2c34165042a78"
+  },
+  {
+   "chemin": "materials/blackout/hud/info.png",
+   "addon": "blackout_hud",
+   "taille": 585,
+   "taille_bz2": 760,
+   "sha256": "06ec01cdd0771352bec3e89a9d51bb2e087cf04c034bef7394e089035d40bd79"
+  },
+  {
+   "chemin": "materials/blackout/hud/loud.png",
+   "addon": "blackout_hud",
+   "taille": 1150,
+   "taille_bz2": 1448,
+   "sha256": "ecae8f139981e12ed6045297ce71cb55fcbcebd52e88cf410d8be4527cc05508"
+  },
+  {
+   "chemin": "materials/blackout/hud/medic.png",
+   "addon": "blackout_hud",
+   "taille": 354,
+   "taille_bz2": 468,
+   "sha256": "f5c429a0b663a5ff07f891e475aad439c1e431ffc981f6ae7556d1f0b0aa61b2"
+  },
+  {
+   "chemin": "materials/blackout/hud/mic.png",
+   "addon": "blackout_hud",
+   "taille": 669,
+   "taille_bz2": 846,
+   "sha256": "5c975385ff070d1ec63dff471696d3d03191be068b4e21904d711d0d50aa2c9f"
+  },
+  {
+   "chemin": "materials/blackout/hud/money.png",
+   "addon": "blackout_hud",
+   "taille": 593,
+   "taille_bz2": 743,
+   "sha256": "9245d8f2ef39400c9a5606426e6b27cceddd3396c1d96a2e0a9df1b0a5ae8de9"
+  },
+  {
+   "chemin": "materials/blackout/hud/pass_elite.png",
+   "addon": "blackout_hud",
+   "taille": 7874,
+   "taille_bz2": 8316,
+   "sha256": "68260f5c8c1d6f27cc34a232b08e37f6b9df907acada7f6b98a3e49c9272d3b8"
+  },
+  {
+   "chemin": "materials/blackout/hud/pass_veteran.png",
+   "addon": "blackout_hud",
+   "taille": 8459,
+   "taille_bz2": 8900,
+   "sha256": "00ec129751c7c562d67740caf9e7ffd236863ae52583eb4f694522ef0ea72ec3"
+  },
+  {
+   "chemin": "materials/blackout/hud/radio_off.png",
+   "addon": "blackout_hud",
+   "taille": 24947,
+   "taille_bz2": 25102,
+   "sha256": "626bd4d45f690f37c01f441c0af6d8d9b7dc5fc4571d8e19459e93325aff2884"
+  },
+  {
+   "chemin": "materials/blackout/hud/radio_on.png",
+   "addon": "blackout_hud",
+   "taille": 49505,
+   "taille_bz2": 49841,
+   "sha256": "6fccae1ad93e9e2b900d1dcca6797b3a8c2e4a8abc063707eb0ad1556a760a69"
+  },
+  {
+   "chemin": "materials/blackout/hud/rays.png",
+   "addon": "blackout_hud",
+   "taille": 19972,
+   "taille_bz2": 20319,
+   "sha256": "133f969d4e3e2e0963d1bb6400603383beb8276441608c912152e694d03056e0"
+  },
+  {
+   "chemin": "materials/blackout/hud/shield.png",
+   "addon": "blackout_hud",
+   "taille": 876,
+   "taille_bz2": 1092,
+   "sha256": "4052e5fb0d54385a60e57d121300f5d45ee3c91840cb04a610de8c3ac379b24c"
+  },
+  {
+   "chemin": "materials/blackout/hud/siren.png",
+   "addon": "blackout_hud",
+   "taille": 761,
+   "taille_bz2": 969,
+   "sha256": "15beb1719c6338d10d6b4e2d5a2cc5e7c0367ce017bfac03bd55b3fedbbf0635"
+  },
+  {
+   "chemin": "materials/blackout/hud/trash.png",
+   "addon": "blackout_hud",
+   "taille": 478,
+   "taille_bz2": 629,
+   "sha256": "1a801ccef1b773bf9f3d53e31cab4c9ce964eeb831806466f9c977b3f60d8700"
+  },
+  {
+   "chemin": "materials/blackout/hud/vignette.png",
+   "addon": "blackout_hud",
+   "taille": 7679,
+   "taille_bz2": 8062,
+   "sha256": "93ff38ed91ce3471d6c67144e4316987062bd32dc8ef8e8444aa37e8bfb60399"
+  },
+  {
+   "chemin": "materials/blackout/icons/a_ban.png",
+   "addon": "blackout_scoreboard",
+   "taille": 1234,
+   "taille_bz2": 1585,
+   "sha256": "1ec46cf15801e4565a5fe4792accb5e2fc36a2a3c17fde669246288cba2d7ead"
+  },
+  {
+   "chemin": "materials/blackout/icons/a_bring.png",
+   "addon": "blackout_scoreboard",
+   "taille": 2111,
+   "taille_bz2": 2524,
+   "sha256": "07e81eeac54e978c8c4e2fef05312af9eca6545767cc749085c8abfd61e32045"
+  },
+  {
+   "chemin": "materials/blackout/icons/a_freeze.png",
+   "addon": "blackout_scoreboard",
+   "taille": 2033,
+   "taille_bz2": 2462,
+   "sha256": "c4321c49c0cfa5de5b0df25fae0f50f50a998725ca2c4cd87c014d32d776ff6b"
+  },
+  {
+   "chemin": "materials/blackout/icons/a_goto.png",
+   "addon": "blackout_scoreboard",
+   "taille": 2045,
+   "taille_bz2": 2410,
+   "sha256": "425f41e71eb5e7ef287535665b996761383bdbab6ae02281dd858ef4d035a7c4"
+  },
+  {
+   "chemin": "materials/blackout/icons/a_jail.png",
+   "addon": "blackout_scoreboard",
+   "taille": 1083,
+   "taille_bz2": 1379,
+   "sha256": "cd00bd8c72933a9fb9cb1840d79261ff9fccc54fd125bf1fff46805fa1280b14"
+  },
+  {
+   "chemin": "materials/blackout/icons/a_kick.png",
+   "addon": "blackout_scoreboard",
+   "taille": 1058,
+   "taille_bz2": 1359,
+   "sha256": "64e7d9fd087606205ef17c69c3cf451c3cfbefe5328c73ab0fce395c18767de6"
+  },
+  {
+   "chemin": "materials/blackout/icons/a_return.png",
+   "addon": "blackout_scoreboard",
+   "taille": 1288,
+   "taille_bz2": 1651,
+   "sha256": "51e961f25ef8c68fc8780512af6a34ecd4c29e3c2cad9fd2b3b6e57f48d1b1ba"
+  },
+  {
+   "chemin": "materials/blackout/icons/a_spectate.png",
+   "addon": "blackout_scoreboard",
+   "taille": 1841,
+   "taille_bz2": 2245,
+   "sha256": "01edda3b164a5d64a66b860fa00b52c225c195b6cf4507019a69ea6fa77fc9c2"
+  },
+  {
+   "chemin": "materials/blackout/icons/a_unfreeze.png",
+   "addon": "blackout_scoreboard",
+   "taille": 2116,
+   "taille_bz2": 2507,
+   "sha256": "dae63158ab7654e9b819d23cb193038ae18afd848280081e88b0ff4ea448cde3"
+  },
+  {
+   "chemin": "materials/blackout/icons/a_unjail.png",
+   "addon": "blackout_scoreboard",
+   "taille": 1082,
+   "taille_bz2": 1384,
+   "sha256": "82d557fd71623d878dc939be1b72ce9e8e8dc9c9dc47c93040e8d5f7c0ba3958"
+  },
+  {
+   "chemin": "materials/blackout/icons/a_warn.png",
+   "addon": "blackout_scoreboard",
+   "taille": 1522,
+   "taille_bz2": 1906,
+   "sha256": "96bc91d6b1d9acebfc7ff1b7762ecdc5d55eeaeead4ce64e5b4d50b1a21b084c"
+  },
+  {
+   "chemin": "materials/blackout/icons/activity.png",
+   "addon": "blackout_scoreboard",
+   "taille": 1602,
+   "taille_bz2": 1976,
+   "sha256": "7e29a756193c966ae5691be7bcea4920d9bbefdbb8b5da14939745d0024fee3a"
+  },
+  {
+   "chemin": "materials/blackout/icons/admin.png",
+   "addon": "blackout_scoreboard",
+   "taille": 1633,
+   "taille_bz2": 2022,
+   "sha256": "ff5fdd4a45032700f8699b6e35df07cc6b2521c7ec0a4e6853267bfab9355ece"
+  },
+  {
+   "chemin": "materials/blackout/icons/alert.png",
+   "addon": "blackout_scoreboard",
+   "taille": 1522,
+   "taille_bz2": 1906,
+   "sha256": "96bc91d6b1d9acebfc7ff1b7762ecdc5d55eeaeead4ce64e5b4d50b1a21b084c"
+  },
+  {
+   "chemin": "materials/blackout/icons/book.png",
+   "addon": "blackout_scoreboard",
+   "taille": 1318,
+   "taille_bz2": 1675,
+   "sha256": "22736ca92511760f722bebd5da29c8288dac3417c2c3b7c487cea36987d3c965"
+  },
+  {
+   "chemin": "materials/blackout/icons/chat.png",
+   "addon": "blackout_scoreboard",
+   "taille": 882,
+   "taille_bz2": 1116,
+   "sha256": "a21d526bf7e8b2ce55f3bd8a90e6422e0b144989dea4ba857e1c7a3aede7f87d"
+  },
+  {
+   "chemin": "materials/blackout/icons/check.png",
+   "addon": "blackout_scoreboard",
+   "taille": 610,
+   "taille_bz2": 779,
+   "sha256": "105ab311293e1b44ed2e5fffdc19c4468a62b71b2afb0bf6140ea9a7a7431f4c"
+  },
+  {
+   "chemin": "materials/blackout/icons/chevron_down.png",
+   "addon": "blackout_scoreboard",
+   "taille": 485,
+   "taille_bz2": 611,
+   "sha256": "bd45bfdc4466c7334fa0dccc2c55c071999f9b751be33234f9e7fe3411771473"
+  },
+  {
+   "chemin": "materials/blackout/icons/chevron_right.png",
+   "addon": "blackout_scoreboard",
+   "taille": 478,
+   "taille_bz2": 634,
+   "sha256": "a92fa62389cc760681355e0ab1ef1db2cc5f9bc2fb07a859cd72f5c2e5514593"
+  },
+  {
+   "chemin": "materials/blackout/icons/clock.png",
+   "addon": "blackout_scoreboard",
+   "taille": 2242,
+   "taille_bz2": 2638,
+   "sha256": "eb1a511066d4c61edbdd3ecc324cf646b6b84610ab0ddc9b0e96c1233387352b"
+  },
+  {
+   "chemin": "materials/blackout/icons/close.png",
+   "addon": "blackout_scoreboard",
+   "taille": 603,
+   "taille_bz2": 812,
+   "sha256": "c62f2b3e0e61096c7cfbada160ce8befcd2603dc8ac5e2aaa345c04edd61c422"
+  },
+  {
+   "chemin": "materials/blackout/icons/copy.png",
+   "addon": "blackout_scoreboard",
+   "taille": 956,
+   "taille_bz2": 1212,
+   "sha256": "48fefab12da1e3172bc79655a0a59b5f659917a6afb02126dc49b7c7124b08a9"
+  },
+  {
+   "chemin": "materials/blackout/icons/dots.png",
+   "addon": "blackout_scoreboard",
+   "taille": 670,
+   "taille_bz2": 822,
+   "sha256": "820d101efa984e818f0c4fa18ab94cd47665a2eaca40e05f771a3383491f6d14"
+  },
+  {
+   "chemin": "materials/blackout/icons/eye.png",
+   "addon": "blackout_scoreboard",
+   "taille": 1841,
+   "taille_bz2": 2245,
+   "sha256": "01edda3b164a5d64a66b860fa00b52c225c195b6cf4507019a69ea6fa77fc9c2"
+  },
+  {
+   "chemin": "materials/blackout/icons/filter.png",
+   "addon": "blackout_scoreboard",
+   "taille": 519,
+   "taille_bz2": 662,
+   "sha256": "3f89776caa11eae51cc972e8be6d62fa265ecba7187e38d09291ec599c61eb92"
+  },
+  {
+   "chemin": "materials/blackout/icons/friends.png",
+   "addon": "blackout_scoreboard",
+   "taille": 1724,
+   "taille_bz2": 2112,
+   "sha256": "75662b1b1a003cd9ac4a0b8a45ca7ecc32c06259d4136322914e0812bf48322d"
+  },
+  {
+   "chemin": "materials/blackout/icons/gauge.png",
+   "addon": "blackout_scoreboard",
+   "taille": 1775,
+   "taille_bz2": 2158,
+   "sha256": "1f328ff6f097f4c30323aca608c513904f53d39ebdb718a70b414025f7308687"
+  },
+  {
+   "chemin": "materials/blackout/icons/gem.png",
+   "addon": "blackout_scoreboard",
+   "taille": 2163,
+   "taille_bz2": 2563,
+   "sha256": "8b1bc42ee1280fde0983c3095b7acc54262df8e55d1edd36ab032c9a960d829b"
+  },
+  {
+   "chemin": "materials/blackout/icons/globe.png",
+   "addon": "blackout_scoreboard",
+   "taille": 2583,
+   "taille_bz2": 3057,
+   "sha256": "e1a7547030033c37426cb132e8fed5ea059200269ae0bc4ba9d9b54c245acdee"
+  },
+  {
+   "chemin": "materials/blackout/icons/group.png",
+   "addon": "blackout_scoreboard",
+   "taille": 2346,
+   "taille_bz2": 2752,
+   "sha256": "88eb75820b50410d59f483c3623c44a927d43c85fc9a136bca4bf4de412062c5"
+  },
+  {
+   "chemin": "materials/blackout/icons/history.png",
+   "addon": "blackout_scoreboard",
+   "taille": 2295,
+   "taille_bz2": 2696,
+   "sha256": "01c5420e41fde4bae7a158c048f6d6b52cfb7c448e80a39c8703fb34f9bc6140"
+  },
+  {
+   "chemin": "materials/blackout/icons/id.png",
+   "addon": "blackout_scoreboard",
+   "taille": 3065,
+   "taille_bz2": 3528,
+   "sha256": "a70da7e1ea69680fe650cee0d7d42418d751f99b69a586142eaee0c7710508be"
+  },
+  {
+   "chemin": "materials/blackout/icons/info.png",
+   "addon": "blackout_scoreboard",
+   "taille": 2045,
+   "taille_bz2": 2461,
+   "sha256": "5f3c1af2e289645c0e139957c98db70cdec8359a4c0f39f07197c36c75ee3723"
+  },
+  {
+   "chemin": "materials/blackout/icons/job.png",
+   "addon": "blackout_scoreboard",
+   "taille": 939,
+   "taille_bz2": 1198,
+   "sha256": "1469a84f65c9001096bd36588e4ac9f5eb64327d54eb39bb16af6c99cf85b99f"
+  },
+  {
+   "chemin": "materials/blackout/icons/keyboard.png",
+   "addon": "blackout_scoreboard",
+   "taille": 1075,
+   "taille_bz2": 1367,
+   "sha256": "aeb3255f978ff4dc4ba36e7fefa7ddbb8fc59037f1f54ed4195a428d124b519a"
+  },
+  {
+   "chemin": "materials/blackout/icons/link.png",
+   "addon": "blackout_scoreboard",
+   "taille": 1149,
+   "taille_bz2": 1442,
+   "sha256": "402050151e6a9f5092b90f7545e114c24ad5547f835a45e0d603f8000e3932f3"
+  },
+  {
+   "chemin": "materials/blackout/icons/map.png",
+   "addon": "blackout_scoreboard",
+   "taille": 1098,
+   "taille_bz2": 1356,
+   "sha256": "b88ca351b4994b2a1c75013b9b5be5c4b15d9cfe93c47ab1041357a6cadd8320"
+  },
+  {
+   "chemin": "materials/blackout/icons/mic.png",
+   "addon": "blackout_scoreboard",
+   "taille": 1338,
+   "taille_bz2": 1667,
+   "sha256": "023b3eb4296930b8f1fd556c144fd9ed271c826ebcfa49601a996a18eba72d3c"
+  },
+  {
+   "chemin": "materials/blackout/icons/mic_off.png",
+   "addon": "blackout_scoreboard",
+   "taille": 2013,
+   "taille_bz2": 2416,
+   "sha256": "6523ffe6c630bbc9f398c5ab458de2b89499baeb948bc64d7080b99429d265bf"
+  },
+  {
+   "chemin": "materials/blackout/icons/palette.png",
+   "addon": "blackout_scoreboard",
+   "taille": 2604,
+   "taille_bz2": 3077,
+   "sha256": "dc6cba02c9f35dffee74939022eb6f684dcc15748b35d8b9778eb022c49baad1"
+  },
+  {
+   "chemin": "materials/blackout/icons/pin.png",
+   "addon": "blackout_scoreboard",
+   "taille": 1547,
+   "taille_bz2": 1927,
+   "sha256": "e4c8478c3278fc07a492f282d6e425f4d939ffc3488908b093b388dc22511f10"
+  },
+  {
+   "chemin": "materials/blackout/icons/players.png",
+   "addon": "blackout_scoreboard",
+   "taille": 1795,
+   "taille_bz2": 2191,
+   "sha256": "22a9f7dabd183594c1bb5d89067374dada1bd8ea98498fc3584a4d7373b5bc79"
+  },
+  {
+   "chemin": "materials/blackout/icons/refresh.png",
+   "addon": "blackout_scoreboard",
+   "taille": 2159,
+   "taille_bz2": 2555,
+   "sha256": "6d023533d4932858b534a5a04d3cef566d871f7cc18922bae55152f97eaa8436"
+  },
+  {
+   "chemin": "materials/blackout/icons/rows.png",
+   "addon": "blackout_scoreboard",
+   "taille": 495,
+   "taille_bz2": 643,
+   "sha256": "8046c1f843c925d0f3f809df58a3274224add86c380a4797b6428ab91a04a5d9"
+  },
+  {
+   "chemin": "materials/blackout/icons/search.png",
+   "addon": "blackout_scoreboard",
+   "taille": 1876,
+   "taille_bz2": 2281,
+   "sha256": "3b203c277604a2463146c3b9954a332a6be4da9c9d5ff7d1121aea955e8e0134"
+  },
+  {
+   "chemin": "materials/blackout/icons/server.png",
+   "addon": "blackout_scoreboard",
+   "taille": 562,
+   "taille_bz2": 709,
+   "sha256": "984217d68f7b82005a522a0cf8759ff25cbc581302baac4325c1b21ebfbcccc1"
+  },
+  {
+   "chemin": "materials/blackout/icons/settings.png",
+   "addon": "blackout_scoreboard",
+   "taille": 1045,
+   "taille_bz2": 1332,
+   "sha256": "5b0018a6cf4b4df155eadf70cfb2a9513f97407437b74aa608a52f6cdc267950"
+  },
+  {
+   "chemin": "materials/blackout/icons/sort.png",
+   "addon": "blackout_scoreboard",
+   "taille": 1188,
+   "taille_bz2": 1468,
+   "sha256": "9ff48766ffad3b603960f3432b5572f3d426f808ffe4c511d795f7c8106a779b"
+  },
+  {
+   "chemin": "materials/blackout/icons/staff.png",
+   "addon": "blackout_scoreboard",
+   "taille": 1917,
+   "taille_bz2": 2324,
+   "sha256": "664b7594b6fd48f916d99140adfaf23532f9320e524f934480ff8c174719fae9"
+  },
+  {
+   "chemin": "materials/blackout/icons/star.png",
+   "addon": "blackout_scoreboard",
+   "taille": 2237,
+   "taille_bz2": 2628,
+   "sha256": "813f9ed5e0139ce22b5f3915c25ad680944dc877fdc35c89fbb0efea44b945db"
+  },
+  {
+   "chemin": "materials/blackout/icons/stats.png",
+   "addon": "blackout_scoreboard",
+   "taille": 745,
+   "taille_bz2": 957,
+   "sha256": "37dc38af3e1ec0335a0e4db123c1573821c09c746ded3f5b7296a529382abce1"
+  },
+  {
+   "chemin": "materials/blackout/icons/target.png",
+   "addon": "blackout_scoreboard",
+   "taille": 2180,
+   "taille_bz2": 2582,
+   "sha256": "f4e6a65a1d2be0c5657bae1260a6f266068814135912acfb474317b65ca45e08"
+  },
+  {
+   "chemin": "materials/blackout/icons/terminal.png",
+   "addon": "blackout_scoreboard",
+   "taille": 712,
+   "taille_bz2": 921,
+   "sha256": "261a3698d48c81596f1d40b44b8ae3671a1847f8d2734b0b6e4ca9ffbdc06214"
+  },
+  {
+   "chemin": "materials/blackout/icons/timer.png",
+   "addon": "blackout_scoreboard",
+   "taille": 1959,
+   "taille_bz2": 2358,
+   "sha256": "ad141e6840fe7a3439ae142c571aeaa520c84f05da432b80c6f9547657a39af5"
+  },
+  {
+   "chemin": "materials/blackout/icons/trash.png",
+   "addon": "blackout_scoreboard",
+   "taille": 1205,
+   "taille_bz2": 1505,
+   "sha256": "543328d86796422fda8e85e18e7ab78b63a086deb081cc41a80455ddf1cf6119"
+  },
+  {
+   "chemin": "materials/blackout/icons/trophy.png",
+   "addon": "blackout_scoreboard",
+   "taille": 2099,
+   "taille_bz2": 2474,
+   "sha256": "84bcb910c2e4afb0533b81f389b499b19a92496a3d6def16a30b560badb9bef9"
+  },
+  {
+   "chemin": "materials/blackout/icons/user.png",
+   "addon": "blackout_scoreboard",
+   "taille": 1530,
+   "taille_bz2": 1896,
+   "sha256": "71e31c378fc11888a30968cc60c39f233ba41d1046ba17f8898cb6ddf120b0e2"
+  },
+  {
+   "chemin": "materials/blackout/icons/volume.png",
+   "addon": "blackout_scoreboard",
+   "taille": 1686,
+   "taille_bz2": 2076,
+   "sha256": "f426641e96c86cd060157ed19985463b695ca61ea93609ed192fe2a6f756cb34"
+  },
+  {
+   "chemin": "materials/blackout/icons/volume_off.png",
+   "addon": "blackout_scoreboard",
+   "taille": 1512,
+   "taille_bz2": 1882,
+   "sha256": "9bc2db6f6164e25d410d3b5c64d0d96bf3bf49400ea744d9d0ae4a9481752016"
+  },
+  {
+   "chemin": "materials/blackout/icons/zap.png",
+   "addon": "blackout_scoreboard",
+   "taille": 1589,
+   "taille_bz2": 1963,
+   "sha256": "347bda76d77972e19feddde4fe1daafd5e0fbb5fdad727a8fa37af0316fed3c4"
+  },
+  {
+   "chemin": "materials/blackout/jobs/alert.png",
+   "addon": "blackout_jobs",
+   "taille": 1522,
+   "taille_bz2": 1906,
+   "sha256": "96bc91d6b1d9acebfc7ff1b7762ecdc5d55eeaeead4ce64e5b4d50b1a21b084c"
+  },
+  {
+   "chemin": "materials/blackout/jobs/book.png",
+   "addon": "blackout_jobs",
+   "taille": 1318,
+   "taille_bz2": 1675,
+   "sha256": "22736ca92511760f722bebd5da29c8288dac3417c2c3b7c487cea36987d3c965"
+  },
+  {
+   "chemin": "materials/blackout/jobs/check.png",
+   "addon": "blackout_jobs",
+   "taille": 610,
+   "taille_bz2": 779,
+   "sha256": "105ab311293e1b44ed2e5fffdc19c4468a62b71b2afb0bf6140ea9a7a7431f4c"
+  },
+  {
+   "chemin": "materials/blackout/jobs/clock.png",
+   "addon": "blackout_jobs",
+   "taille": 2242,
+   "taille_bz2": 2638,
+   "sha256": "eb1a511066d4c61edbdd3ecc324cf646b6b84610ab0ddc9b0e96c1233387352b"
+  },
+  {
+   "chemin": "materials/blackout/jobs/close.png",
+   "addon": "blackout_jobs",
+   "taille": 603,
+   "taille_bz2": 812,
+   "sha256": "c62f2b3e0e61096c7cfbada160ce8befcd2603dc8ac5e2aaa345c04edd61c422"
+  },
+  {
+   "chemin": "materials/blackout/jobs/corner.png",
+   "addon": "blackout_jobs",
+   "taille": 353,
+   "taille_bz2": 464,
+   "sha256": "022559a71f18617e467fa12b74b7613d83f50c15ca506e53185d0f41e021c077"
+  },
+  {
+   "chemin": "materials/blackout/jobs/f4_agent-de-la-ville.png",
+   "addon": "blackout_jobs",
+   "taille": 64972,
+   "taille_bz2": 65422,
+   "sha256": "03461330bab49faa4acec0de8a032e47338094a64bda7554e2b87bb15801d165"
+  },
+  {
+   "chemin": "materials/blackout/jobs/f4_avocat.png",
+   "addon": "blackout_jobs",
+   "taille": 65085,
+   "taille_bz2": 65540,
+   "sha256": "7a5e805fd1b8fe73c2aaaa02c1dd8ca6a567565d35da15407626489c0ca15cf1"
+  },
+  {
+   "chemin": "materials/blackout/jobs/f4_banquier.png",
+   "addon": "blackout_jobs",
+   "taille": 61751,
+   "taille_bz2": 62203,
+   "sha256": "7fb135df6a17aa1ce569f65f495ffa69297fc0d79dff637aaf2af4d8ed17a023"
+  },
+  {
+   "chemin": "materials/blackout/jobs/f4_braqueur-de-concession.png",
+   "addon": "blackout_jobs",
+   "taille": 85843,
+   "taille_bz2": 86398,
+   "sha256": "610b1deeb79a410a8efe8e57dce13c8aa751acb19d62b6c108ad340d262389a8"
+  },
+  {
+   "chemin": "materials/blackout/jobs/f4_braqueur.png",
+   "addon": "blackout_jobs",
+   "taille": 79681,
+   "taille_bz2": 80153,
+   "sha256": "fd05b605df77bf10199dbfce0c6a10ddda7939a26c444338475dcc6dcd70a781"
+  },
+  {
+   "chemin": "materials/blackout/jobs/f4_chef-des-gangsters.png",
+   "addon": "blackout_jobs",
+   "taille": 88224,
+   "taille_bz2": 88748,
+   "sha256": "7399b93f4ef7933bffe9650a3ccb9f95f60794a40fa5eb6b61f9d80756968111"
+  },
+  {
+   "chemin": "materials/blackout/jobs/f4_chef-des-yakuza.png",
+   "addon": "blackout_jobs",
+   "taille": 75053,
+   "taille_bz2": 75516,
+   "sha256": "740a4c884760279743ac227b738a76024d4a86a3e37e0285fb578ebee66ca080"
+  },
+  {
+   "chemin": "materials/blackout/jobs/f4_citoyen.png",
+   "addon": "blackout_jobs",
+   "taille": 72548,
+   "taille_bz2": 73051,
+   "sha256": "4b4c7d5024ec1ea70f85292cfeb44e4d32ece39c89ff5e17fc9c5357608229d1"
+  },
+  {
+   "chemin": "materials/blackout/jobs/f4_convoyeur-de-fonds.png",
+   "addon": "blackout_jobs",
+   "taille": 66773,
+   "taille_bz2": 67231,
+   "sha256": "137516f626f25f2461c18f72c28cb46b2cb8c31f2625019251ac88f4fcb9057a"
+  },
+  {
+   "chemin": "materials/blackout/jobs/f4_depanneur.png",
+   "addon": "blackout_jobs",
+   "taille": 67780,
+   "taille_bz2": 68242,
+   "sha256": "1f137999453b7b358b1386718e50ebb2ec7de4644ffd81e2ba9c5984a033c72e"
+  },
+  {
+   "chemin": "materials/blackout/jobs/f4_eboueur.png",
+   "addon": "blackout_jobs",
+   "taille": 68287,
+   "taille_bz2": 68754,
+   "sha256": "43e6e0465bfd2e628e06b67c33363d531b9724bf02d34ef2605daa287937c56c"
+  },
+  {
+   "chemin": "materials/blackout/jobs/f4_fabricant-de-meth.png",
+   "addon": "blackout_jobs",
+   "taille": 64876,
+   "taille_bz2": 65261,
+   "sha256": "d59bedbaa0e86e5b951c10075e2ce544f767dfb8bae880dd2c60a1d86af96fc4"
+  },
+  {
+   "chemin": "materials/blackout/jobs/f4_fabricant-de-weed.png",
+   "addon": "blackout_jobs",
+   "taille": 73895,
+   "taille_bz2": 74419,
+   "sha256": "18e339acff40d9dac7a659c75503f633ebc177e331ec1bbc6ad5c613f15acec2"
+  },
+  {
+   "chemin": "materials/blackout/jobs/f4_gangster.png",
+   "addon": "blackout_jobs",
+   "taille": 71493,
+   "taille_bz2": 72011,
+   "sha256": "1a7a216a314bf8d2a79439ef97e34a2fbeade770114fcb9d78c19fc08f052615"
+  },
+  {
+   "chemin": "materials/blackout/jobs/f4_garde-du-corps.png",
+   "addon": "blackout_jobs",
+   "taille": 67472,
+   "taille_bz2": 67958,
+   "sha256": "eb75826ef9a3558a7a17a314540dc48da3c7e971b56d02b33a2fee5832de234d"
+  },
+  {
+   "chemin": "materials/blackout/jobs/f4_garde-du-maire.png",
+   "addon": "blackout_jobs",
+   "taille": 60963,
+   "taille_bz2": 61405,
+   "sha256": "8912b019f1731f4194e614848a8aee2c5efef390743d08ad25fb12b950ed9552"
+  },
+  {
+   "chemin": "materials/blackout/jobs/f4_kidnappeur.png",
+   "addon": "blackout_jobs",
+   "taille": 95224,
+   "taille_bz2": 95838,
+   "sha256": "4cab7e1793ad92798264e4adff80dfdc89abd5493b84a502b4fc24e45300e6e6"
+  },
+  {
+   "chemin": "materials/blackout/jobs/f4_mafieux.png",
+   "addon": "blackout_jobs",
+   "taille": 67725,
+   "taille_bz2": 68196,
+   "sha256": "6de6929e18213cd765ebdf51e26570f6d39e2037825c3d69bf5cf795b1a5524e"
+  },
+  {
+   "chemin": "materials/blackout/jobs/f4_maire.png",
+   "addon": "blackout_jobs",
+   "taille": 65402,
+   "taille_bz2": 65872,
+   "sha256": "551927d7e674188c3284b2564c7513aea07364ce9d5dea33254a7be8661578d0"
+  },
+  {
+   "chemin": "materials/blackout/jobs/f4_mineur.png",
+   "addon": "blackout_jobs",
+   "taille": 74262,
+   "taille_bz2": 74686,
+   "sha256": "fa0c435030721939110206535cfddbcc863466f7f0b671f23d541f24f7e17d6d"
+  },
+  {
+   "chemin": "materials/blackout/jobs/f4_parrain-de-la-mafia.png",
+   "addon": "blackout_jobs",
+   "taille": 88401,
+   "taille_bz2": 88948,
+   "sha256": "50bb97006086c4a646c9031918c8d06791d97a213d17fa34411fb748778cac7d"
+  },
+  {
+   "chemin": "materials/blackout/jobs/f4_pass_elite.png",
+   "addon": "blackout_jobs",
+   "taille": 21894,
+   "taille_bz2": 22342,
+   "sha256": "ae52857a8b7a9955e349f59a6464cd5f8fb5ac95b1032ca0509d53b4ade2419f"
+  },
+  {
+   "chemin": "materials/blackout/jobs/f4_pass_veteran.png",
+   "addon": "blackout_jobs",
+   "taille": 24257,
+   "taille_bz2": 24723,
+   "sha256": "fc93d0c9275838ddb8a3568a76b4f5078e192f7299a1367c7f990f16c85fa31a"
+  },
+  {
+   "chemin": "materials/blackout/jobs/f4_restaurateur.png",
+   "addon": "blackout_jobs",
+   "taille": 65418,
+   "taille_bz2": 65866,
+   "sha256": "44d3349850e024a630fc90b305c228a12b377e66f14b4d45ca637bfc39419188"
+  },
+  {
+   "chemin": "materials/blackout/jobs/f4_staff.png",
+   "addon": "blackout_jobs",
+   "taille": 80386,
+   "taille_bz2": 80899,
+   "sha256": "f8f7e1e2abed0791926065c673f4361ae2d85656182b4b8f3dafe7ac436cc960"
+  },
+  {
+   "chemin": "materials/blackout/jobs/f4_vendeur-d-armes.png",
+   "addon": "blackout_jobs",
+   "taille": 77454,
+   "taille_bz2": 77892,
+   "sha256": "02193c2c17a7c4e7c952238f4723c6773098aa4447128e01ba780836de500de4"
+  },
+  {
+   "chemin": "materials/blackout/jobs/f4_yakuza.png",
+   "addon": "blackout_jobs",
+   "taille": 67286,
+   "taille_bz2": 67707,
+   "sha256": "63212e5b8890019dcf478b64d2ea25c2a83473120793d14b4f7f6a219dc11591"
+  },
+  {
+   "chemin": "materials/blackout/jobs/gem.png",
+   "addon": "blackout_jobs",
+   "taille": 2163,
+   "taille_bz2": 2563,
+   "sha256": "8b1bc42ee1280fde0983c3095b7acc54262df8e55d1edd36ab032c9a960d829b"
+  },
+  {
+   "chemin": "materials/blackout/jobs/globe.png",
+   "addon": "blackout_jobs",
+   "taille": 2583,
+   "taille_bz2": 3057,
+   "sha256": "e1a7547030033c37426cb132e8fed5ea059200269ae0bc4ba9d9b54c245acdee"
+  },
+  {
+   "chemin": "materials/blackout/jobs/group.png",
+   "addon": "blackout_jobs",
+   "taille": 2346,
+   "taille_bz2": 2752,
+   "sha256": "88eb75820b50410d59f483c3623c44a927d43c85fc9a136bca4bf4de412062c5"
+  },
+  {
+   "chemin": "materials/blackout/jobs/info.png",
+   "addon": "blackout_jobs",
+   "taille": 2045,
+   "taille_bz2": 2461,
+   "sha256": "5f3c1af2e289645c0e139957c98db70cdec8359a4c0f39f07197c36c75ee3723"
+  },
+  {
+   "chemin": "materials/blackout/jobs/job.png",
+   "addon": "blackout_jobs",
+   "taille": 939,
+   "taille_bz2": 1198,
+   "sha256": "1469a84f65c9001096bd36588e4ac9f5eb64327d54eb39bb16af6c99cf85b99f"
+  },
+  {
+   "chemin": "materials/blackout/jobs/job_agent_ville.png",
+   "addon": "blackout_jobs",
+   "taille": 34349,
+   "taille_bz2": 33924,
+   "sha256": "7ba7a65d895f6cf750e3ec6ca3537b95b8ec3abb47a41c200296a2a744aa91e3"
+  },
+  {
+   "chemin": "materials/blackout/jobs/job_agriculteur.png",
+   "addon": "blackout_jobs",
+   "taille": 53629,
+   "taille_bz2": 53320,
+   "sha256": "1e7ba0dc7dcedee4a7f4ea4ddf55256bc750616a9e6b8f8a258d3d0dd4edad4c"
+  },
+  {
+   "chemin": "materials/blackout/jobs/job_armurier.png",
+   "addon": "blackout_jobs",
+   "taille": 13170,
+   "taille_bz2": 12720,
+   "sha256": "e89ac0fb3c2282b9ced3971ad0f71436209587aa03cfc075bf0aef43ba659af2"
+  },
+  {
+   "chemin": "materials/blackout/jobs/job_avocat.png",
+   "addon": "blackout_jobs",
+   "taille": 20999,
+   "taille_bz2": 20290,
+   "sha256": "19021839f1ee9bc4b33b93fd09cb391ee363a734c4574e42139423fca395ab77"
+  },
+  {
+   "chemin": "materials/blackout/jobs/job_banquier.png",
+   "addon": "blackout_jobs",
+   "taille": 24848,
+   "taille_bz2": 24269,
+   "sha256": "180d31738d8753702509598b83c4e5b00e82a02405d29390d7df53204c1f4488"
+  },
+  {
+   "chemin": "materials/blackout/jobs/job_braqueur.png",
+   "addon": "blackout_jobs",
+   "taille": 29694,
+   "taille_bz2": 29216,
+   "sha256": "272b0c9adcd75541306263e7773f5afef8ba3dbe0ef0cdf76bd7df596685afb2"
+  },
+  {
+   "chemin": "materials/blackout/jobs/job_braqueur_concession.png",
+   "addon": "blackout_jobs",
+   "taille": 33094,
+   "taille_bz2": 32665,
+   "sha256": "a8505006b82141fdf001baf01fec3ddc9d58955d977a8afa7e4b9ad92ce18d39"
+  },
+  {
+   "chemin": "materials/blackout/jobs/job_chasseur.png",
+   "addon": "blackout_jobs",
+   "taille": 29833,
+   "taille_bz2": 29313,
+   "sha256": "44fd7dfdeb175369d2069114bd67651917b9a791f32f16fc0cce8c326be22c93"
+  },
+  {
+   "chemin": "materials/blackout/jobs/job_chef_gang.png",
+   "addon": "blackout_jobs",
+   "taille": 27919,
+   "taille_bz2": 27519,
+   "sha256": "3860e6b32716b0d56a3bbbda18f8b9d5a0ea08f0b875888d107ce6169aca73a2"
+  },
+  {
+   "chemin": "materials/blackout/jobs/job_chef_yakuza.png",
+   "addon": "blackout_jobs",
+   "taille": 26760,
+   "taille_bz2": 26270,
+   "sha256": "855722fdeff069380673f7fbfc3127efced3b7f56b0cd8d34523b3bae42d3068"
+  },
+  {
+   "chemin": "materials/blackout/jobs/job_club.png",
+   "addon": "blackout_jobs",
+   "taille": 35183,
+   "taille_bz2": 34717,
+   "sha256": "929fd6cbb061e0c8fd5e601902067f1effd342c51f8060dd88d606ba9d3eeedf"
+  },
+  {
+   "chemin": "materials/blackout/jobs/job_collectionneur.png",
+   "addon": "blackout_jobs",
+   "taille": 33949,
+   "taille_bz2": 33564,
+   "sha256": "ac65ff98faae6c01e197eb539ef30d9c1c3e0520712abfc037ad8606b168f6cb"
+  },
+  {
+   "chemin": "materials/blackout/jobs/job_convoyeur.png",
+   "addon": "blackout_jobs",
+   "taille": 12304,
+   "taille_bz2": 11973,
+   "sha256": "3f3721fee973c663e0ba59ec28c04e6dee5cc7ab750a29c57b45e8df2c4e8b0c"
+  },
+  {
+   "chemin": "materials/blackout/jobs/job_default.png",
+   "addon": "blackout_jobs",
+   "taille": 18399,
+   "taille_bz2": 16948,
+   "sha256": "0cae57cf739065e830d0f35c6d76fb480eb3979334f4740fcf70c169d520e987"
+  },
+  {
+   "chemin": "materials/blackout/jobs/job_depanneur.png",
+   "addon": "blackout_jobs",
+   "taille": 20325,
+   "taille_bz2": 19893,
+   "sha256": "00db0cf77e5755a1fb455024199480af7fbd9511d79faa535afd5354109a6372"
+  },
+  {
+   "chemin": "materials/blackout/jobs/job_detective.png",
+   "addon": "blackout_jobs",
+   "taille": 27565,
+   "taille_bz2": 27135,
+   "sha256": "1777e169d118af34adeccc391eed314b33d506162bc776a98401a75fb655863d"
+  },
+  {
+   "chemin": "materials/blackout/jobs/job_eboueur.png",
+   "addon": "blackout_jobs",
+   "taille": 19118,
+   "taille_bz2": 18690,
+   "sha256": "a04730aa414eb2c28ba35d3fa5e9eb27091b113c8ec198bdcecfe90154706604"
+  },
+  {
+   "chemin": "materials/blackout/jobs/job_explorateur.png",
+   "addon": "blackout_jobs",
+   "taille": 30946,
+   "taille_bz2": 30471,
+   "sha256": "8e697b2e3882e6e3ec3dcd4e446ce3553ab7e7489217042fd55a8f702be02f69"
+  },
+  {
+   "chemin": "materials/blackout/jobs/job_gangster.png",
+   "addon": "blackout_jobs",
+   "taille": 31040,
+   "taille_bz2": 30630,
+   "sha256": "148902209e11dc67d697b0c295d8628adbb3bdd97e6264587245d3275b9e93b0"
+  },
+  {
+   "chemin": "materials/blackout/jobs/job_garde.png",
+   "addon": "blackout_jobs",
+   "taille": 22241,
+   "taille_bz2": 22117,
+   "sha256": "0555419096ec7cbf5bc525fe66f82546224f0514921de3605b77335a15a20dd3"
+  },
+  {
+   "chemin": "materials/blackout/jobs/job_garde_maire.png",
+   "addon": "blackout_jobs",
+   "taille": 28166,
+   "taille_bz2": 27661,
+   "sha256": "82c8ee23e712a2cdedb80e723dc35e7d4a181fb5191ac2128f35f6a6977a6dc3"
+  },
+  {
+   "chemin": "materials/blackout/jobs/job_guide.png",
+   "addon": "blackout_jobs",
+   "taille": 32572,
+   "taille_bz2": 32096,
+   "sha256": "5f954453d053ab8e7b3c788e2bd381c1f73da1127e6c61c35483e46aca0e9f24"
+  },
+  {
+   "chemin": "materials/blackout/jobs/job_influenceur.png",
+   "addon": "blackout_jobs",
+   "taille": 37704,
+   "taille_bz2": 37251,
+   "sha256": "1ebe3c3629243f2b2335d6bcdad2f242e14bb86a31f1fe898156d39a8e8b650f"
+  },
+  {
+   "chemin": "materials/blackout/jobs/job_kidnappeur.png",
+   "addon": "blackout_jobs",
+   "taille": 27642,
+   "taille_bz2": 27108,
+   "sha256": "c1068503ea20d095183a48813f5c86eeb16a28c5829481c7c9f636e19386cbcb"
+  },
+  {
+   "chemin": "materials/blackout/jobs/job_mafieux.png",
+   "addon": "blackout_jobs",
+   "taille": 22517,
+   "taille_bz2": 22353,
+   "sha256": "e3f6f4f03c690175f9e89389d2a9d0500ddaaee6a568c212d02c8ac9ad1552cf"
+  },
+  {
+   "chemin": "materials/blackout/jobs/job_maire.png",
+   "addon": "blackout_jobs",
+   "taille": 33331,
+   "taille_bz2": 32920,
+   "sha256": "8c00e34a908b78906424e38eda6989fc3551e1c434917bcb82d68d218e46907b"
+  },
+  {
+   "chemin": "materials/blackout/jobs/job_meth.png",
+   "addon": "blackout_jobs",
+   "taille": 35946,
+   "taille_bz2": 35503,
+   "sha256": "2457dc8d45ccf84a1bdc93ff6791a7c9e045fada3f720a51be5c65703bc2ad0c"
+  },
+  {
+   "chemin": "materials/blackout/jobs/job_mineur.png",
+   "addon": "blackout_jobs",
+   "taille": 27139,
+   "taille_bz2": 26638,
+   "sha256": "f6a61476cd2badc61ab2437df7fd6cd6f0eb3635d79f879b84aa05a8d801074e"
+  },
+  {
+   "chemin": "materials/blackout/jobs/job_organisateur.png",
+   "addon": "blackout_jobs",
+   "taille": 31370,
+   "taille_bz2": 30816,
+   "sha256": "3c9bfc9b1f814e85618b7ef21b9b9774f9e37fa5dcde387f8d48af3f134d84c1"
+  },
+  {
+   "chemin": "materials/blackout/jobs/job_parrain.png",
+   "addon": "blackout_jobs",
+   "taille": 24841,
+   "taille_bz2": 24430,
+   "sha256": "4f0c382b92a85227df8af14ea94c0d6fcd1bbfbd393afc5a2795f742ac20cbaf"
+  },
+  {
+   "chemin": "materials/blackout/jobs/job_photographe.png",
+   "addon": "blackout_jobs",
+   "taille": 34219,
+   "taille_bz2": 33714,
+   "sha256": "a288061d93af3a64da8f3edb4d1071b0abe211a9637f2e4b34ad09cf4cb880a0"
+  },
+  {
+   "chemin": "materials/blackout/jobs/job_radio.png",
+   "addon": "blackout_jobs",
+   "taille": 34859,
+   "taille_bz2": 34444,
+   "sha256": "3dba9e2878a935fe03554b257be930826ae39f2ef0619b8abc99dc1e4d197ea5"
+  },
+  {
+   "chemin": "materials/blackout/jobs/job_restaurateur.png",
+   "addon": "blackout_jobs",
+   "taille": 23752,
+   "taille_bz2": 23020,
+   "sha256": "7b335153270e7192e0a3111d3185a068ab9cff1e20d23f674c807dd2e36638f4"
+  },
+  {
+   "chemin": "materials/blackout/jobs/job_streamer.png",
+   "addon": "blackout_jobs",
+   "taille": 33409,
+   "taille_bz2": 32844,
+   "sha256": "546688291732748b60f1f5e9a6e6e00c2ac092640594e9792f41198369d73c8f"
+  },
+  {
+   "chemin": "materials/blackout/jobs/job_vendeur.png",
+   "addon": "blackout_jobs",
+   "taille": 32550,
+   "taille_bz2": 32034,
+   "sha256": "ded47447174191d4cde76b6cdc1337936c01b40d77b6af53df37512809d9603f"
+  },
+  {
+   "chemin": "materials/blackout/jobs/job_weed.png",
+   "addon": "blackout_jobs",
+   "taille": 25951,
+   "taille_bz2": 25443,
+   "sha256": "92c1608a2f97e32676804e8a0dd85e3dafd4b17e898dc71a14101e6da38fb485"
+  },
+  {
+   "chemin": "materials/blackout/jobs/job_yakuza.png",
+   "addon": "blackout_jobs",
+   "taille": 26500,
+   "taille_bz2": 26071,
+   "sha256": "92048238ed7e23cf570989de72751330c1e388a0389ce419868324dfc9402629"
+  },
+  {
+   "chemin": "materials/blackout/jobs/job_youtubeur.png",
+   "addon": "blackout_jobs",
+   "taille": 28194,
+   "taille_bz2": 27598,
+   "sha256": "b130b25b1753c9aacd20910261c8791ffeff4552421051e7447490cd42d2f9eb"
+  },
+  {
+   "chemin": "materials/blackout/jobs/lock.png",
+   "addon": "blackout_jobs",
+   "taille": 611,
+   "taille_bz2": 824,
+   "sha256": "c01553afff7441bc28afcab74fa69e1ad78b46b055474ca744bc4383ef11138a"
+  },
+  {
+   "chemin": "materials/blackout/jobs/map.png",
+   "addon": "blackout_jobs",
+   "taille": 1098,
+   "taille_bz2": 1356,
+   "sha256": "b88ca351b4994b2a1c75013b9b5be5c4b15d9cfe93c47ab1041357a6cadd8320"
+  },
+  {
+   "chemin": "materials/blackout/jobs/res.png",
+   "addon": "blackout_jobs",
+   "taille": 1508,
+   "taille_bz2": 1880,
+   "sha256": "eda79863805b05451e522071f4a163e089a0d318991cf15098cc3a5e1d8da967"
+  },
+  {
+   "chemin": "materials/blackout/jobs/settings.png",
+   "addon": "blackout_jobs",
+   "taille": 1045,
+   "taille_bz2": 1332,
+   "sha256": "5b0018a6cf4b4df155eadf70cfb2a9513f97407437b74aa608a52f6cdc267950"
+  },
+  {
+   "chemin": "materials/blackout/jobs/star.png",
+   "addon": "blackout_jobs",
+   "taille": 2237,
+   "taille_bz2": 2628,
+   "sha256": "813f9ed5e0139ce22b5f3915c25ad680944dc877fdc35c89fbb0efea44b945db"
+  },
+  {
+   "chemin": "materials/blackout/jobs/stats.png",
+   "addon": "blackout_jobs",
+   "taille": 745,
+   "taille_bz2": 957,
+   "sha256": "37dc38af3e1ec0335a0e4db123c1573821c09c746ded3f5b7296a529382abce1"
+  },
+  {
+   "chemin": "materials/blackout/jobs/target.png",
+   "addon": "blackout_jobs",
+   "taille": 2180,
+   "taille_bz2": 2582,
+   "sha256": "f4e6a65a1d2be0c5657bae1260a6f266068814135912acfb474317b65ca45e08"
+  },
+  {
+   "chemin": "materials/blackout/jobs/trash.png",
+   "addon": "blackout_jobs",
+   "taille": 1205,
+   "taille_bz2": 1505,
+   "sha256": "543328d86796422fda8e85e18e7ab78b63a086deb081cc41a80455ddf1cf6119"
+  },
+  {
+   "chemin": "materials/blackout/jobs/trophy.png",
+   "addon": "blackout_jobs",
+   "taille": 2099,
+   "taille_bz2": 2474,
+   "sha256": "84bcb910c2e4afb0533b81f389b499b19a92496a3d6def16a30b560badb9bef9"
+  },
+  {
+   "chemin": "materials/blackout/jobs/users.png",
+   "addon": "blackout_jobs",
+   "taille": 1795,
+   "taille_bz2": 2191,
+   "sha256": "22a9f7dabd183594c1bb5d89067374dada1bd8ea98498fc3584a4d7373b5bc79"
+  },
+  {
+   "chemin": "materials/blackout/jobs/zap.png",
+   "addon": "blackout_jobs",
+   "taille": 1589,
+   "taille_bz2": 1963,
+   "sha256": "347bda76d77972e19feddde4fe1daafd5e0fbb5fdad727a8fa37af0316fed3c4"
+  },
+  {
+   "chemin": "materials/blackout/skins/p01/e.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 784,
+   "taille_bz2": 396,
+   "sha256": "915bd1b39c0e333835fde64562e054de62645374000213751209ac60754c7ded"
+  },
+  {
+   "chemin": "materials/blackout/skins/p01/e_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 108878,
+   "sha256": "7e3a3c6b8d03126a5da4a35caf2b92088ccafba7759f1dec803419b15c0fb45f"
+  },
+  {
+   "chemin": "materials/blackout/skins/p01/e_fx.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 43912,
+   "taille_bz2": 7843,
+   "sha256": "d560b56f7b452664545c315ce209033de1d96d45b1627f821400350fd7e20a09"
+  },
+  {
+   "chemin": "materials/blackout/skins/p01/e_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 48810,
+   "sha256": "896d76f324a281cd680ec8928bbeb4c0b926ae10080e5778d2d2fd5ee055ab94"
+  },
+  {
+   "chemin": "materials/blackout/skins/p01/l.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 896,
+   "taille_bz2": 449,
+   "sha256": "6548fc811044e55429d25a7ecd61a8207cd8a92ac370af900861227f1f02a831"
+  },
+  {
+   "chemin": "materials/blackout/skins/p01/l_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 108760,
+   "sha256": "089a94a95ed0d7f9a6f4636c740570e8f5fefd80df38a3542757a3e9a697b27e"
+  },
+  {
+   "chemin": "materials/blackout/skins/p01/l_glow.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 43912,
+   "taille_bz2": 7988,
+   "sha256": "4bc10ac4147f11d46f36e1dc4af6f274cbc6f62a47b405d01bccf6d6028384e1"
+  },
+  {
+   "chemin": "materials/blackout/skins/p01/l_liq.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 349840,
+   "taille_bz2": 90238,
+   "sha256": "6dd921b33f09590805db2fbf415b5a75ea42f79ec4f1c3b0b3b52f31b8dc9c65"
+  },
+  {
+   "chemin": "materials/blackout/skins/p01/l_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 50741,
+   "sha256": "0b313da4f470e79afffb019db08b0669d41e7a37726da99de6b98d0e6216a666"
+  },
+  {
+   "chemin": "materials/blackout/skins/p02/e.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 784,
+   "taille_bz2": 393,
+   "sha256": "6852ced20bf88a23e9fdc77ec042dddbff049c4136cb05b92d083d1ac34385f7"
+  },
+  {
+   "chemin": "materials/blackout/skins/p02/e_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 63815,
+   "sha256": "4e64686b7369e4dab1e447030f1e3cbe60d0d7b4875fbc91d5a1c180d2b357d3"
+  },
+  {
+   "chemin": "materials/blackout/skins/p02/e_fx.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 43912,
+   "taille_bz2": 1783,
+   "sha256": "bb435e0da7b7135ef84027047e1d0e5686cb0a8845d8df31363f01e292639081"
+  },
+  {
+   "chemin": "materials/blackout/skins/p02/e_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 43691,
+   "sha256": "24838af772cd542636ce1a21bbdcade37afd0a7cc159b82c56b360704d819003"
+  },
+  {
+   "chemin": "materials/blackout/skins/p02/l.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 896,
+   "taille_bz2": 446,
+   "sha256": "bf149ba2ff12cfa46a54e202227a46dac91e60e21e2d2b32af52bc5ec892ec68"
+  },
+  {
+   "chemin": "materials/blackout/skins/p02/l_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 97137,
+   "sha256": "13f3d1121d4d42d078e60e79ce00a628e84674e00628810e87a001e068044fbd"
+  },
+  {
+   "chemin": "materials/blackout/skins/p02/l_glow.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 43912,
+   "taille_bz2": 9758,
+   "sha256": "821a9cde628e2efc34f8be615507184450c13c8555c54d55f48ae3750846468c"
+  },
+  {
+   "chemin": "materials/blackout/skins/p02/l_liq.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 349840,
+   "taille_bz2": 120646,
+   "sha256": "f38a1a9b291942f19c1953b7debcfea13b4221b411c333e701ee80e937ac8429"
+  },
+  {
+   "chemin": "materials/blackout/skins/p02/l_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 48114,
+   "sha256": "dd44825b1eee20a027d8d7ca15d3a6ede291dd19bf27061404f7e50261e6f7e6"
+  },
+  {
+   "chemin": "materials/blackout/skins/p03/e.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 791,
+   "taille_bz2": 400,
+   "sha256": "83be81010c71e902b4c7acbf57d974a4015b0cac614a4091c2b4515223dd38a3"
+  },
+  {
+   "chemin": "materials/blackout/skins/p03/e_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 89196,
+   "sha256": "3ee4453d4c4e8a05d565b3c35169c23a304b6eabaaad87daa17f8fc5929ac753"
+  },
+  {
+   "chemin": "materials/blackout/skins/p03/e_fx.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87696,
+   "taille_bz2": 26159,
+   "sha256": "357ee471bb050d24d623c858657aef7089594d6dc3b4b0ad6d61bf932422427d"
+  },
+  {
+   "chemin": "materials/blackout/skins/p03/e_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 28060,
+   "sha256": "0afc8a526943d1b6d8ec767df5538744bca164651cfdee8ecf7843263d9f76a0"
+  },
+  {
+   "chemin": "materials/blackout/skins/p03/l.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 896,
+   "taille_bz2": 444,
+   "sha256": "6e8eb624a655292ab0f7a56a55564a0e3bfb59835e36f267653b324051a81b0a"
+  },
+  {
+   "chemin": "materials/blackout/skins/p03/l_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 99151,
+   "sha256": "05cf1d311829200ce5bd67c63083a4216e87099a71678a4a60d5f12217edb61a"
+  },
+  {
+   "chemin": "materials/blackout/skins/p03/l_glow.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 43912,
+   "taille_bz2": 11526,
+   "sha256": "f966ae2dc56cb1e83bf9266c5d9da7027bea53df689d4b6516003e8e2a50be4a"
+  },
+  {
+   "chemin": "materials/blackout/skins/p03/l_liq.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 349840,
+   "taille_bz2": 158183,
+   "sha256": "64c20843fdfb61dd65dec7d9225b974e39b0a60c730296070c6a23916cf9c17f"
+  },
+  {
+   "chemin": "materials/blackout/skins/p03/l_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 30774,
+   "sha256": "e683a01796411684f3b01b37a4a7edefa3f72eea2736df532b7cec97ba5e0768"
+  },
+  {
+   "chemin": "materials/blackout/skins/p04/e.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 783,
+   "taille_bz2": 394,
+   "sha256": "bd523036ac00c7e129463057144fb20d4a8eb88001ae9416e95c4174daf21f8c"
+  },
+  {
+   "chemin": "materials/blackout/skins/p04/e_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 53508,
+   "sha256": "65340d3f495a41ba72c2588bdff31b59f3e7f5b90fe3dd4725e90836784bbfdc"
+  },
+  {
+   "chemin": "materials/blackout/skins/p04/e_fx.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 43912,
+   "taille_bz2": 910,
+   "sha256": "12bdbd60896a211a845da80658a2902889a59f26ffb506df1e436f9730e8cf21"
+  },
+  {
+   "chemin": "materials/blackout/skins/p04/e_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 49949,
+   "sha256": "339ec119b3e74c896ff9153448b33ec54c14b67f8c24fd489ad9190e9fdb7bc7"
+  },
+  {
+   "chemin": "materials/blackout/skins/p04/l.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 896,
+   "taille_bz2": 445,
+   "sha256": "0c5eefa34b0a45ae7f47bc0851647c8bb1d8e46aefd65d8b64432fe63d9448d4"
+  },
+  {
+   "chemin": "materials/blackout/skins/p04/l_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 67628,
+   "sha256": "bfe61447d382ea03358858cdb4e2100f7b845c9ce746194b8a37812b34f1d187"
+  },
+  {
+   "chemin": "materials/blackout/skins/p04/l_glow.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 43912,
+   "taille_bz2": 94,
+   "sha256": "665cc2d9432f62ae14a744784fa7b2948691fa7f276a564522e24f1268668401"
+  },
+  {
+   "chemin": "materials/blackout/skins/p04/l_liq.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 349840,
+   "taille_bz2": 99,
+   "sha256": "2dc598f533bef0ec1d566ae14338d8847f9fa506440d622741b0ccd39bb80754"
+  },
+  {
+   "chemin": "materials/blackout/skins/p04/l_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 51828,
+   "sha256": "dfc6818f1838d87aa67d169a8772acd4aa10671ccc17df7f6050053d841f0048"
+  },
+  {
+   "chemin": "materials/blackout/skins/p05/e.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 784,
+   "taille_bz2": 396,
+   "sha256": "82a4019507345bfa76cec1bf11a3d30b69f70871397bb08bc092ccee5d78fdca"
+  },
+  {
+   "chemin": "materials/blackout/skins/p05/e_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 47941,
+   "sha256": "7128ff8e1070fb9aa6d055c7b828ff5c8134d6176e102803acb3ed7e9ac4a19b"
+  },
+  {
+   "chemin": "materials/blackout/skins/p05/e_fx.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 43912,
+   "taille_bz2": 3511,
+   "sha256": "a61bf02cd7962805ef9b68c878fda1b6044d6e555f5ee9d8e70cfeeac3bc12f2"
+  },
+  {
+   "chemin": "materials/blackout/skins/p05/e_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 59088,
+   "sha256": "4df1a62a8107ebd0e2938ea712f4f5a4e038c115453ef0cdec5c5b47cb7d0ebe"
+  },
+  {
+   "chemin": "materials/blackout/skins/p05/l.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 896,
+   "taille_bz2": 446,
+   "sha256": "ffda58ce8adca8ce2ff8b575bcc172dbabd636fd6227c3ec82de5e3d67b01331"
+  },
+  {
+   "chemin": "materials/blackout/skins/p05/l_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 58217,
+   "sha256": "1fecf46239e8ec19e608a047b4626b0536e3f15e7cea499918d1d14e91828e1e"
+  },
+  {
+   "chemin": "materials/blackout/skins/p05/l_glow.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 43912,
+   "taille_bz2": 17047,
+   "sha256": "c67aaec6e38655f3043510e3e0d65ae59a7fdb665737a7564ca276584571a2b8"
+  },
+  {
+   "chemin": "materials/blackout/skins/p05/l_liq.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 349840,
+   "taille_bz2": 140339,
+   "sha256": "dc47a11327e13d2a0309bd2967fed489da513c995e7038488e8901bdf1bcbe8d"
+  },
+  {
+   "chemin": "materials/blackout/skins/p05/l_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 65817,
+   "sha256": "ad8c3008a7eb6269b3372c427dcf83c572b23f0511b7602978f6f1ef39127a0f"
+  },
+  {
+   "chemin": "materials/blackout/skins/p06/e.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 791,
+   "taille_bz2": 400,
+   "sha256": "46e91ad20969f51a4741ee93b8946063c7a34d3c74b16a5ddc12ed11d8afd139"
+  },
+  {
+   "chemin": "materials/blackout/skins/p06/e_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 70951,
+   "sha256": "26103ed2a0d5ebe98213617a0f45eb5f2078587bbd4412cf83a5564f5af6a736"
+  },
+  {
+   "chemin": "materials/blackout/skins/p06/e_fx.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87696,
+   "taille_bz2": 23152,
+   "sha256": "4feb52dfc4efeaba9d85d7819415d1da4b8085f3ea7b885e6628e6fb4f125c01"
+  },
+  {
+   "chemin": "materials/blackout/skins/p06/e_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 46545,
+   "sha256": "30cbfb1e4d33f8566f8e3440668c10332fea33b55beaf0ef984bd5920cc51f29"
+  },
+  {
+   "chemin": "materials/blackout/skins/p06/l.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 896,
+   "taille_bz2": 450,
+   "sha256": "8a76773e5511503e06efa789b21e2c47d1412a79504f76469d18159987bbd438"
+  },
+  {
+   "chemin": "materials/blackout/skins/p06/l_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 75682,
+   "sha256": "9461747e505d73e4d383e8fc3e675487179440c3343cf4b85cdf2c3f4f2b84ae"
+  },
+  {
+   "chemin": "materials/blackout/skins/p06/l_glow.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 43912,
+   "taille_bz2": 18096,
+   "sha256": "953e9c06b5ea565c9985bd29348e535477f6b1e2f9f3a670465f53ae0955fe81"
+  },
+  {
+   "chemin": "materials/blackout/skins/p06/l_liq.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 349840,
+   "taille_bz2": 102346,
+   "sha256": "d88d625af84e4a35b88efba71e77ef24512baf0e74e5b8d83ec8d47ba88a6ed7"
+  },
+  {
+   "chemin": "materials/blackout/skins/p06/l_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 48090,
+   "sha256": "49caacc98ecf1d6b385c756248df987f0a3be36d34283324529595224ddb1812"
+  },
+  {
+   "chemin": "materials/blackout/skins/p07/e.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 784,
+   "taille_bz2": 396,
+   "sha256": "cefc19833892cb5b9f301abac67ba452541d6c5f44e82bfaa34d0bb59b5939a2"
+  },
+  {
+   "chemin": "materials/blackout/skins/p07/e_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 52875,
+   "sha256": "a6fef105b53c91b837f870a1e069c9a83cd415b6f862ae08a191b60ef60651e6"
+  },
+  {
+   "chemin": "materials/blackout/skins/p07/e_fx.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 43912,
+   "taille_bz2": 14733,
+   "sha256": "6dcae1af65bbfed7e501c7ee76734b921391d0cc3dfcc2e73d814632035a57b2"
+  },
+  {
+   "chemin": "materials/blackout/skins/p07/e_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 57474,
+   "sha256": "25765811724d0af97438cc481244c494fac769ff0e79c0d63f635cfa30fd57e8"
+  },
+  {
+   "chemin": "materials/blackout/skins/p07/l.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 896,
+   "taille_bz2": 446,
+   "sha256": "65d40de80a41eda55f23ae1c1088cfd37a725bfbde1be34b7df7d5d14e251fed"
+  },
+  {
+   "chemin": "materials/blackout/skins/p07/l_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 66803,
+   "sha256": "7dc187746ee96ddcc1bac4df612eed22f991e549cbfc3d122612b68b1cb2f769"
+  },
+  {
+   "chemin": "materials/blackout/skins/p07/l_glow.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 43912,
+   "taille_bz2": 12479,
+   "sha256": "c2fe4fb2ca42f0932b2111f97849eb1f136741db1b314f00b045141b1ed4926b"
+  },
+  {
+   "chemin": "materials/blackout/skins/p07/l_liq.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 349840,
+   "taille_bz2": 90538,
+   "sha256": "50b1726037609f5449be468d3708aca2af1a799b747d8d374b93135e794de403"
+  },
+  {
+   "chemin": "materials/blackout/skins/p07/l_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 59517,
+   "sha256": "81137ab0b79d3fbb5a12bf1c85c350b48ac36a2dfaad858d0e42bb4e73af8f5a"
+  },
+  {
+   "chemin": "materials/blackout/skins/p08/e.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 783,
+   "taille_bz2": 399,
+   "sha256": "3744cce51162b806dd70a2dd4fa60024936793123be097cbd0fcbbd3e64b68fe"
+  },
+  {
+   "chemin": "materials/blackout/skins/p08/e_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 14255,
+   "sha256": "93605ad83b2ac273995ffbbce875dfcd4f99696aa282923151d9a27d85635b69"
+  },
+  {
+   "chemin": "materials/blackout/skins/p08/e_fx.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 43912,
+   "taille_bz2": 428,
+   "sha256": "587fe491fbee013e4120e24c6d3d56efbd98b79820a5ca9db67fb987eb2a4ee1"
+  },
+  {
+   "chemin": "materials/blackout/skins/p08/e_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 49232,
+   "sha256": "d5272fdf5b78659a1afc320b63b082930d78041e1b3bfbcd07b36ffe39676d51"
+  },
+  {
+   "chemin": "materials/blackout/skins/p08/l.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 896,
+   "taille_bz2": 448,
+   "sha256": "b0f90cf105237cf5363f0748a57b6874ec8d36923dde5b623d17c3a3e18ce693"
+  },
+  {
+   "chemin": "materials/blackout/skins/p08/l_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 18764,
+   "sha256": "38ea880638f1f33c20f9edbb2d06a2a9600932236264b6d27adfaaee3bfd6654"
+  },
+  {
+   "chemin": "materials/blackout/skins/p08/l_glow.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 43912,
+   "taille_bz2": 7291,
+   "sha256": "475757d962a08db161a672d238913c375b1f686caec944cb9ae4d40d27101b7f"
+  },
+  {
+   "chemin": "materials/blackout/skins/p08/l_liq.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 349840,
+   "taille_bz2": 46818,
+   "sha256": "c7a0a2bb33bf86769a6786f6c42d0a381b00c27d0f82278e7cd182700ba6d40a"
+  },
+  {
+   "chemin": "materials/blackout/skins/p08/l_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 47086,
+   "sha256": "1d4e9a78cb45d37ef3cdca7fcc3819942e2238bccaa267584fe4e92a1ffb6254"
+  },
+  {
+   "chemin": "materials/blackout/skins/p09/e.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 783,
+   "taille_bz2": 394,
+   "sha256": "00d8f15bd81ce98174a33913dba11d7df9b273b42c6221c4449afc795f10d81e"
+  },
+  {
+   "chemin": "materials/blackout/skins/p09/e_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 65690,
+   "sha256": "33562c879665363d25d0802ee97be623cb96412b74fecb84f42f2e09b2535dfa"
+  },
+  {
+   "chemin": "materials/blackout/skins/p09/e_fx.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 43912,
+   "taille_bz2": 933,
+   "sha256": "18069f98afb9d6fff260b545e0e6dd6f2bf835146be9252c725114578a1404e5"
+  },
+  {
+   "chemin": "materials/blackout/skins/p09/e_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 13491,
+   "sha256": "394eb5e189feb492f2969ce9144774f30edbc21ab8f94b4ef9f89e4e0a898c67"
+  },
+  {
+   "chemin": "materials/blackout/skins/p09/l.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 896,
+   "taille_bz2": 450,
+   "sha256": "9a426a9351d696e0526fd340ba0a8f860c504ea31799fa748c2782c0f7f18f11"
+  },
+  {
+   "chemin": "materials/blackout/skins/p09/l_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 85460,
+   "sha256": "e2ab8e1502847fd996e42df8ac373b3eb1261e4f767ec889a76f7a16df46a4e9"
+  },
+  {
+   "chemin": "materials/blackout/skins/p09/l_glow.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 43912,
+   "taille_bz2": 13862,
+   "sha256": "3dc4251cab6e7e75a1f7be320aa36f0e5ea1c0e8d61587df86b74333057dc9ed"
+  },
+  {
+   "chemin": "materials/blackout/skins/p09/l_liq.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 349840,
+   "taille_bz2": 96228,
+   "sha256": "d17e50acde1b7e06b9025f38236cd26ea3156ac65a5b6c922a95e20435089b5d"
+  },
+  {
+   "chemin": "materials/blackout/skins/p09/l_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 22743,
+   "sha256": "046bc73fac23c3cdd1af41862893f426da0f79b00d46cca26b84a55c28ff5b9c"
+  },
+  {
+   "chemin": "materials/blackout/skins/p10/e.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 791,
+   "taille_bz2": 404,
+   "sha256": "b8b58501e01dd9081e88e6b2d705ec001e051385074c72eaa09cd035dae29ab5"
+  },
+  {
+   "chemin": "materials/blackout/skins/p10/e_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 74826,
+   "sha256": "623419a4e10448b6d4deafda9adbd8f1625a11ed4457edbb455c7eff71299ee1"
+  },
+  {
+   "chemin": "materials/blackout/skins/p10/e_fx.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87696,
+   "taille_bz2": 26784,
+   "sha256": "706b5568c7a5bff7a48a58df37e3f27ad90d8e8f236007506574a6d904e3c45e"
+  },
+  {
+   "chemin": "materials/blackout/skins/p10/e_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 62276,
+   "sha256": "04bf774506d3a0384c54a50dba82a94bf00e911fc6d03b9dbd9f84683a6a5f0d"
+  },
+  {
+   "chemin": "materials/blackout/skins/p10/l.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 896,
+   "taille_bz2": 447,
+   "sha256": "618ab8ec4cb356aa2aee462e7ad7c883d94778cf11b35396bd35f0ff7f5bd97f"
+  },
+  {
+   "chemin": "materials/blackout/skins/p10/l_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 97262,
+   "sha256": "68a8fa451728ad6883d34caeed0c34ff8d93b99cd4c6e5d64d94bfb97f5ef2b7"
+  },
+  {
+   "chemin": "materials/blackout/skins/p10/l_glow.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 43912,
+   "taille_bz2": 18264,
+   "sha256": "41291a25b98e095009955fe235b51d0e0edf75770c3d7711003f6ff0d7c6d432"
+  },
+  {
+   "chemin": "materials/blackout/skins/p10/l_liq.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 349840,
+   "taille_bz2": 158046,
+   "sha256": "677d21dcec71d49791a27e43564c81a4f072fbc9d4238ccec59768408a2bf3a8"
+  },
+  {
+   "chemin": "materials/blackout/skins/p10/l_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 67443,
+   "sha256": "dd9af92992d0e1a672e579e44e872f7f7f63ebfe0c6e3eb182713faf2056700b"
+  },
+  {
+   "chemin": "materials/blackout/skins/p11/e.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 785,
+   "taille_bz2": 396,
+   "sha256": "62f9dbac7d791e7859364bfc59688b3ccc5ab71f7ad029d277d39b9ef33ff615"
+  },
+  {
+   "chemin": "materials/blackout/skins/p11/e_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 93087,
+   "sha256": "d97aa8a50182b231dfac6e81ad65efd98252084b591aa9421225ded9b6a5210b"
+  },
+  {
+   "chemin": "materials/blackout/skins/p11/e_fx.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 43912,
+   "taille_bz2": 11344,
+   "sha256": "91a56c0ad7b2a46170578b4a06a927d67f8200e1c7306d69002ca8fa9a758c2e"
+  },
+  {
+   "chemin": "materials/blackout/skins/p11/e_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 64015,
+   "sha256": "1fd4272ed6ed44bd7659ad6c71067e9313a36b8f51e07ef76147815f7eac7d53"
+  },
+  {
+   "chemin": "materials/blackout/skins/p11/l.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 896,
+   "taille_bz2": 447,
+   "sha256": "a37004891d473a1c8e13b800c31ae55a5249c4fb491d2dbacc76211c34d9103c"
+  },
+  {
+   "chemin": "materials/blackout/skins/p11/l_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 95851,
+   "sha256": "6df55596b44d9ab015e6817908c867e49334754a8f368d4fd01e8cde926b9153"
+  },
+  {
+   "chemin": "materials/blackout/skins/p11/l_glow.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 43912,
+   "taille_bz2": 13917,
+   "sha256": "551016ffdedcfbe6cf7d46b23987903dc61a40ed7a0988c164364b0fb4c4b711"
+  },
+  {
+   "chemin": "materials/blackout/skins/p11/l_liq.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 349840,
+   "taille_bz2": 140693,
+   "sha256": "5570b786843d5c3d896d5710a8f8689b32eeb22afb256096078944fd866b2b74"
+  },
+  {
+   "chemin": "materials/blackout/skins/p11/l_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 64987,
+   "sha256": "083a2ce0ae2b44059b4393b874665e4ee3dff046070f5fa417d9f03f3b724e8a"
+  },
+  {
+   "chemin": "materials/blackout/skins/p12/e.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 791,
+   "taille_bz2": 397,
+   "sha256": "4cd84575c7ea1ef779aab68c872d6d4de9ca9597caa364e1f47f799d62cf5926"
+  },
+  {
+   "chemin": "materials/blackout/skins/p12/e_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 43792,
+   "sha256": "72182decdff55d9cbfbda9f96c2e7bbbaa18493d1198b1267a31c4c8295ca6d5"
+  },
+  {
+   "chemin": "materials/blackout/skins/p12/e_fx.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87696,
+   "taille_bz2": 4699,
+   "sha256": "dbea89de7213a75217232f433931744a251646f76f6ecd6dbe2913dd9fc2601b"
+  },
+  {
+   "chemin": "materials/blackout/skins/p12/e_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 59206,
+   "sha256": "b03cd4754aa3928abccc05d55f6b879f15d1df0020512f169f6dbb3b7678bb4e"
+  },
+  {
+   "chemin": "materials/blackout/skins/p12/l.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 896,
+   "taille_bz2": 448,
+   "sha256": "b51c27bd7a1dd422c86b4597ebe935747631f1fbdbae09a7e9983394256de5f4"
+  },
+  {
+   "chemin": "materials/blackout/skins/p12/l_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 50867,
+   "sha256": "e8d7710776f156dc0f8d81d3fc877b941af9f7020df9d3197910479eb3b8460b"
+  },
+  {
+   "chemin": "materials/blackout/skins/p12/l_glow.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 43912,
+   "taille_bz2": 8554,
+   "sha256": "7f13b010e7f44fa515fbbfcaf9b64d3a8094372b7d8b5e93ebb983ed58417862"
+  },
+  {
+   "chemin": "materials/blackout/skins/p12/l_liq.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 349840,
+   "taille_bz2": 75121,
+   "sha256": "35dd4bd635520f880751e85b79b28dec6277554bc45677f6c59b4ad2b5bae9ea"
+  },
+  {
+   "chemin": "materials/blackout/skins/p12/l_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 62751,
+   "sha256": "4dd5c5c575cef300434dcd8704aca979c6e3e3cc603413302734d5c8150c10dd"
+  },
+  {
+   "chemin": "materials/blackout/skins/p13/e.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 783,
+   "taille_bz2": 394,
+   "sha256": "4c0cf2293403dc9d4bb1ca000b21f5bd77e8390205f4957a645e0b0b184336c1"
+  },
+  {
+   "chemin": "materials/blackout/skins/p13/e_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 76140,
+   "sha256": "fd1a05a151d93ed9aa948bd0f017f95eb8e92d77e670b18945a8ce5a3a3cc01b"
+  },
+  {
+   "chemin": "materials/blackout/skins/p13/e_fx.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 43912,
+   "taille_bz2": 12743,
+   "sha256": "7d7c17086b6bb96df941c20f55504e818073adf98eb3ce855df6b969ff138dd1"
+  },
+  {
+   "chemin": "materials/blackout/skins/p13/e_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 22203,
+   "sha256": "2c779785d5cc33fff43b9e40e10a7fb4813d349dd1003246535bebea84388211"
+  },
+  {
+   "chemin": "materials/blackout/skins/p13/l.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 896,
+   "taille_bz2": 440,
+   "sha256": "bbc75d480d21c8c612e26a156b438487056c1158e44408d0b9bf9e6bff9489bc"
+  },
+  {
+   "chemin": "materials/blackout/skins/p13/l_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 72742,
+   "sha256": "ed063abf060bf863a8d5e90ae5757b04808bf49601d5ac002357b73e2f217d7f"
+  },
+  {
+   "chemin": "materials/blackout/skins/p13/l_glow.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 43912,
+   "taille_bz2": 2184,
+   "sha256": "635db20291aa56cf1188104285ff9ceead624f71fca2b07a97dc303a3bc3d9fb"
+  },
+  {
+   "chemin": "materials/blackout/skins/p13/l_liq.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 349840,
+   "taille_bz2": 108533,
+   "sha256": "0c54e0e609f0bfb750f73c9f16e2911ddbcf13c2a09c49122d17a9d3334249d1"
+  },
+  {
+   "chemin": "materials/blackout/skins/p13/l_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 22261,
+   "sha256": "5aabc2fc2b3944a2da5252417aea261ffa97da8954e91186c13387cf27903cff"
+  },
+  {
+   "chemin": "materials/blackout/skins/p14/e.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 784,
+   "taille_bz2": 399,
+   "sha256": "6c1b2c8a3712f803ff51a08aefabbf0d8aa60b4d3f5b9ecbddfab2e68717d42e"
+  },
+  {
+   "chemin": "materials/blackout/skins/p14/e_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 21731,
+   "sha256": "217542033951f48223bd6310e7bd7f7f09ff9805f91f9b2bfb0674186ed7ee17"
+  },
+  {
+   "chemin": "materials/blackout/skins/p14/e_fx.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 43912,
+   "taille_bz2": 418,
+   "sha256": "bccd11f6a38b1ed0d4431eb425654aa16f6af7abdfada1f885ed73ddf501307a"
+  },
+  {
+   "chemin": "materials/blackout/skins/p14/e_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 60202,
+   "sha256": "e0881dba89ed1645d06576b3df7ce819f6a547d4fe2605d7f4121dce932e2d62"
+  },
+  {
+   "chemin": "materials/blackout/skins/p14/l.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 896,
+   "taille_bz2": 443,
+   "sha256": "1bbaec73179e776cb53cc425e65935b0eda3e7429e29c76eb9d7b669d722aae5"
+  },
+  {
+   "chemin": "materials/blackout/skins/p14/l_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 35728,
+   "sha256": "49e2090467439db139ad9b7cd4cece2576fbfb122d7ec2255f7a7003b6b199b4"
+  },
+  {
+   "chemin": "materials/blackout/skins/p14/l_glow.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 43912,
+   "taille_bz2": 8945,
+   "sha256": "e9637c5d92f5dc02f0a6098a6726f603efdff02f4e12152a5420b13cf924646f"
+  },
+  {
+   "chemin": "materials/blackout/skins/p14/l_liq.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 349840,
+   "taille_bz2": 54183,
+   "sha256": "cf2f01c2acee2606ae5de0d195903cf06d53338e5d1e7f89f9cdac2895e3db0c"
+  },
+  {
+   "chemin": "materials/blackout/skins/p14/l_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 60409,
+   "sha256": "bac2c5a979d3e4b3c2eb603eb1ff769e47af60230e6ba28dc04ffaecf5128ce5"
+  },
+  {
+   "chemin": "materials/blackout/skins/p15/e.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 784,
+   "taille_bz2": 396,
+   "sha256": "c7ed6b29ed8f4a3fa34ee9bd98a03fbdeaecdc7cc9d6c89b46bede746f67a71f"
+  },
+  {
+   "chemin": "materials/blackout/skins/p15/e_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 117093,
+   "sha256": "966bbccb7e0bf3d2d0e1fa46cf99328c8dca5a5cb2332901cd8208846840f63f"
+  },
+  {
+   "chemin": "materials/blackout/skins/p15/e_fx.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 43912,
+   "taille_bz2": 5890,
+   "sha256": "3ac0cb61a573ec21727dd3d9f3ded7b74cc63dbe2010a59dca3ffcf7de2b132e"
+  },
+  {
+   "chemin": "materials/blackout/skins/p15/e_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 61568,
+   "sha256": "5f844b33c4b08a9d95b24c47cb0d31dbc1c776a4b946f8e850c34c8732e9b07c"
+  },
+  {
+   "chemin": "materials/blackout/skins/p15/l.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 896,
+   "taille_bz2": 451,
+   "sha256": "97fe95597faf5361b2159840fc12721a5f8743a848e68e6d19f6042a8bbbddbb"
+  },
+  {
+   "chemin": "materials/blackout/skins/p15/l_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 122944,
+   "sha256": "3f764275c9bdc8521ab13599ef9fe5a9ec4eea1fc28b3b0ebbcc73872e9e3626"
+  },
+  {
+   "chemin": "materials/blackout/skins/p15/l_glow.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 43912,
+   "taille_bz2": 8095,
+   "sha256": "4bde3db6f400fe0e5b13bedeee675b3f54ff4a690e1874e49e8348bdaaf0a80d"
+  },
+  {
+   "chemin": "materials/blackout/skins/p15/l_liq.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 349840,
+   "taille_bz2": 175936,
+   "sha256": "589035eaa48914bb91200b91fd8588db32838e9e504072d904f74e8eb8ea6cb7"
+  },
+  {
+   "chemin": "materials/blackout/skins/p15/l_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 64891,
+   "sha256": "7af8b2934123217428013a2ac38865104b65583ee8dd627976774cfd19b06c81"
+  },
+  {
+   "chemin": "materials/blackout/skins/p16/e.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 784,
+   "taille_bz2": 398,
+   "sha256": "a856d754165480809d7e5dc44b2f1ee4bb43b64244e7d4282643f0aeadb34810"
+  },
+  {
+   "chemin": "materials/blackout/skins/p16/e_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 125190,
+   "sha256": "b29a8444cda0f4fa57d7667429427c7e31069322c60c9f62bde348fe23c8065a"
+  },
+  {
+   "chemin": "materials/blackout/skins/p16/e_fx.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 43912,
+   "taille_bz2": 1689,
+   "sha256": "8fe2fcc97e2e7e0f34156278f1733f4b75cabb8e7303d5a1eca28a8f86edf053"
+  },
+  {
+   "chemin": "materials/blackout/skins/p16/e_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 28573,
+   "sha256": "017281cd93afeab1a256469b5aba3644d2b8a832de6c14b168f8c6d12eb4c09a"
+  },
+  {
+   "chemin": "materials/blackout/skins/p16/l.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 896,
+   "taille_bz2": 453,
+   "sha256": "5f544da907ad713a7b161b4929bb3b1019c77b0b0968ac018e93e4eddfeb7542"
+  },
+  {
+   "chemin": "materials/blackout/skins/p16/l_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 120423,
+   "sha256": "63b2f2f3cac77dca1d4ab25c0fcc429dbeae2fe076045a864f964669a789ac43"
+  },
+  {
+   "chemin": "materials/blackout/skins/p16/l_glow.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 43912,
+   "taille_bz2": 3551,
+   "sha256": "ffb1b66432a4d941b8024db0d08f48c2a296066b852caf7bb4e3b053640c27be"
+  },
+  {
+   "chemin": "materials/blackout/skins/p16/l_liq.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 349840,
+   "taille_bz2": 79144,
+   "sha256": "3ee6263c4f043129e22c4a071164d8dda34e9102af0829230f942f4a6632d6d1"
+  },
+  {
+   "chemin": "materials/blackout/skins/p16/l_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 27371,
+   "sha256": "d0f5746e4cadb6390cb614207a47b03d912c90ae9b0823753724d4a0a1b91411"
+  },
+  {
+   "chemin": "materials/blackout/skins/p17/e.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 785,
+   "taille_bz2": 402,
+   "sha256": "70cecbe9db5cfcb155fb338e6ed881b1d40af8024ce77c86521d4034ab66b1d2"
+  },
+  {
+   "chemin": "materials/blackout/skins/p17/e_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 76445,
+   "sha256": "9e0ef9b9d417cb56d80ee53686daaa80d9e2b0252a18ca9a939f536a4fb28c64"
+  },
+  {
+   "chemin": "materials/blackout/skins/p17/e_fx.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 43912,
+   "taille_bz2": 1654,
+   "sha256": "de4287432257662024eb3012f196021c9b1c5151faffbbbd3bae6e1c5ed8265e"
+  },
+  {
+   "chemin": "materials/blackout/skins/p17/e_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 60513,
+   "sha256": "d5e5da5350d32e55c305b3c83cbfec4223a53ab8ce63fa50c926ff8024f71d74"
+  },
+  {
+   "chemin": "materials/blackout/skins/p17/l.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 896,
+   "taille_bz2": 450,
+   "sha256": "3ece3f6952a9f2026c4ea49b41a89f4068463cb986e150d93901a843354a7c48"
+  },
+  {
+   "chemin": "materials/blackout/skins/p17/l_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 77975,
+   "sha256": "59a19b6f2bc665ad68d6e37939921151a1a7d1441283fdb23372889978d545f8"
+  },
+  {
+   "chemin": "materials/blackout/skins/p17/l_glow.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 43912,
+   "taille_bz2": 5279,
+   "sha256": "21d1ca9b28c118e581a9f838ca476467c6315e88ffd57a4c56ace3bbb3ef7438"
+  },
+  {
+   "chemin": "materials/blackout/skins/p17/l_liq.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 349840,
+   "taille_bz2": 54648,
+   "sha256": "1cd4636475db2e238ebef87ff736118d296a1ed5e824c2ed89295983f0401db9"
+  },
+  {
+   "chemin": "materials/blackout/skins/p17/l_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 63135,
+   "sha256": "49e256f446513f8cc88da50846b9be9d04116d5441ca86077704662ec5194be8"
+  },
+  {
+   "chemin": "materials/blackout/skins/p18/e.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 784,
+   "taille_bz2": 391,
+   "sha256": "206e68e4408891b5151a61183acac6ddb3b3206dd678346fca67965cfd505b72"
+  },
+  {
+   "chemin": "materials/blackout/skins/p18/e_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 20164,
+   "sha256": "dd55a54ceada4f4eeccb6401b8feaaae24ab1787e55ae5024c61981202b005e1"
+  },
+  {
+   "chemin": "materials/blackout/skins/p18/e_fx.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 43912,
+   "taille_bz2": 2824,
+   "sha256": "918b04394a1bb07668f1eadfc6c7e6a68b16ae4ba3b854e6c1eece99e40374ca"
+  },
+  {
+   "chemin": "materials/blackout/skins/p18/e_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 57840,
+   "sha256": "083b4862aa83ffda16da9b4b5f312244fa4c7090bca502ec2c0e1b7959dae64a"
+  },
+  {
+   "chemin": "materials/blackout/skins/p18/l.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 896,
+   "taille_bz2": 446,
+   "sha256": "6ce2945b59788b5def666ce652f28f8b85cb009152cadc81998ec8d673a89707"
+  },
+  {
+   "chemin": "materials/blackout/skins/p18/l_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 30240,
+   "sha256": "a2099a1ac23476fa3723d38dc8ab722a7f7666a12bcddd2adb2a54ffdf026ca4"
+  },
+  {
+   "chemin": "materials/blackout/skins/p18/l_glow.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 43912,
+   "taille_bz2": 7439,
+   "sha256": "d7ef956ac6f5468552c8106cf79079ed339e148fb171a1ec7408dff4445e5744"
+  },
+  {
+   "chemin": "materials/blackout/skins/p18/l_liq.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 349840,
+   "taille_bz2": 20542,
+   "sha256": "9bd088e3798f5cc1007dcec56f81750a6232b850f05ea929578daa112c3b7238"
+  },
+  {
+   "chemin": "materials/blackout/skins/p18/l_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 58023,
+   "sha256": "88cade9e7ec733081b5d275e97db87fa991e3e29b61e64a3e3747784ce1a949e"
+  },
+  {
+   "chemin": "materials/blackout/skins/p19/e.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 785,
+   "taille_bz2": 398,
+   "sha256": "62852bd5e7df0ade07c5a71bb723691ef3d3ed41e52954fa6e7f8ad1568df22c"
+  },
+  {
+   "chemin": "materials/blackout/skins/p19/e_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 75804,
+   "sha256": "cf934683cb9b6a488d3510641585ae73cbcc1377c38b64d9c6d3fba29e69f3e8"
+  },
+  {
+   "chemin": "materials/blackout/skins/p19/e_fx.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 43912,
+   "taille_bz2": 2752,
+   "sha256": "aab41adea8de42cf9113c4c20111366d3de742f541f0c1f78dcedb6f6a0b595c"
+  },
+  {
+   "chemin": "materials/blackout/skins/p19/e_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 18209,
+   "sha256": "f2909c41ac96066c1f6001760e4b3a9ac9612b62835278ab5d5d6148de431c56"
+  },
+  {
+   "chemin": "materials/blackout/skins/p19/l.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 896,
+   "taille_bz2": 442,
+   "sha256": "4e662a395a0d15cb4ce91fbcd9335e30de989142c98eea3197aa49a614f4c9b5"
+  },
+  {
+   "chemin": "materials/blackout/skins/p19/l_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 85505,
+   "sha256": "9d4c0f274de4cad4808036f6d4fb084feb3bcf3877644fd150192e31a0be8fe4"
+  },
+  {
+   "chemin": "materials/blackout/skins/p19/l_glow.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 43912,
+   "taille_bz2": 14352,
+   "sha256": "d08b0a2ae9e393d7f0f0fa8d4b9fd6bf7d5c26c9207d9f184892de9afbbeb406"
+  },
+  {
+   "chemin": "materials/blackout/skins/p19/l_liq.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 349840,
+   "taille_bz2": 88335,
+   "sha256": "87a0aeade88bcc3677d274cbe0dd3d5d58b7d5bcdfdf1dbbc9c49f44d9db8fb6"
+  },
+  {
+   "chemin": "materials/blackout/skins/p19/l_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 24915,
+   "sha256": "37c220c2960a8567ca0da5d0f591557c8c71be9d20a3125098a893b590fa3f11"
+  },
+  {
+   "chemin": "materials/blackout/skins/p20/e.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 783,
+   "taille_bz2": 393,
+   "sha256": "4a8845bee074f8bf8761a1376e67b5d6c70a1b1d571a71349abcbc53ab057575"
+  },
+  {
+   "chemin": "materials/blackout/skins/p20/e_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 60258,
+   "sha256": "774f5af3bb4be8f5381d30755476844c1316556d58095e368b9b28f2ad8ca1fc"
+  },
+  {
+   "chemin": "materials/blackout/skins/p20/e_fx.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 43912,
+   "taille_bz2": 883,
+   "sha256": "f8a96fd530a83f7ce87bcfd3e3a418cb1f97b4c980667c3efde8d04dbd96539f"
+  },
+  {
+   "chemin": "materials/blackout/skins/p20/e_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 59689,
+   "sha256": "874a7caa12c261d4dc09ea26db78dab147a8ce72d9a5ccfe08842e4a2c0f068e"
+  },
+  {
+   "chemin": "materials/blackout/skins/p20/l.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 896,
+   "taille_bz2": 448,
+   "sha256": "59be78b2724f44adfb7ae39c47e0af5989688284a8c8a527b2cf7c778899b2cf"
+  },
+  {
+   "chemin": "materials/blackout/skins/p20/l_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 73476,
+   "sha256": "804a90058b9ad57c552f5751f327a07abef4d085b774bd71f1acde676a255bae"
+  },
+  {
+   "chemin": "materials/blackout/skins/p20/l_glow.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 43912,
+   "taille_bz2": 11527,
+   "sha256": "83bdc69b89c8bd0e5a6fe843cfbed8cf353665e6e11edfbd9af9194f9660d772"
+  },
+  {
+   "chemin": "materials/blackout/skins/p20/l_liq.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 349840,
+   "taille_bz2": 63596,
+   "sha256": "309edb44030c1de6fa942511d5baa16289000256d21dcab71fbca454423e8ab6"
+  },
+  {
+   "chemin": "materials/blackout/skins/p20/l_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 63363,
+   "sha256": "d7201502097adbfc8fdaa864c9a03de5e04970ffb3cae0bb990bd956fd87e21c"
+  },
+  {
+   "chemin": "materials/blackout/skins/p21/e.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 784,
+   "taille_bz2": 395,
+   "sha256": "eeac2734463ee7c46cfe05a271849331a796f7118f7e2fcc43734058c62bcd67"
+  },
+  {
+   "chemin": "materials/blackout/skins/p21/e_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 115158,
+   "sha256": "5a6e419c8729ca92d7a90e42dbe14e24c2b7ffd5701fdb7c0396b46cb541860c"
+  },
+  {
+   "chemin": "materials/blackout/skins/p21/e_fx.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 43912,
+   "taille_bz2": 12046,
+   "sha256": "ef87721cca2a7645baaf48e9035d31173adc5bd78d2bb0490fb3ded315e89359"
+  },
+  {
+   "chemin": "materials/blackout/skins/p21/e_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 21052,
+   "sha256": "0ac22ee658df59b1b6f704c6adf49d04a6ea4db9561cb5814a9165a7ac94942f"
+  },
+  {
+   "chemin": "materials/blackout/skins/p21/l.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 896,
+   "taille_bz2": 449,
+   "sha256": "05b2c41e66876dcb23cff561b638e7b8c8f48222b1aae37c1c465bb144c4992c"
+  },
+  {
+   "chemin": "materials/blackout/skins/p21/l_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 120565,
+   "sha256": "4c4f0b0be3952dc5d1457c64eed9f7ba82813e6e2eaffe65f456540599c9da6c"
+  },
+  {
+   "chemin": "materials/blackout/skins/p21/l_glow.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 43912,
+   "taille_bz2": 9494,
+   "sha256": "385ea4bb6c4bfcb4a2fd4689d0356953fa3ee6fe72487344a5e263b634963a40"
+  },
+  {
+   "chemin": "materials/blackout/skins/p21/l_liq.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 349840,
+   "taille_bz2": 165557,
+   "sha256": "8d7958b99aa3dee9e54b33ec519343efbec13c9a5e11d8af9b8835b023c0d6b0"
+  },
+  {
+   "chemin": "materials/blackout/skins/p21/l_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 24590,
+   "sha256": "dfb52c35139346841d5925cf397364903ecb95923cc68a7809e9ff1036578ec6"
+  },
+  {
+   "chemin": "materials/blackout/skins/p22/e.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 791,
+   "taille_bz2": 397,
+   "sha256": "c6dea9ff92528284c981508e0ea427d756a1dfb45c4acfebb73a316f45f52592"
+  },
+  {
+   "chemin": "materials/blackout/skins/p22/e_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 28538,
+   "sha256": "bc4ec7db95f38ced057648ae027f02cc1fc93f76753ae3ccfa8fcbad353a670f"
+  },
+  {
+   "chemin": "materials/blackout/skins/p22/e_fx.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87696,
+   "taille_bz2": 18077,
+   "sha256": "b16210b648c2947b24fe9d8263c71f0558a476e4dfb76c2da45049d5b86a8afb"
+  },
+  {
+   "chemin": "materials/blackout/skins/p22/e_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 58917,
+   "sha256": "b6a5a8857298ef280c3b7e400819661a67fa5df3261e4ff87f4c15d94df7ea2d"
+  },
+  {
+   "chemin": "materials/blackout/skins/p22/l.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 896,
+   "taille_bz2": 443,
+   "sha256": "7637f8441641f0d28085998cfff9c287e086920a6672abeec18633694a8e7f87"
+  },
+  {
+   "chemin": "materials/blackout/skins/p22/l_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 34843,
+   "sha256": "4c54b595fc05c7556be98ca65a44594c14f694ecec04d81584b8d09c1f7b8d86"
+  },
+  {
+   "chemin": "materials/blackout/skins/p22/l_glow.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 43912,
+   "taille_bz2": 7797,
+   "sha256": "7ddf9821b19b37500648e4ef0beb16f02fe7c397b90ce77e47004b6d32660018"
+  },
+  {
+   "chemin": "materials/blackout/skins/p22/l_liq.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 349840,
+   "taille_bz2": 69022,
+   "sha256": "9f5e757e2b3b23f04bf40b4aa2f6745a5b530800ab29e73bd40a54204b13f3f9"
+  },
+  {
+   "chemin": "materials/blackout/skins/p22/l_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 56673,
+   "sha256": "c38a3b2b5b42ddaf60571f9c147737e42b729d647e434f22cbf97bcb2151559b"
+  },
+  {
+   "chemin": "materials/blackout/skins/p23/e.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 783,
+   "taille_bz2": 398,
+   "sha256": "c948c510cd27024f458edadac112f6ed61cfc544d129a4d47383125af940c6c5"
+  },
+  {
+   "chemin": "materials/blackout/skins/p23/e_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 62879,
+   "sha256": "112bc3d391586734e45103fa6ce4d33b59e8aef5ce32a94ee4016fd2ed96ef94"
+  },
+  {
+   "chemin": "materials/blackout/skins/p23/e_fx.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 43912,
+   "taille_bz2": 1008,
+   "sha256": "0b01359276537921d1d4db27aaa2b65b87030dff0825fae54c3c3ecd3bbc41da"
+  },
+  {
+   "chemin": "materials/blackout/skins/p23/e_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 55421,
+   "sha256": "bb42cc6dbc90a1958eb3b088f5892a85b36ed1c8ec590c3ee79aa3014e32a29a"
+  },
+  {
+   "chemin": "materials/blackout/skins/p23/l.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 896,
+   "taille_bz2": 449,
+   "sha256": "b6cf14757d51866e4d0cfea0cffaac7498f06d7eed4d7c665f3aed118eb2e74b"
+  },
+  {
+   "chemin": "materials/blackout/skins/p23/l_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 59351,
+   "sha256": "25066b4c98a179a2745d3f063bfa2d7d3e360f8a15bee1b3123ccb6d2aca89ec"
+  },
+  {
+   "chemin": "materials/blackout/skins/p23/l_glow.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 43912,
+   "taille_bz2": 11533,
+   "sha256": "b2fab2068cf74ab030e1fdc1490b8da0a8fdd7737f4a3d154673831314d432dc"
+  },
+  {
+   "chemin": "materials/blackout/skins/p23/l_liq.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 349840,
+   "taille_bz2": 103988,
+   "sha256": "6035991e40b71662adaa5ff75bd09b696c516085d37d8f1c21728710b2d1dbaa"
+  },
+  {
+   "chemin": "materials/blackout/skins/p23/l_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 59384,
+   "sha256": "37357e47da21ea3a5a38229ebe32f2b2275f7082b2e220e035ce2a6ab241b1d2"
+  },
+  {
+   "chemin": "materials/blackout/skins/p24/e.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 791,
+   "taille_bz2": 395,
+   "sha256": "cf6cc6a1450160dfdf194e3839c20c1e5ba1c972accfed55ed279fedc92f812d"
+  },
+  {
+   "chemin": "materials/blackout/skins/p24/e_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 91593,
+   "sha256": "00123d480fa0635c142e460359b12b467025da9d1a22235fb2b5b1b8e8748663"
+  },
+  {
+   "chemin": "materials/blackout/skins/p24/e_fx.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87696,
+   "taille_bz2": 1422,
+   "sha256": "96824c48729ab4b76727a84b27cfb90bb9ed13fd6c688fc79f8b1f2948f9e59d"
+  },
+  {
+   "chemin": "materials/blackout/skins/p24/e_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 54064,
+   "sha256": "70e9fc6d5a6003d4df90ce3120eb4e05c041ab5177176786c9d78d86b896b4c4"
+  },
+  {
+   "chemin": "materials/blackout/skins/p24/l.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 896,
+   "taille_bz2": 442,
+   "sha256": "323690cb7db0c4e10c8e5f8ec4b55f728a7416626ce5c44e8fd5fe43ab311d45"
+  },
+  {
+   "chemin": "materials/blackout/skins/p24/l_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 98802,
+   "sha256": "9f5442e6a6ca98fad88d4819f58fa7a181b72d73d9d7494be7e59605baf87f31"
+  },
+  {
+   "chemin": "materials/blackout/skins/p24/l_glow.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 43912,
+   "taille_bz2": 970,
+   "sha256": "97bbad0eb4d9f4a53665fa3f2e63d26d292cfe5b5da4c6f9eae745f08e8ebadd"
+  },
+  {
+   "chemin": "materials/blackout/skins/p24/l_liq.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 349840,
+   "taille_bz2": 4624,
+   "sha256": "8f7db121861a117430bf84822099e756d039172618d6755a991be423621e3008"
+  },
+  {
+   "chemin": "materials/blackout/skins/p24/l_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 49418,
+   "sha256": "654ba3981bc6eed0cd2fa0f37319492610916a4f64c5260eeb9d180ad307ba1b"
+  },
+  {
+   "chemin": "materials/blackout/skins/p25/e.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 783,
+   "taille_bz2": 401,
+   "sha256": "20d8fc5c863229766f80c199a8007a6addf508b86d68fa26d9a8dd3dc88429a8"
+  },
+  {
+   "chemin": "materials/blackout/skins/p25/e_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 108630,
+   "sha256": "dc5e20604beb55001ec028f40d9e937692b3e8f516b90992a788bd24001dac69"
+  },
+  {
+   "chemin": "materials/blackout/skins/p25/e_fx.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 43912,
+   "taille_bz2": 1050,
+   "sha256": "85e4ef07380dcbb1a7f33b4ad9f306aa2b2449d0586d5b4a3166e56b9c248ea1"
+  },
+  {
+   "chemin": "materials/blackout/skins/p25/e_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 23109,
+   "sha256": "deaf69a45225b54fb106ac4c84da380db6fb060026ef53d08b686f90745759f3"
+  },
+  {
+   "chemin": "materials/blackout/skins/p25/l.vmt",
+   "addon": "w_loco_caisses",
+   "taille": 896,
+   "taille_bz2": 446,
+   "sha256": "8ae5a2d39d82399defc4460176d91f9eb7f3f20a304b9ba35d868017817fb419"
+  },
+  {
+   "chemin": "materials/blackout/skins/p25/l_base.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 174984,
+   "taille_bz2": 115960,
+   "sha256": "f5f949c9c97ddb76ffd033ee3c73b3c7365c34b4bb114d05bd76d3bfef0a4220"
+  },
+  {
+   "chemin": "materials/blackout/skins/p25/l_glow.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 43912,
+   "taille_bz2": 14778,
+   "sha256": "04cff043ceaad8232d9008358be907c51bfbaa7aeae020235ed16decbcf8838a"
+  },
+  {
+   "chemin": "materials/blackout/skins/p25/l_liq.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 349840,
+   "taille_bz2": 157357,
+   "sha256": "9ff92ac7055cddc403fd08d451d0c8a690804144a6d3b4864c1396d44e33b020"
+  },
+  {
+   "chemin": "materials/blackout/skins/p25/l_nrm.vtf",
+   "addon": "w_loco_caisses",
+   "taille": 87616,
+   "taille_bz2": 38668,
+   "sha256": "83b43cd5894000f02e13743b60d3595115f38e38b0611c8bc476d706060d738b"
+  },
+  {
+   "chemin": "materials/blackout/staff/back_blackout.png",
+   "addon": "blackout_staff",
+   "taille": 7622,
+   "taille_bz2": 8093,
+   "sha256": "ed72beb5127485c6a29e65457c3ab0e37cbccbe67480e4e399e8b6bc981dcc63"
+  },
+  {
+   "chemin": "materials/blackout/staff/back_grade_admin.png",
+   "addon": "blackout_staff",
+   "taille": 14969,
+   "taille_bz2": 15398,
+   "sha256": "d1e46305274a327386ada7de770822cf5a2480af5aa08385e11518114ef2e875"
+  },
+  {
+   "chemin": "materials/blackout/staff/back_grade_fondateur.png",
+   "addon": "blackout_staff",
+   "taille": 16283,
+   "taille_bz2": 16708,
+   "sha256": "bd9057985208c82075a53f4dee8d846c83841e421b363a75d47728a36cd6b403"
+  },
+  {
+   "chemin": "materials/blackout/staff/back_grade_fondateur_glow.png",
+   "addon": "blackout_staff",
+   "taille": 33655,
+   "taille_bz2": 34026,
+   "sha256": "b58d86edd3b7732f0c81b928c9aaf4d45eeac9d73bd01c66ac37fe5fc6fe6aa3"
+  },
+  {
+   "chemin": "materials/blackout/staff/back_grade_modo.png",
+   "addon": "blackout_staff",
+   "taille": 16892,
+   "taille_bz2": 17311,
+   "sha256": "6250ebf1e2db9facb14cc50eb1bc373ebb13fbc5ee05a768da507be0f5de2526"
+  },
+  {
+   "chemin": "materials/blackout/staff/back_grade_modotest.png",
+   "addon": "blackout_staff",
+   "taille": 15187,
+   "taille_bz2": 15582,
+   "sha256": "84e0fe6c1fba17fff7dcc6635bef263aad665dce4d0b591fd2af5dd12cfb4cd0"
+  },
+  {
+   "chemin": "materials/blackout/staff/back_grade_superadmin.png",
+   "addon": "blackout_staff",
+   "taille": 16020,
+   "taille_bz2": 16446,
+   "sha256": "d609f2eb98bdf3f1b8f9c147e95fd0262196029937d5b95625febbd72c85bb99"
+  },
+  {
+   "chemin": "materials/blackout/staff/back_name_hulskan.png",
+   "addon": "blackout_staff",
+   "taille": 11381,
+   "taille_bz2": 11841,
+   "sha256": "4e5abc980afcda7eafd2da972d368440df58fe82edf752b046bddcce5f0eb0b2"
+  },
+  {
+   "chemin": "materials/blackout/staff/back_name_jean.png",
+   "addon": "blackout_staff",
+   "taille": 12983,
+   "taille_bz2": 13430,
+   "sha256": "bffe8afea2848d98ba6624ea9b8c5cfb8dfabbdbb5a78f96cbfe6225c82fbea9"
+  },
+  {
+   "chemin": "materials/blackout/staff/back_name_max.png",
+   "addon": "blackout_staff",
+   "taille": 7160,
+   "taille_bz2": 7656,
+   "sha256": "cad89ec9db0acc458b4de2208e761d437d0c9289470320b666d95e7953dc5483"
+  },
+  {
+   "chemin": "materials/blackout/staff/back_stars.png",
+   "addon": "blackout_staff",
+   "taille": 1314,
+   "taille_bz2": 1659,
+   "sha256": "7f468db547871a6018e39dec390bbe632cb3b51d47106e3df5ef43c53d142cbd"
+  },
+  {
+   "chemin": "materials/blackout/staff/chest_blackout.png",
+   "addon": "blackout_staff",
+   "taille": 2897,
+   "taille_bz2": 3362,
+   "sha256": "7844ef0d0ab4eee46c64831548c67e043ad529fed8032a2944929dfa2c065e4e"
+  },
+  {
+   "chemin": "materials/blackout/staff/chest_grade_admin.png",
+   "addon": "blackout_staff",
+   "taille": 3359,
+   "taille_bz2": 3809,
+   "sha256": "ad590e4ba5d74636948089fa66174a78bffe51922e21ec4204f60c436d3420ec"
+  },
+  {
+   "chemin": "materials/blackout/staff/chest_grade_fondateur.png",
+   "addon": "blackout_staff",
+   "taille": 3797,
+   "taille_bz2": 4241,
+   "sha256": "e44022fa71d596afdd243c912a5017858717983c4bfbde35589109b0facf374c"
+  },
+  {
+   "chemin": "materials/blackout/staff/chest_grade_fondateur_glow.png",
+   "addon": "blackout_staff",
+   "taille": 4881,
+   "taille_bz2": 5354,
+   "sha256": "5763b951258142be226de498e968fef48f4ec9bcb7f5f5f05783febe5a033f4e"
+  },
+  {
+   "chemin": "materials/blackout/staff/chest_grade_modo.png",
+   "addon": "blackout_staff",
+   "taille": 3886,
+   "taille_bz2": 4338,
+   "sha256": "5481cbab929d98a93b74067c15ad5c80714703c11ea01ff93647bf507c359977"
+  },
+  {
+   "chemin": "materials/blackout/staff/chest_grade_modotest.png",
+   "addon": "blackout_staff",
+   "taille": 3566,
+   "taille_bz2": 4051,
+   "sha256": "829ee2805c8880a3abd57f76242ab9190662579ee6de4f76cfbeb97e37560adc"
+  },
+  {
+   "chemin": "materials/blackout/staff/chest_grade_superadmin.png",
+   "addon": "blackout_staff",
+   "taille": 3732,
+   "taille_bz2": 4189,
+   "sha256": "5bf1f887826f680004eead26930a05ba59def1336478f379a2e6b8ded9f1442e"
+  },
+  {
+   "chemin": "materials/blackout/textures/brushed.png",
+   "addon": "blackout_scoreboard",
+   "taille": 46531,
+   "taille_bz2": 47022,
+   "sha256": "71675c35bf4dbbdd5b039d1ed91a1b1c6dd4fd675b4b23968d394e41daf491c3"
+  },
+  {
+   "chemin": "materials/blackout/textures/carbon.png",
+   "addon": "blackout_scoreboard",
+   "taille": 821,
+   "taille_bz2": 784,
+   "sha256": "f1aada5c5cbcc77bec44322e3a2e88e3a36917e475066c6a0f569b1ef7eda77c"
+  },
+  {
+   "chemin": "materials/blackout/textures/slashes.png",
+   "addon": "blackout_scoreboard",
+   "taille": 1372,
+   "taille_bz2": 187,
+   "sha256": "21ca1222af07e8e94e0fdc86af817b24d2e6b7fccc395b407c206941e136c5ce"
+  },
+  {
+   "chemin": "materials/blackout/vcmod/blinker_left.png",
+   "addon": "blackout_vcmod",
+   "taille": 1577,
+   "taille_bz2": 1916,
+   "sha256": "cf1b8889cd85b834923d04f88c25ea461672703d4ae4cfbdec442a022fafd6ed"
+  },
+  {
+   "chemin": "materials/blackout/vcmod/blinker_right.png",
+   "addon": "blackout_vcmod",
+   "taille": 1542,
+   "taille_bz2": 1883,
+   "sha256": "1577449a6ef08cbc7e16b446a108cf64a684639e0349b8bf8ee7719def835b4a"
+  },
+  {
+   "chemin": "materials/blackout/vcmod/cruise.png",
+   "addon": "blackout_vcmod",
+   "taille": 3953,
+   "taille_bz2": 4422,
+   "sha256": "58f3c28941f1c2a39005f91477bdbca728c4b9e51fe8371760f260ce0d4dbd61"
+  },
+  {
+   "chemin": "materials/blackout/vcmod/engine.png",
+   "addon": "blackout_vcmod",
+   "taille": 1570,
+   "taille_bz2": 1906,
+   "sha256": "48b300e145d6e84e92791c437568207d9c1c47a1895d0fea3f96258ac01b351a"
+  },
+  {
+   "chemin": "materials/blackout/vcmod/fog.png",
+   "addon": "blackout_vcmod",
+   "taille": 5465,
+   "taille_bz2": 5918,
+   "sha256": "def2dc5ff5b7be8182bd5340458130caa4df04e60b226fde3af5832714d92219"
+  },
+  {
+   "chemin": "materials/blackout/vcmod/gear.png",
+   "addon": "blackout_vcmod",
+   "taille": 3663,
+   "taille_bz2": 4122,
+   "sha256": "141a76d57598de0362b900db9ef9f4d05bd8c4fcc931c8e753cfa95b2cf6d083"
+  },
+  {
+   "chemin": "materials/blackout/vcmod/handbrake.png",
+   "addon": "blackout_vcmod",
+   "taille": 6448,
+   "taille_bz2": 6907,
+   "sha256": "1f262be5762327a75643eb9f70d0807ce629de32b5acbfa590a7623866ce6571"
+  },
+  {
+   "chemin": "materials/blackout/vcmod/hazard.png",
+   "addon": "blackout_vcmod",
+   "taille": 3062,
+   "taille_bz2": 3502,
+   "sha256": "15e543ef68b53c5edcd577e770ace2bea6960ee14d1f69a13fe9a0e79842933d"
+  },
+  {
+   "chemin": "materials/blackout/vcmod/highbeam.png",
+   "addon": "blackout_vcmod",
+   "taille": 2841,
+   "taille_bz2": 3269,
+   "sha256": "b8b29f90a255ebb6e5b8adba24814f220954b2fcfc6cb0bc9c6f6271386b043e"
+  },
+  {
+   "chemin": "materials/blackout/vcmod/lock.png",
+   "addon": "blackout_vcmod",
+   "taille": 2724,
+   "taille_bz2": 3176,
+   "sha256": "1e80c0ae114060eb68fd44c5dae456e96169e4fac3774e4126abb804155f04e3"
+  },
+  {
+   "chemin": "materials/blackout/vcmod/lowbeam.png",
+   "addon": "blackout_vcmod",
+   "taille": 3823,
+   "taille_bz2": 4263,
+   "sha256": "322960605e181f70a87d7fdfc1f60c4ca4daeec80cbf6ba818c9ff37c562a5c1"
+  },
+  {
+   "chemin": "materials/blackout/vcmod/seat.png",
+   "addon": "blackout_vcmod",
+   "taille": 1713,
+   "taille_bz2": 1998,
+   "sha256": "5f7924d2e6bd3cbad65a29445bd196f3b6a87e7ce52c50cf05b33f14c07f20eb"
+  },
+  {
+   "chemin": "materials/blackout/vcmod/siren.png",
+   "addon": "blackout_vcmod",
+   "taille": 2851,
+   "taille_bz2": 3238,
+   "sha256": "001b87c145e82ba2b149bc21de256643b7d758c1ec57678629ce5e733c33c0a4"
+  },
+  {
+   "chemin": "materials/blackout/vcmod/sound.png",
+   "addon": "blackout_vcmod",
+   "taille": 2938,
+   "taille_bz2": 3339,
+   "sha256": "7724a925995916e21feb61f48e7a95c794b1c8844ccd95217a854b330050ba07"
+  },
+  {
+   "chemin": "materials/blackout/vcmod/unlock.png",
+   "addon": "blackout_vcmod",
+   "taille": 2485,
+   "taille_bz2": 2913,
+   "sha256": "96692f393905d35167ce96b5702bae7e33510a33d7a2f28ccd9f52d919acf744"
+  },
+  {
+   "chemin": "materials/blackout_caisses/abysses_fermee.png",
+   "addon": "w_loco_caisses",
+   "taille": 461496,
+   "taille_bz2": 463331,
+   "sha256": "cff9e3e8158039a0a92d1a6687619ebafca8f0eeb0b0e27e687c860cb3700727"
+  },
+  {
+   "chemin": "materials/blackout_caisses/abysses_ouverte.png",
+   "addon": "w_loco_caisses",
+   "taille": 1030928,
+   "taille_bz2": 1034863,
+   "sha256": "1d579185e6912ad75d59a51da00a7b20d49fc9f708ece865738812e390f81681"
+  },
+  {
+   "chemin": "materials/blackout_caisses/coffre.png",
+   "addon": "w_loco_caisses",
+   "taille": 29695,
+   "taille_bz2": 28192,
+   "sha256": "bf952557d832c978192a1d455c93ac7f42871d47a3581d594a5412f43254d0ac"
+  },
+  {
+   "chemin": "materials/blackout_caisses/couronne.png",
+   "addon": "w_loco_caisses",
+   "taille": 44255,
+   "taille_bz2": 44733,
+   "sha256": "d28fc626ed9f7e6ca58d80dd01818d7d9d3c77b739ced72772793556bd16a040"
+  },
+  {
+   "chemin": "materials/blackout_caisses/eclair.png",
+   "addon": "w_loco_caisses",
+   "taille": 49924,
+   "taille_bz2": 50426,
+   "sha256": "75f9c11c1f8317fe7c44d3f4ca294a4e0dc3d410d379ce904b91b93a4e6a5846"
+  },
+  {
+   "chemin": "materials/blackout_caisses/elite_fermee.png",
+   "addon": "w_loco_caisses",
+   "taille": 152372,
+   "taille_bz2": 153203,
+   "sha256": "927d170d23145eab688cd5b7d0ebe92bbaaa3dc762f8763ea39a480d89969062"
+  },
+  {
+   "chemin": "materials/blackout_caisses/elite_ouverte.png",
+   "addon": "w_loco_caisses",
+   "taille": 842663,
+   "taille_bz2": 845685,
+   "sha256": "84142b761881db0ff95c684f723d81ca6f47aab9e427ff6280ddb73f71114a30"
+  },
+  {
+   "chemin": "materials/blackout_caisses/exclusive_fermee.png",
+   "addon": "w_loco_caisses",
+   "taille": 158129,
+   "taille_bz2": 159048,
+   "sha256": "0ffb9ff014aa92cf3f0e7540a22b6ee2e583e0a40bd9e3a0e9017cdedd659c85"
+  },
+  {
+   "chemin": "materials/blackout_caisses/exclusive_ouverte.png",
+   "addon": "w_loco_caisses",
+   "taille": 837373,
+   "taille_bz2": 840552,
+   "sha256": "ed9ac5ffa5b45c336814e82c4953de792006ff9cf19d15cd1fb1bee7715dd424"
+  },
+  {
+   "chemin": "materials/blackout_caisses/givre_fermee.png",
+   "addon": "w_loco_caisses",
+   "taille": 401612,
+   "taille_bz2": 403292,
+   "sha256": "b6e61cf0f6ddbf5f463857e78ba669ff9e02b43ffec18da4ac37febdd517efc5"
+  },
+  {
+   "chemin": "materials/blackout_caisses/givre_ouverte.png",
+   "addon": "w_loco_caisses",
+   "taille": 943611,
+   "taille_bz2": 947483,
+   "sha256": "80343708bda0d7ac5da72bf96bd0a7c121c7186da81709e5cf64367e1b092f79"
+  },
+  {
+   "chemin": "materials/blackout_caisses/insigne.png",
+   "addon": "w_loco_caisses",
+   "taille": 51475,
+   "taille_bz2": 51975,
+   "sha256": "5994888e09456be8a45a46d94ccf60fc7fb24e2fdf8980bb73f4351a87526dda"
+  },
+  {
+   "chemin": "materials/blackout_caisses/journaliere_fermee.png",
+   "addon": "w_loco_caisses",
+   "taille": 175091,
+   "taille_bz2": 176021,
+   "sha256": "38c478f4f7e8168dc0aebc4dc8aa2e0959f5b82d65dea0093c8b02075ffb7e17"
+  },
+  {
+   "chemin": "materials/blackout_caisses/journaliere_ouverte.png",
+   "addon": "w_loco_caisses",
+   "taille": 788253,
+   "taille_bz2": 791190,
+   "sha256": "878f98e5704acc9aa0a83046c46a280a0fc7be086ee2a435a126002287c286b8"
+  },
+  {
+   "chemin": "materials/blackout_caisses/magma_fermee.png",
+   "addon": "w_loco_caisses",
+   "taille": 431825,
+   "taille_bz2": 433671,
+   "sha256": "6943c87fa75186544370ed6a625342e76f9914473547c239c0875506ccfd35aa"
+  },
+  {
+   "chemin": "materials/blackout_caisses/magma_ouverte.png",
+   "addon": "w_loco_caisses",
+   "taille": 1003979,
+   "taille_bz2": 1007999,
+   "sha256": "628bb2877ac8a47f09237c2f011cd024cba77fcb4843d31a45025f02b798517f"
+  },
+  {
+   "chemin": "materials/blackout_caisses/nova.png",
+   "addon": "w_loco_caisses",
+   "taille": 52953,
+   "taille_bz2": 53488,
+   "sha256": "48453b48a39ab5cf8839bac1cfdb296b8dffc03a8b9a12cc3fe8925d4756597e"
+  },
+  {
+   "chemin": "materials/blackout_caisses/ouvert.png",
+   "addon": "w_loco_caisses",
+   "taille": 83317,
+   "taille_bz2": 83474,
+   "sha256": "3de74de3b23d96288d2ec1443d5bdef478ad34f569cf7581b8624a8f6e137ee5"
+  },
+  {
+   "chemin": "materials/blackout_caisses/quit_ou_double_fermee.png",
+   "addon": "w_loco_caisses",
+   "taille": 156204,
+   "taille_bz2": 157000,
+   "sha256": "eb6d85ba789cfe4d68231d391565fc4bec191a1c10473c4dcba2443ab161c718"
+  },
+  {
+   "chemin": "materials/blackout_caisses/quit_ou_double_ouverte.png",
+   "addon": "w_loco_caisses",
+   "taille": 841981,
+   "taille_bz2": 845205,
+   "sha256": "fafec5fe55777e2b4ac05b2e46a2e2282b2ff4ef0adb6f9ebca013df3658361a"
+  },
+  {
+   "chemin": "materials/blackout_caisses/sakura_fermee.png",
+   "addon": "w_loco_caisses",
+   "taille": 379694,
+   "taille_bz2": 381264,
+   "sha256": "9dad9209ca1aa0d85336d61691ad89127602d92d032507f42291967153ca5fe9"
+  },
+  {
+   "chemin": "materials/blackout_caisses/sakura_ouverte.png",
+   "addon": "w_loco_caisses",
+   "taille": 912771,
+   "taille_bz2": 916678,
+   "sha256": "027ac020cb9fcb0e4fe7e9ef8ba1a3dd51370576b5edbeacaf25ae82df685776"
+  },
+  {
+   "chemin": "materials/blackout_caisses/saphir.png",
+   "addon": "w_loco_caisses",
+   "taille": 41969,
+   "taille_bz2": 40023,
+   "sha256": "c2c82323da8c31d4ef7c982e6918477555fc3b8043addcce732461d57101f97b"
+  },
+  {
+   "chemin": "materials/blackout_caisses/veteran_fermee.png",
+   "addon": "w_loco_caisses",
+   "taille": 150636,
+   "taille_bz2": 151488,
+   "sha256": "219d96ab5bc67e9d67f0c1ad62ffa20a151a39aa7837c66e6ad3646af2dedf81"
+  },
+  {
+   "chemin": "materials/blackout_caisses/veteran_ouverte.png",
+   "addon": "w_loco_caisses",
+   "taille": 861651,
+   "taille_bz2": 864757,
+   "sha256": "27f717dcc243383aea731d6f4c176fce856d16d269093b8b6d2e6e4fe1389a06"
+  },
+  {
+   "chemin": "materials/blackout_f4/badges/habitue.png",
+   "addon": "f4_blackout-restyled",
+   "taille": 3105,
+   "taille_bz2": 3563,
+   "sha256": "df686f682a621cf2b2b17d29e7d8db6f9715f271571f09c90db08e5d11fc6704"
+  },
+  {
+   "chemin": "materials/blackout_f4/badges/inarretable.png",
+   "addon": "f4_blackout-restyled",
+   "taille": 3024,
+   "taille_bz2": 3472,
+   "sha256": "71ed0e54de1ada864bf1c90abe48dc5ac17bd58656a989ddcfbf2b507ccb8582"
+  },
+  {
+   "chemin": "materials/blackout_f4/badges/legende.png",
+   "addon": "f4_blackout-restyled",
+   "taille": 3218,
+   "taille_bz2": 3685,
+   "sha256": "08df340b375ff9cfc4d03daccd38c5799c59e0ca87b40dfbdf4a5cc3a4cea65b"
+  },
+  {
+   "chemin": "materials/blackout_f4/badges/longueporter.png",
+   "addon": "f4_blackout-restyled",
+   "taille": 3175,
+   "taille_bz2": 3656,
+   "sha256": "2ff02cb07bfc62311faf48d4ad8fd4afa8f1d521c091f330da87512a9dca05d1"
+  },
+  {
+   "chemin": "materials/blackout_f4/badges/millionnaire.png",
+   "addon": "f4_blackout-restyled",
+   "taille": 3154,
+   "taille_bz2": 3618,
+   "sha256": "1463541ec63be435685c22478cbb9720415ea60f4de3140e0d1119b61779ffda"
+  },
+  {
+   "chemin": "materials/blackout_f4/badges/patriarche.png",
+   "addon": "f4_blackout-restyled",
+   "taille": 3134,
+   "taille_bz2": 3607,
+   "sha256": "b04a981c1348fdad96d5f971d624f2b789a4ece56db19dd1a0383f905c372f90"
+  },
+  {
+   "chemin": "materials/blackout_f4/badges/pleinetete.png",
+   "addon": "f4_blackout-restyled",
+   "taille": 3150,
+   "taille_bz2": 3598,
+   "sha256": "55cd9968facf2d47fa1a355d853c6acab56d7a90aa8aef3dbd83050024ea6439"
+  },
+  {
+   "chemin": "materials/blackout_f4/badges/sauvage.png",
+   "addon": "f4_blackout-restyled",
+   "taille": 3127,
+   "taille_bz2": 3597,
+   "sha256": "2e803f1579d0b66eba5599629c45b884569ff05d7f1f0ae94fb4f72bb2c5f6a8"
+  },
+  {
+   "chemin": "materials/blackout_f4/jobs/agriculteur.png",
+   "addon": "f4_blackout-restyled",
+   "taille": 2300692,
+   "taille_bz2": 2060107,
+   "sha256": "73c0ccaf2571c8cd22b6d73b2f0e6e978c3063f268f3e7c42b6ed17ae636c716"
+  },
+  {
+   "chemin": "materials/blackout_f4/jobs/gendarme-adjoint-volontaire.png",
+   "addon": "f4_blackout-restyled",
+   "taille": 1446283,
+   "taille_bz2": 1207096,
+   "sha256": "7320647f937fc89753ffbf38b4d11f73f2406d0a344cdd4c3863557b322ee117"
+  },
+  {
+   "chemin": "materials/blackout_f4/jobs/gendarme.png",
+   "addon": "f4_blackout-restyled",
+   "taille": 1712613,
+   "taille_bz2": 1434381,
+   "sha256": "315f073cc9ca048801f523c15e1a5554b3d071346d0c80942f42b1efa6b1439a"
+  },
+  {
+   "chemin": "materials/blackout_f4/jobs/gign.png",
+   "addon": "f4_blackout-restyled",
+   "taille": 1929789,
+   "taille_bz2": 1562232,
+   "sha256": "aee00104c8d9d8bb23b995106b74b7c0c72ef60f9bb117ee82c277a37a9172a7"
+  },
+  {
+   "chemin": "materials/blackout_f4/jobs/logo.png",
+   "addon": "f4_blackout-restyled",
+   "taille": 1318859,
+   "taille_bz2": 1118389,
+   "sha256": "5925bfed4f21303e5746622d45d50292b8f47ca6c1c5d960e0eee7a76569f588"
+  },
+  {
+   "chemin": "materials/blackout_f4/jobs/psig.png",
+   "addon": "f4_blackout-restyled",
+   "taille": 1814949,
+   "taille_bz2": 1478310,
+   "sha256": "17fb1f4c9200610d688a0eff83e3aff6330f3c7f2704af342c9c48a866af12a5"
+  },
+  {
+   "chemin": "materials/blackout_f4/jobs/samu.png",
+   "addon": "f4_blackout-restyled",
+   "taille": 1706412,
+   "taille_bz2": 1440584,
+   "sha256": "8d3b911604a061b686a85982c6d36b65514e832154acf5995fd3c2f6ec249ac3"
+  },
+  {
+   "chemin": "materials/blackout_f4/jobs/staff.png",
+   "addon": "f4_blackout-restyled",
+   "taille": 1642051,
+   "taille_bz2": 1365078,
+   "sha256": "a8417bc75c8617fc34c7529d0a5b7f770020ebd53ac1b58b21729680df5b0769"
+  },
+  {
+   "chemin": "materials/blackout_inspect/logo.png",
+   "addon": "w_loco_caisses",
+   "taille": 1318859,
+   "taille_bz2": 1118389,
+   "sha256": "5925bfed4f21303e5746622d45d50292b8f47ca6c1c5d960e0eee7a76569f588"
+  },
+  {
+   "chemin": "materials/blackout_skins_hd/pattern_01.jpg",
+   "addon": "w_loco_caisses",
+   "taille": 118515,
+   "taille_bz2": 104445,
+   "sha256": "d7ecc9272ec6a5a0ee58026bc8d9c0d0c1d39a9485192bcfb63dbc2f76068d5c"
+  },
+  {
+   "chemin": "materials/blackout_skins_hd/pattern_02.jpg",
+   "addon": "w_loco_caisses",
+   "taille": 189090,
+   "taille_bz2": 178886,
+   "sha256": "4461aff9ca6ace8566ee7ca4493eb0eed53da407e1e2c08e29be2168c089fe0c"
+  },
+  {
+   "chemin": "materials/blackout_skins_hd/pattern_03.jpg",
+   "addon": "w_loco_caisses",
+   "taille": 382243,
+   "taille_bz2": 365705,
+   "sha256": "b753c7fc3e3ad01008cf489e9ee70ea427c13822c70a6adba20e7f1e3e396ea2"
+  },
+  {
+   "chemin": "materials/blackout_skins_hd/pattern_04.jpg",
+   "addon": "w_loco_caisses",
+   "taille": 362475,
+   "taille_bz2": 348663,
+   "sha256": "227b89bb119e9ec5c2ef0752c5a176265d0d499b153fa23823a2524f554f7e70"
+  },
+  {
+   "chemin": "materials/blackout_skins_hd/pattern_05.jpg",
+   "addon": "w_loco_caisses",
+   "taille": 78334,
+   "taille_bz2": 77688,
+   "sha256": "b9fa6a1bf61590dfd3fe0fecba9106e25df58860940ccbb8f07f18aabeddcd0b"
+  },
+  {
+   "chemin": "materials/blackout_skins_hd/pattern_06.jpg",
+   "addon": "w_loco_caisses",
+   "taille": 56817,
+   "taille_bz2": 57045,
+   "sha256": "6e2e24450d57e9991dca7c6091d9122e6917f5de818c375a995afc792c0826f3"
+  },
+  {
+   "chemin": "materials/blackout_skins_hd/pattern_07.jpg",
+   "addon": "w_loco_caisses",
+   "taille": 169935,
+   "taille_bz2": 166766,
+   "sha256": "dbfc73637de3375aabd42af1ddc99fdd216c655b98be3363aa1bd24d96895086"
+  },
+  {
+   "chemin": "materials/blackout_skins_hd/pattern_08.jpg",
+   "addon": "w_loco_caisses",
+   "taille": 180569,
+   "taille_bz2": 169500,
+   "sha256": "0cc0ddcb1da4e06849c888aec9ba16095a800a749b2cb022254b0f6efbf69b91"
+  },
+  {
+   "chemin": "materials/blackout_skins_hd/pattern_09.jpg",
+   "addon": "w_loco_caisses",
+   "taille": 14285,
+   "taille_bz2": 14052,
+   "sha256": "4d84e0f74597f68bc20988d1b99bcaaf2bfc0f11d9da8089a6c70f404ae358dc"
+  },
+  {
+   "chemin": "materials/blackout_skins_hd/pattern_10.jpg",
+   "addon": "w_loco_caisses",
+   "taille": 149830,
+   "taille_bz2": 137007,
+   "sha256": "f884783b7f567701e23fc044c35609225066eced7474ae5fe27358ef8e17586c"
+  },
+  {
+   "chemin": "materials/blackout_skins_hd/pattern_11.jpg",
+   "addon": "w_loco_caisses",
+   "taille": 93748,
+   "taille_bz2": 93738,
+   "sha256": "54e5e91f7268b8e534e081feb7fb356fca01a506adf6d225dfa1c4c0f67973c5"
+  },
+  {
+   "chemin": "materials/blackout_skins_hd/pattern_12.jpg",
+   "addon": "w_loco_caisses",
+   "taille": 223174,
+   "taille_bz2": 196393,
+   "sha256": "82efd6fd0d6a790e8e9a5a64e5b16802debdcb37d471cf897abe6fb4d4faf59a"
+  },
+  {
+   "chemin": "materials/blackout_skins_hd/pattern_13.jpg",
+   "addon": "w_loco_caisses",
+   "taille": 269429,
+   "taille_bz2": 239091,
+   "sha256": "965b68f81ddaba69a712479744de842da58305dfcf350766aa32f638351f8008"
+  },
+  {
+   "chemin": "materials/blackout_skins_hd/pattern_14.jpg",
+   "addon": "w_loco_caisses",
+   "taille": 39216,
+   "taille_bz2": 36543,
+   "sha256": "4138c04ef169cd4b878c1a4076e9069d13276e0a69c06f181d15d3a168dfbade"
+  },
+  {
+   "chemin": "materials/blackout_skins_hd/pattern_15.jpg",
+   "addon": "w_loco_caisses",
+   "taille": 51896,
+   "taille_bz2": 48891,
+   "sha256": "33052e88b705ee7b962dfc03ef0800af493e89b7ec502a5e2a8897931f2e856e"
+  },
+  {
+   "chemin": "materials/blackout_skins_hd/pattern_16.jpg",
+   "addon": "w_loco_caisses",
+   "taille": 323699,
+   "taille_bz2": 323467,
+   "sha256": "72b11f226831aa646395fe2af8cab7b84afb37a75465d6e63449f1c428453e3c"
+  },
+  {
+   "chemin": "materials/blackout_skins_hd/pattern_17.jpg",
+   "addon": "w_loco_caisses",
+   "taille": 131911,
+   "taille_bz2": 123388,
+   "sha256": "4bfa5b61a221c53a4b64e97f3f67214706539f39eb45dd9a48afa469f83ad825"
+  },
+  {
+   "chemin": "materials/blackout_skins_hd/pattern_18.jpg",
+   "addon": "w_loco_caisses",
+   "taille": 11798,
+   "taille_bz2": 11805,
+   "sha256": "76109a422b4e51ac959a991161522fd623400b45ba04308f298be89b08ebd74c"
+  },
+  {
+   "chemin": "materials/blackout_skins_hd/pattern_19.jpg",
+   "addon": "w_loco_caisses",
+   "taille": 719185,
+   "taille_bz2": 710301,
+   "sha256": "b8cc67487786e10f8844ce1216e1dddca03dfb122cbd29bc49c5a3714a3e391a"
+  },
+  {
+   "chemin": "materials/blackout_skins_hd/pattern_20.jpg",
+   "addon": "w_loco_caisses",
+   "taille": 18085,
+   "taille_bz2": 18381,
+   "sha256": "7b7cb1453b3dd43524f48e99bae4d069538b2fe036c825df25a91339f6262c52"
+  },
+  {
+   "chemin": "materials/blackout_skins_hd/pattern_21.jpg",
+   "addon": "w_loco_caisses",
+   "taille": 340079,
+   "taille_bz2": 338736,
+   "sha256": "1a55a4997e7a1cf26689f94190940e73f2c408c8834a673f19aff25ef47f8ea0"
+  },
+  {
+   "chemin": "materials/blackout_skins_hd/pattern_22.jpg",
+   "addon": "w_loco_caisses",
+   "taille": 103749,
+   "taille_bz2": 103821,
+   "sha256": "be8543fa36483636a1e8e8ea0af51c2d3e5aa2787ced6cc2ec94e1e31dad758c"
+  },
+  {
+   "chemin": "materials/blackout_skins_hd/pattern_23.jpg",
+   "addon": "w_loco_caisses",
+   "taille": 84934,
+   "taille_bz2": 84740,
+   "sha256": "2989904457ee5b17ed6032278d640a1bfa96c292185d4bf821c0c099f447dada"
+  },
+  {
+   "chemin": "materials/blackout_skins_hd/pattern_24.jpg",
+   "addon": "w_loco_caisses",
+   "taille": 63664,
+   "taille_bz2": 63673,
+   "sha256": "e307da85b03e36fb313ff7b3a7d182d1b60ca690afe6a1b6978de18bd94c42c0"
+  },
+  {
+   "chemin": "materials/blackout_skins_hd/pattern_25.jpg",
+   "addon": "w_loco_caisses",
+   "taille": 880765,
+   "taille_bz2": 876352,
+   "sha256": "7af5a46b83a9befb6780f8e4a926401a3af77da1ebee40cac2c0bb296ac6d2cf"
+  },
+  {
+   "chemin": "materials/blackshop/blackcoin.png",
+   "addon": "w_loco_shop",
+   "taille": 29691,
+   "taille_bz2": 30024,
+   "sha256": "4fea1e9d7b3990228b80d70675317d76c3f5dd001db40dcbdbb6f4d9c3c7fe8b"
+  },
+  {
+   "chemin": "materials/blackshop/coins/10600.png",
+   "addon": "w_loco_shop",
+   "taille": 325293,
+   "taille_bz2": 324923,
+   "sha256": "e53b1611533341d70f2e43d062292fc478cd32f24607768564f997427bd7ae2f"
+  },
+  {
+   "chemin": "materials/blackshop/coins/1100.png",
+   "addon": "w_loco_shop",
+   "taille": 239239,
+   "taille_bz2": 238958,
+   "sha256": "ab447c01cfd094fe9678caa9d2ff8bbb6d7defe135e88d0fcec14bbeb73b72df"
+  },
+  {
+   "chemin": "materials/blackshop/coins/22000.png",
+   "addon": "w_loco_shop",
+   "taille": 325200,
+   "taille_bz2": 324764,
+   "sha256": "fdcafddc5105584e45a0f39a911ed9c113f4ee869249e3867b2b2d9d3132b494"
+  },
+  {
+   "chemin": "materials/blackshop/coins/2400.png",
+   "addon": "w_loco_shop",
+   "taille": 222091,
+   "taille_bz2": 221870,
+   "sha256": "7dcf4a2147369c4b4e0e753633890f243a784079cce90c6667e834d78e3f8c69"
+  },
+  {
+   "chemin": "materials/blackshop/coins/5100.png",
+   "addon": "w_loco_shop",
+   "taille": 246584,
+   "taille_bz2": 246454,
+   "sha256": "dc0419b088cf773bd6b6ad8e7d184824205bc84473b5cf66607facc1feba7934"
+  },
+  {
+   "chemin": "materials/blackshop/packs/cambrioleur.jpg",
+   "addon": "w_loco_shop",
+   "taille": 63385,
+   "taille_bz2": 63236,
+   "sha256": "fe5624aaf4c0ee8a7dbb9b746a6282fbc11303f9f99cdcbab5c7f27828eecc28"
+  },
+  {
+   "chemin": "materials/blackshop/packs/elite.jpg",
+   "addon": "w_loco_shop",
+   "taille": 56734,
+   "taille_bz2": 56564,
+   "sha256": "8df875f99bea4f7e75dd4ab5f3f79a2eeed68c54992f50086205867b016af414"
+  },
+  {
+   "chemin": "materials/blackshop/packs/euros_1000000.jpg",
+   "addon": "w_loco_shop",
+   "taille": 43983,
+   "taille_bz2": 43718,
+   "sha256": "5a4aa7656d417500b4639a0abcdbc0b1465d8d7fa79fd7d52d1c3d511670eefb"
+  },
+  {
+   "chemin": "materials/blackshop/packs/euros_10000000.jpg",
+   "addon": "w_loco_shop",
+   "taille": 48082,
+   "taille_bz2": 47821,
+   "sha256": "cd09f05990399ab9630b3a0d8309357a0ac4bb162f6e8dee61daab432686283e"
+  },
+  {
+   "chemin": "materials/blackshop/packs/euros_250000.jpg",
+   "addon": "w_loco_shop",
+   "taille": 41061,
+   "taille_bz2": 40632,
+   "sha256": "551d17e849164d266f787b1b8b9b7b7bb237ce8e4b3ea27c4cf5492e091e47e7"
+  },
+  {
+   "chemin": "materials/blackshop/packs/euros_500000.jpg",
+   "addon": "w_loco_shop",
+   "taille": 46258,
+   "taille_bz2": 46059,
+   "sha256": "d5a5303e329701bcf488cce06b3395e729a1281f49877e30ddb1cbf997b860aa"
+  },
+  {
+   "chemin": "materials/blackshop/packs/gilet-pare-balles-100.jpg",
+   "addon": "w_loco_shop",
+   "taille": 76478,
+   "taille_bz2": 76452,
+   "sha256": "3cee07ffc7865c7c005c241aa9c1f6a4dfde1e834048ba37e7f2e183d47e6de1"
+  },
+  {
+   "chemin": "materials/blackshop/packs/gilet-pare-balles-250.jpg",
+   "addon": "w_loco_shop",
+   "taille": 82123,
+   "taille_bz2": 82113,
+   "sha256": "b8ed8f9edeee84bd175e7873fc7502052c70c7007ca096403100075d12f0b544"
+  },
+  {
+   "chemin": "materials/blackshop/packs/pack_ai_awm.jpg",
+   "addon": "w_loco_shop",
+   "taille": 65102,
+   "taille_bz2": 64981,
+   "sha256": "7383eca05cf318f2d5bdba15eb12ce61192aa00088e4aefb4945ab3f99c34df3"
+  },
+  {
+   "chemin": "materials/blackshop/packs/pack_ak-103.jpg",
+   "addon": "w_loco_shop",
+   "taille": 62530,
+   "taille_bz2": 62203,
+   "sha256": "a48e8d8dbb869d39e22d4161a4abadd7f839e8a34842f7ccde7c010929f3de35"
+  },
+  {
+   "chemin": "materials/blackshop/packs/pack_desert_eagle.jpg",
+   "addon": "w_loco_shop",
+   "taille": 69284,
+   "taille_bz2": 69166,
+   "sha256": "7bfd85dbc8c9a0d3b7f869a1d7671194ecc6ab54708c108c076f599c4bb0574e"
+  },
+  {
+   "chemin": "materials/blackshop/packs/pack_famille.jpg",
+   "addon": "w_loco_shop",
+   "taille": 67343,
+   "taille_bz2": 67290,
+   "sha256": "c4321de22da28a875dabdf74c0a3721f65f1a750d4f9513042d775f682cdeed5"
+  },
+  {
+   "chemin": "materials/blackshop/packs/pack_glock-19.jpg",
+   "addon": "w_loco_shop",
+   "taille": 64300,
+   "taille_bz2": 64108,
+   "sha256": "03f92881d04f597a5a51348004c148ae0aa5896fc778f36e19d99c1deb18d8be"
+  },
+  {
+   "chemin": "materials/blackshop/packs/pack_m40a1.jpg",
+   "addon": "w_loco_shop",
+   "taille": 61781,
+   "taille_bz2": 61520,
+   "sha256": "c91abf5ab14efc05016a8ce82e39d84a2c8d56a9c56545cf98dfc4d77b21dd34"
+  },
+  {
+   "chemin": "materials/blackshop/packs/pack_m4a1.jpg",
+   "addon": "w_loco_shop",
+   "taille": 56362,
+   "taille_bz2": 55697,
+   "sha256": "f8839652d78fd311547a5535ba5615cc31639dc8c0b8465035905b4f49d0a27f"
+  },
+  {
+   "chemin": "materials/blackshop/packs/pack_organisation.jpg",
+   "addon": "w_loco_shop",
+   "taille": 67522,
+   "taille_bz2": 67358,
+   "sha256": "efd465d0ff0a0ae0e65abdb8926f02ec2bcca12f271436a6569244bdcb3b0a13"
+  },
+  {
+   "chemin": "materials/blackshop/packs/veteran.jpg",
+   "addon": "w_loco_shop",
+   "taille": 62955,
+   "taille_bz2": 62819,
+   "sha256": "dcbd3e1e1796642d09227569ff8323884b6b00cdb16627198e2ad49e92153c7a"
+  },
+  {
+   "chemin": "materials/blackshop/packs/voleur.jpg",
+   "addon": "w_loco_shop",
+   "taille": 68117,
+   "taille_bz2": 68107,
+   "sha256": "6ec807cbb973de52ae5d696b0773caf78c7eddb9c05278d7a767e39e7c935aee"
+  },
+  {
+   "chemin": "materials/blackshop/stage.jpg",
+   "addon": "w_loco_shop",
+   "taille": 76054,
+   "taille_bz2": 74349,
+   "sha256": "2902ee7b4a314b31f455ec6b360ed1895168694acf37e489462cff03ad42d640"
+  },
+  {
+   "chemin": "materials/fjw/trophy_v2.png",
+   "addon": "firstjoin_welcome",
+   "taille": 85108,
+   "taille_bz2": 77553,
+   "sha256": "441abbcba5d8cb9eb99c351d73702dfe229f3c70cad13fc1122f33d472a563c8"
+  },
+  {
+   "chemin": "materials/fjw/welcome_v2.png",
+   "addon": "firstjoin_welcome",
+   "taille": 81147,
+   "taille_bz2": 72226,
+   "sha256": "4c10e214353b875855925d4be7894ce0d96a284180e346ceaaa93a6def392c4a"
+  },
+  {
+   "chemin": "materials/models/atm/defaultmaterial.vmt",
+   "addon": "atc_online_bank",
+   "taille": 66,
+   "taille_bz2": 99,
+   "sha256": "d3cfaa5b6c4bb6ca26af961216914f7f144df6e939fa088c09914a88ced296dd"
+  },
+  {
+   "chemin": "materials/models/atm/defaultmaterial.vtf",
+   "addon": "atc_online_bank",
+   "taille": 524496,
+   "taille_bz2": 294457,
+   "sha256": "b03e8a83fb14ad71e9d9cb445741a12900d8389673e1b24dba0fc70da9941d17"
+  },
+  {
+   "chemin": "materials/models/craker/back.vmt",
+   "addon": "atc_online_bank",
+   "taille": 58,
+   "taille_bz2": 96,
+   "sha256": "2c6b593047d4a7a396ebd9bf126ba7299ec47a3864ce14ead9b1e6bc1dd6dc39"
+  },
+  {
+   "chemin": "materials/models/craker/back.vtf",
+   "addon": "atc_online_bank",
+   "taille": 524432,
+   "taille_bz2": 162695,
+   "sha256": "faaaf0635b4296515fcf27558304c462ceb21a9bd3f136ded29612002249d233"
+  },
+  {
+   "chemin": "materials/models/craker/black diode.vmt",
+   "addon": "atc_online_bank",
+   "taille": 65,
+   "taille_bz2": 99,
+   "sha256": "137753e4a85dfa894ee36e7229152527c8a340115c28b9206e97c389a997fbac"
+  },
+  {
+   "chemin": "materials/models/craker/black diode.vtf",
+   "addon": "atc_online_bank",
+   "taille": 176,
+   "taille_bz2": 94,
+   "sha256": "ce3b1ec7ba41e7351526335a5e9c4a92e07143866dfa69476f608956bc9b26a1"
+  },
+  {
+   "chemin": "materials/models/craker/black plastic.vmt",
+   "addon": "atc_online_bank",
+   "taille": 67,
+   "taille_bz2": 103,
+   "sha256": "3c4a316ea612604ba38dd6f125d06278bf2ffb190af6c39a25e89e88ead8a367"
+  },
+  {
+   "chemin": "materials/models/craker/black plastic.vtf",
+   "addon": "atc_online_bank",
+   "taille": 176,
+   "taille_bz2": 94,
+   "sha256": "ce3b1ec7ba41e7351526335a5e9c4a92e07143866dfa69476f608956bc9b26a1"
+  },
+  {
+   "chemin": "materials/models/craker/chrome.vmt",
+   "addon": "atc_online_bank",
+   "taille": 60,
+   "taille_bz2": 95,
+   "sha256": "c45b885caa494578b64d24b95fa52024143f903b3ac7a7b2e68e7900a388d357"
+  },
+  {
+   "chemin": "materials/models/craker/chrome.vtf",
+   "addon": "atc_online_bank",
+   "taille": 104,
+   "taille_bz2": 109,
+   "sha256": "51789fee733aba39781a79d8249d9c04a32b9b41e3e04cd82491bd58fab0ec51"
+  },
+  {
+   "chemin": "materials/models/craker/front.vmt",
+   "addon": "atc_online_bank",
+   "taille": 59,
+   "taille_bz2": 94,
+   "sha256": "638292637abfacb876897056b12dc368b34ace1011bf7740efe0c5ec5841ae72"
+  },
+  {
+   "chemin": "materials/models/craker/front.vtf",
+   "addon": "atc_online_bank",
+   "taille": 262288,
+   "taille_bz2": 181486,
+   "sha256": "ddaba97437e29f61bc7f45a99f3818c8df49430d99cf5e7614fc6a6e57777901"
+  },
+  {
+   "chemin": "materials/models/craker/gold diode.vmt",
+   "addon": "atc_online_bank",
+   "taille": 64,
+   "taille_bz2": 101,
+   "sha256": "37d80419c6733c1a42d4492d5e882a11a50ce2e4389104bea82e821c6f984d75"
+  },
+  {
+   "chemin": "materials/models/craker/gold diode.vtf",
+   "addon": "atc_online_bank",
+   "taille": 1232,
+   "taille_bz2": 614,
+   "sha256": "c8c67d2b3d77f7f64689195d823905ba68d81de53a793a9df6ad97c3670dbba3"
+  },
+  {
+   "chemin": "materials/models/craker/pink diode.vmt",
+   "addon": "atc_online_bank",
+   "taille": 64,
+   "taille_bz2": 101,
+   "sha256": "568aa04389413b9ecedd8b21fb7f6f9061a4831ec351cadd4bae88952d1fec98"
+  },
+  {
+   "chemin": "materials/models/craker/pink diode.vtf",
+   "addon": "atc_online_bank",
+   "taille": 720,
+   "taille_bz2": 134,
+   "sha256": "a573bdf3e9da6cfc8bd62d03b834d6d553f5209174d54df3c5615c66c43fe12e"
+  },
+  {
+   "chemin": "materials/models/craker/red diode.vmt",
+   "addon": "atc_online_bank",
+   "taille": 63,
+   "taille_bz2": 97,
+   "sha256": "a80740297c4ab75ef868cd64ca08730c7eb9f58e1cf0e20f9e787ba7465e1c61"
+  },
+  {
+   "chemin": "materials/models/craker/red diode.vtf",
+   "addon": "atc_online_bank",
+   "taille": 1232,
+   "taille_bz2": 117,
+   "sha256": "4947746e30838b2789e1f113cefe09dfcf58a25a5aa3ed8d55e55752beb4af20"
+  },
+  {
+   "chemin": "materials/models/craker/side.vmt",
+   "addon": "atc_online_bank",
+   "taille": 58,
+   "taille_bz2": 94,
+   "sha256": "715b9498041da1b587c12ace4753f525c4019f3a5aef1e0653ecaa18733ccfc0"
+  },
+  {
+   "chemin": "materials/models/craker/side.vtf",
+   "addon": "atc_online_bank",
+   "taille": 524432,
+   "taille_bz2": 162695,
+   "sha256": "faaaf0635b4296515fcf27558304c462ceb21a9bd3f136ded29612002249d233"
+  },
+  {
+   "chemin": "materials/models/terminal/blue.vmt",
+   "addon": "atc_online_bank",
+   "taille": 60,
+   "taille_bz2": 94,
+   "sha256": "d0e1768e8fc9f3c8bb9daf5e372fbb73269f91e5822e874abd29ff2479eb888e"
+  },
+  {
+   "chemin": "materials/models/terminal/blue.vtf",
+   "addon": "atc_online_bank",
+   "taille": 720,
+   "taille_bz2": 125,
+   "sha256": "ec8a51c959d385eb8a3a5b8b61fc3ea6db70dec7e74a9d82b5f3067942ff7c3b"
+  },
+  {
+   "chemin": "materials/models/terminal/wire_145028177.vmt",
+   "addon": "atc_online_bank",
+   "taille": 117,
+   "taille_bz2": 130,
+   "sha256": "9941ee7a63107e3190709171c3bd045b3eb8e091d125c7ee8e18aa0f9961078e"
+  },
+  {
+   "chemin": "materials/models/terminal/wire_145028177.vtf",
+   "addon": "atc_online_bank",
+   "taille": 4194512,
+   "taille_bz2": 179363,
+   "sha256": "3fa4e50e8b2e4edec6bc12c49e5aca4d2aa6341f990aa145373ad14b1edb4363"
+  },
+  {
+   "chemin": "materials/models/terminal/wire_145028177_n.vtf",
+   "addon": "atc_online_bank",
+   "taille": 2097360,
+   "taille_bz2": 123802,
+   "sha256": "edc5782633bb8e3c2f15a3a8ab21ee9264adb6c0950a9833710d698eafe81039"
+  },
+  {
+   "chemin": "materials/sterling/ubs_alarm_broken.vmt",
+   "addon": "cash_logistics_system",
+   "taille": 389,
+   "taille_bz2": 242,
+   "sha256": "f948b4b669db046b8fe64facbfd66db1591da4c6b9ac059c3d6904ae8a882be3"
+  },
+  {
+   "chemin": "materials/sterling/ubs_alarm_broken.vtf",
+   "addon": "cash_logistics_system",
+   "taille": 349760,
+   "taille_bz2": 68221,
+   "sha256": "127394e301e96874bf4ffc0c0e0195842f86212a353173cf9ce59dd7bb446f9c"
+  },
+  {
+   "chemin": "materials/sterling/ubs_alarm_broken_norm.vtf",
+   "addon": "cash_logistics_system",
+   "taille": 174984,
+   "taille_bz2": 103895,
+   "sha256": "7350cc896a374347262ba9d934f6e73e3f4189e70f40686c75087c105cff14fa"
+  },
+  {
+   "chemin": "materials/sterling/ubs_alarm_main.vmt",
+   "addon": "cash_logistics_system",
+   "taille": 380,
+   "taille_bz2": 241,
+   "sha256": "c59306a6deb46a012d7d5cf09365f319be8fd91c66b47ca4539c5aefd54b37d9"
+  },
+  {
+   "chemin": "materials/sterling/ubs_alarm_main.vtf",
+   "addon": "cash_logistics_system",
+   "taille": 1398336,
+   "taille_bz2": 195646,
+   "sha256": "8b57e2272f7058c069ed0f29d85a2617aad5a56dea78b8d87d2ffe0911ca733f"
+  },
+  {
+   "chemin": "materials/sterling/ubs_alarm_norm.vtf",
+   "addon": "cash_logistics_system",
+   "taille": 174984,
+   "taille_bz2": 74931,
+   "sha256": "7b66bba37b17b82805c05c9b1354b93a79bde43b4551d08efdd5640f3f7d0ee6"
+  },
+  {
+   "chemin": "materials/sterling/ubs_briefcase_broken.vmt",
+   "addon": "cash_logistics_system",
+   "taille": 495,
+   "taille_bz2": 290,
+   "sha256": "8eda574dd91e4dd216857e0466f1ab6f45ca3e6894947f7f51bb488e692220f8"
+  },
+  {
+   "chemin": "materials/sterling/ubs_briefcase_broken.vtf",
+   "addon": "cash_logistics_system",
+   "taille": 349760,
+   "taille_bz2": 46910,
+   "sha256": "9876ad0a504d90875fd02698c444c291ae939d3891a41477feaa8a6345098b71"
+  },
+  {
+   "chemin": "materials/sterling/ubs_briefcase_main.vmt",
+   "addon": "cash_logistics_system",
+   "taille": 388,
+   "taille_bz2": 245,
+   "sha256": "504c3f80f565cdcecdef3d0eb872e55af2962b6cdf6b2b9f84b677d431f1e3f8"
+  },
+  {
+   "chemin": "materials/sterling/ubs_briefcase_main.vtf",
+   "addon": "cash_logistics_system",
+   "taille": 1398336,
+   "taille_bz2": 363449,
+   "sha256": "6b3b000913fddb8cc05934f507e1f5591649d7b4a198bdfb6896d1e3ab35f51f"
+  },
+  {
+   "chemin": "materials/sterling/ubs_briefcase_norm.vmt",
+   "addon": "cash_logistics_system",
+   "taille": 75,
+   "taille_bz2": 107,
+   "sha256": "4bfc2a76256f6d8e4a61d6e4298590e1f31c717c6167017dafdc338fc3de8d2c"
+  },
+  {
+   "chemin": "materials/sterling/ubs_briefcase_norm.vtf",
+   "addon": "cash_logistics_system",
+   "taille": 1398336,
+   "taille_bz2": 974380,
+   "sha256": "dc5476633e42038ae8c62ff2037b21e207737505feb8a1a3c48c59ba993236cb"
+  },
+  {
+   "chemin": "materials/sterling/ubs_money_band.vmt",
+   "addon": "cash_logistics_system",
+   "taille": 69,
+   "taille_bz2": 99,
+   "sha256": "70e150e3e95b42dded13a2363c9a7e681dee28d2547b4620462e55c437c1dfd3"
+  },
+  {
+   "chemin": "materials/sterling/ubs_money_band.vtf",
+   "addon": "cash_logistics_system",
+   "taille": 349760,
+   "taille_bz2": 80081,
+   "sha256": "0d28c71c285b69a2921cef3a4fcd59d90c996b8cabc045056e870dc3dfb22f47"
+  },
+  {
+   "chemin": "materials/sterling/ubs_money_main.vmt",
+   "addon": "cash_logistics_system",
+   "taille": 69,
+   "taille_bz2": 99,
+   "sha256": "37fb1be2d467f777158d9eb924cc197b29e01f3d4bfc6265eda5607c921a3946"
+  },
+  {
+   "chemin": "materials/sterling/ubs_money_main.vtf",
+   "addon": "cash_logistics_system",
+   "taille": 349760,
+   "taille_bz2": 79589,
+   "sha256": "8bd1d1bb22632d4622106a2c17ab58955e3785992b60ac8b3d41c7c013ccfa84"
+  },
+  {
+   "chemin": "materials/sterling/ubs_money_norm.vtf",
+   "addon": "cash_logistics_system",
+   "taille": 174984,
+   "taille_bz2": 36963,
+   "sha256": "37315447618ea1ba13fd320792cf3f1079b979f88593a2d5ad285ffd1fc68816"
+  },
+  {
+   "chemin": "materials/sterling/ubs_safe_norm.vtf",
+   "addon": "cash_logistics_system",
+   "taille": 2952,
+   "taille_bz2": 1071,
+   "sha256": "349cd06f5c14b54f11f76aaddae65a8b0d673f3daa904707d91fa72be84e5901"
+  },
+  {
+   "chemin": "materials/sterling/ubs_safedoor_main.vmt",
+   "addon": "cash_logistics_system",
+   "taille": 310,
+   "taille_bz2": 222,
+   "sha256": "9393dc8c05e857b9d9f4f2d0de4722f5b95604e03883cde08e384cf312d4940b"
+  },
+  {
+   "chemin": "materials/sterling/ubs_safedoor_main.vtf",
+   "addon": "cash_logistics_system",
+   "taille": 1398336,
+   "taille_bz2": 401459,
+   "sha256": "fe48b7ce274f4abc48901484fc63f1d7b3fb710a9aa6a92d66fd553d40d846d6"
+  },
+  {
+   "chemin": "materials/sterling/ubs_safeframe_main.vmt",
+   "addon": "cash_logistics_system",
+   "taille": 383,
+   "taille_bz2": 241,
+   "sha256": "9d275bae3cedbf60dcd3318f2d4e327729e97ba307ed010a1ed2efacbb80cc92"
+  },
+  {
+   "chemin": "materials/sterling/ubs_safeframe_main.vtf",
+   "addon": "cash_logistics_system",
+   "taille": 1398336,
+   "taille_bz2": 319997,
+   "sha256": "4ab6e83d8415735b6a6e4a7ee9aaa5fa0ce938dd09778cf8ec53a87b0c30d90b"
+  },
+  {
+   "chemin": "materials/sterling/ubs_safehandle_main.vmt",
+   "addon": "cash_logistics_system",
+   "taille": 384,
+   "taille_bz2": 247,
+   "sha256": "fc904ffc818e4d748702353e70a943d7001b07e558250f6ec175cc4ca648eb30"
+  },
+  {
+   "chemin": "materials/sterling/ubs_safehandle_main.vtf",
+   "addon": "cash_logistics_system",
+   "taille": 1398336,
+   "taille_bz2": 184771,
+   "sha256": "4bf764c2321e4ef12b621807cc837221f80dacf11918dffdd1fb568f20e44181"
+  },
+  {
+   "chemin": "materials/ultimate_brinks_system/accept_64p.png",
+   "addon": "cash_logistics_system",
+   "taille": 1557,
+   "taille_bz2": 1940,
+   "sha256": "b56899647eb4f7b6a74d27304ea8b6763fbc11bf4d4d0244aeb0a7bcbd2115c5"
+  },
+  {
+   "chemin": "materials/ultimate_brinks_system/cancel_64p.png",
+   "addon": "cash_logistics_system",
+   "taille": 1561,
+   "taille_bz2": 1952,
+   "sha256": "b572258805d36919be4040f707475c48a98a4d8b62c237f0763f5f1955da074f"
+  },
+  {
+   "chemin": "materials/ultimate_brinks_system/circle_empty_128p.png",
+   "addon": "cash_logistics_system",
+   "taille": 1584,
+   "taille_bz2": 1942,
+   "sha256": "8c4fdd93df9b1cc45879eb55836e21286b7694df28c46c78c99ce0dba209294f"
+  },
+  {
+   "chemin": "materials/ultimate_brinks_system/circle_full_128p.png",
+   "addon": "cash_logistics_system",
+   "taille": 1382,
+   "taille_bz2": 1742,
+   "sha256": "77f4c95def02e8e8513277a6e6120c6457331d453461de6b0b4ae079790e3bd2"
+  },
+  {
+   "chemin": "materials/ultimate_brinks_system/circle_load_128p.png",
+   "addon": "cash_logistics_system",
+   "taille": 1070,
+   "taille_bz2": 1350,
+   "sha256": "00e5f415599f24765217a2fd31b1df5d02f8a09ce4fa62cfd52332ebfc02ba21"
+  },
+  {
+   "chemin": "materials/ultimate_brinks_system/manager_64p.png",
+   "addon": "cash_logistics_system",
+   "taille": 1185,
+   "taille_bz2": 1494,
+   "sha256": "9113fc4079314ae6215f8aa01dd6254c86a900ce18e5c6e7652b474b3c515c6e"
+  },
+  {
+   "chemin": "materials/ultimate_brinks_system/rightArrow_64p.png",
+   "addon": "cash_logistics_system",
+   "taille": 569,
+   "taille_bz2": 713,
+   "sha256": "716c4c11ae9c3a9881032bbe564fcf8a21f543e6239b5c8dd0b0534fb04dd8a9"
+  },
+  {
+   "chemin": "materials/ultimate_brinks_system/safebox_64p.png",
+   "addon": "cash_logistics_system",
+   "taille": 1348,
+   "taille_bz2": 1712,
+   "sha256": "f32384876dbadf7d5a47e777057e861e7b8fb81c0fa33705b63e617a4740dccd"
+  },
+  {
+   "chemin": "materials/ultimate_brinks_system/van_64p.png",
+   "addon": "cash_logistics_system",
+   "taille": 1005,
+   "taille_bz2": 1258,
+   "sha256": "7d7e0910d20aad62d8976f0d26a7755c6dfdbcdc3870af61428355fe3d2643d7"
+  },
+  {
+   "chemin": "materials/vgui/aw3_active_warnings.png",
+   "addon": "awarn3",
+   "taille": 11433,
+   "taille_bz2": 11268,
+   "sha256": "290f900b5b46387b6a52278d169c4e7159fcc4e3db66a540612f4f0acabdba06"
+  },
+  {
+   "chemin": "materials/vgui/aw3_close.png",
+   "addon": "awarn3",
+   "taille": 12484,
+   "taille_bz2": 12401,
+   "sha256": "54f27c92a808f17e1176ec62b0053f4fd4a989260e74b6834c9dfb6d24da2caa"
+  },
+  {
+   "chemin": "materials/vgui/aw3_notes.png",
+   "addon": "awarn3",
+   "taille": 13989,
+   "taille_bz2": 13690,
+   "sha256": "deec75dbf1307fdd275c721a80f6b675ce2d1fae4ea4ed4bf829cc3b60210c70"
+  },
+  {
+   "chemin": "materials/vgui/aw3_options.png",
+   "addon": "awarn3",
+   "taille": 12007,
+   "taille_bz2": 11877,
+   "sha256": "0f52ef469b4bb98d88b2188ccfbf8b7d76551e0f7062d2430618b3d17e8ff961"
+  },
+  {
+   "chemin": "materials/vgui/aw3_punishment_options.png",
+   "addon": "awarn3",
+   "taille": 10040,
+   "taille_bz2": 9573,
+   "sha256": "e8bd14989eca89aba2a368bd090d4dee7c51627e6eb3d6088003ea09f38aab4c"
+  },
+  {
+   "chemin": "materials/vgui/aw3_server_options.png",
+   "addon": "awarn3",
+   "taille": 14922,
+   "taille_bz2": 14563,
+   "sha256": "59f1dc0523a088dae52fcf292cee855ffcaac654d7743c2ab1ad62b58b4cddb6"
+  },
+  {
+   "chemin": "materials/vgui/aw3_user_options.png",
+   "addon": "awarn3",
+   "taille": 13005,
+   "taille_bz2": 12801,
+   "sha256": "b72f3c616f40434e36a536165be73de441c1e719f37b0cb729ffaaa39e1db8e3"
+  },
+  {
+   "chemin": "materials/vgui/aw3_x.png",
+   "addon": "awarn3",
+   "taille": 8599,
+   "taille_bz2": 7002,
+   "sha256": "97907e6036399ba398773e8bcfdd8e1499c8437af7434da9bd737193d3681982"
+  },
+  {
+   "chemin": "materials/vgui/awarn3_boldx.png",
+   "addon": "awarn3",
+   "taille": 10150,
+   "taille_bz2": 9467,
+   "sha256": "a6422bc51467a865d187232adc7f7fbc96a360f200dea39eac2c3b7b49134d6f"
+  },
+  {
+   "chemin": "materials/vgui/awarn3_delete.png",
+   "addon": "awarn3",
+   "taille": 7887,
+   "taille_bz2": 7170,
+   "sha256": "c7c4c1c11d1065bc26779b3599bd633c8c8dd7381480e51a0278fad4015c8a4b"
+  },
+  {
+   "chemin": "materials/vgui/awarn3_logo.png",
+   "addon": "awarn3",
+   "taille": 4116,
+   "taille_bz2": 4599,
+   "sha256": "fdb458266dedb7c8fe48abebaf8bf6915ea1c9260594b326aa8cd46a3b9d4b31"
+  },
+  {
+   "chemin": "materials/vgui/awarn3_logo2.png",
+   "addon": "awarn3",
+   "taille": 3823,
+   "taille_bz2": 4294,
+   "sha256": "6eb23fbe91c8b46314622d24e83d3a99a230ebb9f05ab12161ebb38ec4190a11"
+  },
+  {
+   "chemin": "materials/vgui/awarn3_minus.png",
+   "addon": "awarn3",
+   "taille": 387,
+   "taille_bz2": 461,
+   "sha256": "a4bb7a0dc7df83a7358ccb0b8442f62c011d1683f84373009322967de1e94a1d"
+  },
+  {
+   "chemin": "materials/vgui/awarn3_options.png",
+   "addon": "awarn3",
+   "taille": 610,
+   "taille_bz2": 795,
+   "sha256": "f98a360fa8d2785eca149484d6ed09ae8256f6991687125631eb736ddd10d7a5"
+  },
+  {
+   "chemin": "materials/vgui/awarn3_playerwarnings.png",
+   "addon": "awarn3",
+   "taille": 1493,
+   "taille_bz2": 1879,
+   "sha256": "a72412fc2949e778d8b9265873e69844e501786ca553cceb25c2d4c9208c19bc"
+  },
+  {
+   "chemin": "materials/vgui/awarn3_search.png",
+   "addon": "awarn3",
+   "taille": 1364,
+   "taille_bz2": 1686,
+   "sha256": "33b1130c2b9d9326056c395570ed67dbb17b9b2101eaef9750e6e482485685c9"
+  },
+  {
+   "chemin": "materials/vgui/awlogo.png",
+   "addon": "awarn3",
+   "taille": 10696,
+   "taille_bz2": 11077,
+   "sha256": "3d2cf4a24b5e38cf17d7a762cbac3b078be1ce446003efc98878a53db5f0793a"
+  },
+  {
+   "chemin": "models/props/atm.dx80.vtx",
+   "addon": "atc_online_bank",
+   "taille": 7053,
+   "taille_bz2": 2482,
+   "sha256": "75db4a38ccab989e840c9ff791ccde9a2e6fffd97ccd4340f036ed6a74327e16"
+  },
+  {
+   "chemin": "models/props/atm.dx90.vtx",
+   "addon": "atc_online_bank",
+   "taille": 7053,
+   "taille_bz2": 2516,
+   "sha256": "30226667273b436dd2e01091af99df410f3582d282eb7b96d40a428d110b1eff"
+  },
+  {
+   "chemin": "models/props/atm.mdl",
+   "addon": "atc_online_bank",
+   "taille": 1812,
+   "taille_bz2": 516,
+   "sha256": "a82f80a3eff6259185db9accec7c78ee7d91326f7488f947f9fc3225b442bf23"
+  },
+  {
+   "chemin": "models/props/atm.phy",
+   "addon": "atc_online_bank",
+   "taille": 2554,
+   "taille_bz2": 1868,
+   "sha256": "65a617b984b1a4a30167a2a06dde6cc0e32d084e70c9c4e5eb5371b492c067ac"
+  },
+  {
+   "chemin": "models/props/atm.vvd",
+   "addon": "atc_online_bank",
+   "taille": 28992,
+   "taille_bz2": 14653,
+   "sha256": "0a366883fc206122f4a6dd38bb7ac1e58715e6f8d5a381806f0e682e94f65484"
+  },
+  {
+   "chemin": "models/props/craker.dx80.vtx",
+   "addon": "atc_online_bank",
+   "taille": 133590,
+   "taille_bz2": 33025,
+   "sha256": "ed0942e50a61fc96a186d23125f116c5615f745e866fc8343be18d7fd86535aa"
+  },
+  {
+   "chemin": "models/props/craker.dx90.vtx",
+   "addon": "atc_online_bank",
+   "taille": 133590,
+   "taille_bz2": 33593,
+   "sha256": "dd3fdf866c91f39f7990a29ba3f92140d164aa4c556050c0518a909221af8d4f"
+  },
+  {
+   "chemin": "models/props/craker.mdl",
+   "addon": "atc_online_bank",
+   "taille": 3464,
+   "taille_bz2": 858,
+   "sha256": "3ca120030030db9644b8ed6ca82a7e01a8f1a076e0b35b8b49199df8d640561d"
+  },
+  {
+   "chemin": "models/props/craker.phy",
+   "addon": "atc_online_bank",
+   "taille": 691,
+   "taille_bz2": 521,
+   "sha256": "86cd97d6f856a9a1b8595ea8a418519a68cf48b074394cc68e4c72f46bb5225e"
+  },
+  {
+   "chemin": "models/props/craker.vvd",
+   "addon": "atc_online_bank",
+   "taille": 604992,
+   "taille_bz2": 142315,
+   "sha256": "dd69d59465f8f1730c094bee8d755e7c0d355a3cc5a1e6785aa9423ee5df9be3"
+  },
+  {
+   "chemin": "models/props/terminal.dx80.vtx",
+   "addon": "atc_online_bank",
+   "taille": 414717,
+   "taille_bz2": 162741,
+   "sha256": "478a278d8d77b88d7895a09f72128638419cb2b47a3469be5a6cb92c90e70971"
+  },
+  {
+   "chemin": "models/props/terminal.dx90.vtx",
+   "addon": "atc_online_bank",
+   "taille": 414717,
+   "taille_bz2": 162759,
+   "sha256": "3d6f796eb4a11621d62c525221bfa6025f2c85809f82508272a24ba5778a8b09"
+  },
+  {
+   "chemin": "models/props/terminal.mdl",
+   "addon": "atc_online_bank",
+   "taille": 2008,
+   "taille_bz2": 662,
+   "sha256": "b7155bc2d16811651ab8ab928ccfeb00a7de320857b726a3645c8fded9efdf7a"
+  },
+  {
+   "chemin": "models/props/terminal.phy",
+   "addon": "atc_online_bank",
+   "taille": 695,
+   "taille_bz2": 525,
+   "sha256": "bc24dc8e071a7605711ae57baf3304a4722bfae8b7d0f29ee05a10bafec7ca5b"
+  },
+  {
+   "chemin": "models/props/terminal.vvd",
+   "addon": "atc_online_bank",
+   "taille": 1307392,
+   "taille_bz2": 650190,
+   "sha256": "e990f312a095fc4de5e8e2c403c08eb43d490814362fa1a5fe220220980b5d99"
+  },
+  {
+   "chemin": "models/sterling/c_ubs_money.dx80.vtx",
+   "addon": "cash_logistics_system",
+   "taille": 449,
+   "taille_bz2": 198,
+   "sha256": "5360dc081bd6e0d450430f72e1898b5635017a95ab2c93ae9e81300c202a27a5"
+  },
+  {
+   "chemin": "models/sterling/c_ubs_money.dx90.vtx",
+   "addon": "cash_logistics_system",
+   "taille": 449,
+   "taille_bz2": 202,
+   "sha256": "3466e9df906a294ecac0b685c9af2f52b70bdf621f3c4e1a9a56607865c062c0"
+  },
+  {
+   "chemin": "models/sterling/c_ubs_money.mdl",
+   "addon": "cash_logistics_system",
+   "taille": 21828,
+   "taille_bz2": 10888,
+   "sha256": "555ffd192be19755dbf51d88776081e27fff13f67928c3881da0341988c28dba"
+  },
+  {
+   "chemin": "models/sterling/c_ubs_money.sw.vtx",
+   "addon": "cash_logistics_system",
+   "taille": 441,
+   "taille_bz2": 200,
+   "sha256": "7d4144714b8f517ed2b54629112ee27ed8f28652c0577abeb717e5ba646fe42e"
+  },
+  {
+   "chemin": "models/sterling/c_ubs_money.vvd",
+   "addon": "cash_logistics_system",
+   "taille": 1600,
+   "taille_bz2": 653,
+   "sha256": "ff15f5cea1eff09f0d7d7021b1e6bca6ce056c5b7361188115b1cdd099d7773e"
+  },
+  {
+   "chemin": "models/sterling/ubs_alarm.dx80.vtx",
+   "addon": "cash_logistics_system",
+   "taille": 2666,
+   "taille_bz2": 1017,
+   "sha256": "73d2f06d3b5e7919c459989cdc462ab61e967cde41d1212c3d5b5f7d969eeedf"
+  },
+  {
+   "chemin": "models/sterling/ubs_alarm.dx90.vtx",
+   "addon": "cash_logistics_system",
+   "taille": 2666,
+   "taille_bz2": 1006,
+   "sha256": "3e5ef52572cf78b298eda37916109da8a0dab58c1498029c8d1fd1f720f3db56"
+  },
+  {
+   "chemin": "models/sterling/ubs_alarm.mdl",
+   "addon": "cash_logistics_system",
+   "taille": 3008,
+   "taille_bz2": 1186,
+   "sha256": "4f95712301ee086dec8a52a95fd8a5b8338cd3207ee4f89424d80d1fecac1980"
+  },
+  {
+   "chemin": "models/sterling/ubs_alarm.phy",
+   "addon": "cash_logistics_system",
+   "taille": 1437,
+   "taille_bz2": 1108,
+   "sha256": "4f0ac82070b3e7b047ae5d2458a9ddadcaf899102e9be0f9acbb2790600b5b19"
+  },
+  {
+   "chemin": "models/sterling/ubs_alarm.sw.vtx",
+   "addon": "cash_logistics_system",
+   "taille": 2650,
+   "taille_bz2": 1018,
+   "sha256": "145b37eda24655cf1767854976c2cf3edfdf623fd5c510c4c902ed06a81a3357"
+  },
+  {
+   "chemin": "models/sterling/ubs_alarm.vvd",
+   "addon": "cash_logistics_system",
+   "taille": 10624,
+   "taille_bz2": 4926,
+   "sha256": "8556bcd200a0d405cba6c4839db945042212eb9e23f0220a1c8d8261675f26ea"
+  },
+  {
+   "chemin": "models/sterling/ubs_briefcase.dx80.vtx",
+   "addon": "cash_logistics_system",
+   "taille": 54165,
+   "taille_bz2": 13683,
+   "sha256": "fd9896e1db1888b95ce6697090daeda695857eb7a7a6cb6ff8c3965cac81bf76"
+  },
+  {
+   "chemin": "models/sterling/ubs_briefcase.dx90.vtx",
+   "addon": "cash_logistics_system",
+   "taille": 54165,
+   "taille_bz2": 13697,
+   "sha256": "877a8ce906b9a93952b9ef0855bf5db9c07e7fe36f130840cc28cb704f51d60f"
+  },
+  {
+   "chemin": "models/sterling/ubs_briefcase.mdl",
+   "addon": "cash_logistics_system",
+   "taille": 6116,
+   "taille_bz2": 1921,
+   "sha256": "6cb89d44ae3241c0661c4944d91c54bbd4dddad4f73ee4bf53ddb413ca494007"
+  },
+  {
+   "chemin": "models/sterling/ubs_briefcase.phy",
+   "addon": "cash_logistics_system",
+   "taille": 715,
+   "taille_bz2": 556,
+   "sha256": "c06a2480d2fd0860cbb80dfd5f64a1323c18cac1bb49a9be7417a5c69a4ca503"
+  },
+  {
+   "chemin": "models/sterling/ubs_briefcase.sw.vtx",
+   "addon": "cash_logistics_system",
+   "taille": 54069,
+   "taille_bz2": 17481,
+   "sha256": "2e5e36c76e1fdd69eed8b57fd7460a1a91518d1ad67913b5983a8231d17c3405"
+  },
+  {
+   "chemin": "models/sterling/ubs_briefcase.vvd",
+   "addon": "cash_logistics_system",
+   "taille": 254592,
+   "taille_bz2": 59813,
+   "sha256": "1dcb0a761b4079ff2b029f89d60330255815637730ef6bffac3eefac730d3c79"
+  },
+  {
+   "chemin": "models/sterling/ubs_money.dx80.vtx",
+   "addon": "cash_logistics_system",
+   "taille": 429,
+   "taille_bz2": 190,
+   "sha256": "7f2e31f9478e6776a301384ae7c1c4fba5bc500c50bba75a9ed6e23e3d9412c9"
+  },
+  {
+   "chemin": "models/sterling/ubs_money.dx90.vtx",
+   "addon": "cash_logistics_system",
+   "taille": 429,
+   "taille_bz2": 190,
+   "sha256": "a97386374d04b531e03dcee01a3315d45a9d1c54b340dc7ed79e1378f15b86a0"
+  },
+  {
+   "chemin": "models/sterling/ubs_money.mdl",
+   "addon": "cash_logistics_system",
+   "taille": 1764,
+   "taille_bz2": 497,
+   "sha256": "701c7b8a096ae8f3d44a8a92e119f014d38ca4a2844d2cf675ff21aabca9a38c"
+  },
+  {
+   "chemin": "models/sterling/ubs_money.phy",
+   "addon": "cash_logistics_system",
+   "taille": 705,
+   "taille_bz2": 532,
+   "sha256": "3e983c9421d9958c66c0b1d6dca120e676dc381edad950ef3a30dc1305921f52"
+  },
+  {
+   "chemin": "models/sterling/ubs_money.sw.vtx",
+   "addon": "cash_logistics_system",
+   "taille": 421,
+   "taille_bz2": 196,
+   "sha256": "dcc34583a6e0e9e8df96efe66a1546cd0806eaad6659145101c136cc4c775736"
+  },
+  {
+   "chemin": "models/sterling/ubs_money.vvd",
+   "addon": "cash_logistics_system",
+   "taille": 1600,
+   "taille_bz2": 460,
+   "sha256": "9a4fde965eb305c25c92997e26d75d99f0a03fb6570e1bed272a91a0d70ee466"
+  },
+  {
+   "chemin": "models/sterling/ubs_moneyband.dx80.vtx",
+   "addon": "cash_logistics_system",
+   "taille": 429,
+   "taille_bz2": 192,
+   "sha256": "677633dffe771d803f5b91ef7fb78d85a41cfd7fb3df567513d6c203d903d2f4"
+  },
+  {
+   "chemin": "models/sterling/ubs_moneyband.dx90.vtx",
+   "addon": "cash_logistics_system",
+   "taille": 429,
+   "taille_bz2": 191,
+   "sha256": "c2e866d61b5f25b4639ee2a4fbcf725496562dca73c5b2468fd29955c8c56bd7"
+  },
+  {
+   "chemin": "models/sterling/ubs_moneyband.mdl",
+   "addon": "cash_logistics_system",
+   "taille": 1768,
+   "taille_bz2": 500,
+   "sha256": "3d312c23c6ed746d0cdd5576d2f5f7ea7fcf6d6a82368b8a0e3431ccabc69fdb"
+  },
+  {
+   "chemin": "models/sterling/ubs_moneyband.phy",
+   "addon": "cash_logistics_system",
+   "taille": 705,
+   "taille_bz2": 525,
+   "sha256": "045d2cc7e0702f46f216acfdedb272a2c89cc3c9302b30eac3f8bce6557d8f66"
+  },
+  {
+   "chemin": "models/sterling/ubs_moneyband.sw.vtx",
+   "addon": "cash_logistics_system",
+   "taille": 421,
+   "taille_bz2": 198,
+   "sha256": "bd886c030bd882be2ae9b3119c1854be9f68e5b8016381417e264fe7a475ae94"
+  },
+  {
+   "chemin": "models/sterling/ubs_moneyband.vvd",
+   "addon": "cash_logistics_system",
+   "taille": 1600,
+   "taille_bz2": 458,
+   "sha256": "92ac4b91191525d87438ff13a5829071c1adad4d11b4f96b226d61f5fe6118b2"
+  },
+  {
+   "chemin": "models/sterling/ubs_safe.dx80.vtx",
+   "addon": "cash_logistics_system",
+   "taille": 130799,
+   "taille_bz2": 26172,
+   "sha256": "c2b1406eb1f91663ee716fd8330e8890afb43b0c784ca9dbe8b555d136f14a2c"
+  },
+  {
+   "chemin": "models/sterling/ubs_safe.dx90.vtx",
+   "addon": "cash_logistics_system",
+   "taille": 130799,
+   "taille_bz2": 26139,
+   "sha256": "ea8fade01911f31bc577818ed6bbc4d407953fa431b36e4cabaa3363822e3b8e"
+  },
+  {
+   "chemin": "models/sterling/ubs_safe.mdl",
+   "addon": "cash_logistics_system",
+   "taille": 7760,
+   "taille_bz2": 2712,
+   "sha256": "add2a01f160a0fa3edddca549dd826631d36e0768c73e3a93936124578f26ec4"
+  },
+  {
+   "chemin": "models/sterling/ubs_safe.phy",
+   "addon": "cash_logistics_system",
+   "taille": 706,
+   "taille_bz2": 522,
+   "sha256": "258bf64ee93114b3da615fbfe0104f5fefb9dab67832fc5fee7f8daf3eade23f"
+  },
+  {
+   "chemin": "models/sterling/ubs_safe.sw.vtx",
+   "addon": "cash_logistics_system",
+   "taille": 130719,
+   "taille_bz2": 32772,
+   "sha256": "01569edf58ababbe47dabefe58e56ccb47ff91deac5c4345fd393c462155642b"
+  },
+  {
+   "chemin": "models/sterling/ubs_safe.vvd",
+   "addon": "cash_logistics_system",
+   "taille": 556096,
+   "taille_bz2": 229481,
+   "sha256": "2fbc59907807666ea2d90686d7ad96b35d776c7c0e1192a3a75a24e4f17b601f"
+  },
+  {
+   "chemin": "models/sterling/w_ubs_money.dx80.vtx",
+   "addon": "cash_logistics_system",
+   "taille": 429,
+   "taille_bz2": 196,
+   "sha256": "89dd248644486aa82d99cd7d3c34842e124fc7e6a9dec59336b83499cfc4946e"
+  },
+  {
+   "chemin": "models/sterling/w_ubs_money.dx90.vtx",
+   "addon": "cash_logistics_system",
+   "taille": 429,
+   "taille_bz2": 197,
+   "sha256": "b856e1a850156ef8af2ce212495acbe15426c0d606ec708895d99be417468e69"
+  },
+  {
+   "chemin": "models/sterling/w_ubs_money.mdl",
+   "addon": "cash_logistics_system",
+   "taille": 1776,
+   "taille_bz2": 724,
+   "sha256": "2b87eef30dda3d1a3344dfae265c68ed531636dfe42a0f337dd79eaf5de2d934"
+  },
+  {
+   "chemin": "models/sterling/w_ubs_money.phy",
+   "addon": "cash_logistics_system",
+   "taille": 699,
+   "taille_bz2": 592,
+   "sha256": "47f6bb2c6d761e8045e927ce14782248b00d3c0d8dd02c499743b361804b07a6"
+  },
+  {
+   "chemin": "models/sterling/w_ubs_money.sw.vtx",
+   "addon": "cash_logistics_system",
+   "taille": 421,
+   "taille_bz2": 196,
+   "sha256": "c8f531ebca8b3b11ee5372a03accf18645981db0fba48441bd337f92ae769854"
+  },
+  {
+   "chemin": "models/sterling/w_ubs_money.vvd",
+   "addon": "cash_logistics_system",
+   "taille": 1600,
+   "taille_bz2": 621,
+   "sha256": "94552faea0193c81fb281a007fffc8f3173a826c988e517693a56e19d9e0de1b"
+  },
+  {
+   "chemin": "resource/fonts/Rajdhani-Bold.ttf",
+   "addon": "cash_logistics_system",
+   "taille": 400680,
+   "taille_bz2": 137433,
+   "sha256": "691470dd3286a14e9677940d0bf75796179841ba5215cbda1a2c8910a3226afd"
+  },
+  {
+   "chemin": "resource/fonts/Rajdhani-Medium.ttf",
+   "addon": "improved_admin_system",
+   "taille": 357884,
+   "taille_bz2": 127145,
+   "sha256": "d119c8f8ab649ada6a925e21a1636ffedc8ccd762d877076c2feaf3a39c98461"
+  },
+  {
+   "chemin": "resource/fonts/Rajdhani-Regular.ttf",
+   "addon": "cash_logistics_system",
+   "taille": 377860,
+   "taille_bz2": 132073,
+   "sha256": "6e1fc228a8318251a6e569502ec57bac1e4656c582f92f59ccecc4688e039b98"
+  },
+  {
+   "chemin": "resource/fonts/blackoutdisplay.ttf",
+   "addon": "blackout_hud",
+   "taille": 41712,
+   "taille_bz2": 21897,
+   "sha256": "0b55af27233392591105991372518d147cfc5ee81467f0b7ecd9b81b6f7070c1"
+  },
+  {
+   "chemin": "resource/fonts/blackoutlabel.ttf",
+   "addon": "blackout_hud",
+   "taille": 41708,
+   "taille_bz2": 21995,
+   "sha256": "cd52745d6d9f5421958a77f9b9ac7f0954b41f1c4d30313cb7ea71401c2f41c3"
+  },
+  {
+   "chemin": "resource/fonts/blackouttext.ttf",
+   "addon": "blackout_hud",
+   "taille": 68884,
+   "taille_bz2": 36027,
+   "sha256": "b2c3ec66223a29da124511ace431f6c07e2f7658bb4b47d50e6c8f9e1a03e82e"
+  },
+  {
+   "chemin": "resource/fonts/blackouttextstrong.ttf",
+   "addon": "blackout_hud",
+   "taille": 72724,
+   "taille_bz2": 37143,
+   "sha256": "bf0aa7bd771d98641b4abd5d4d4303b7684321cd82f2447aa13edbf3803e04e6"
+  },
+  {
+   "chemin": "resource/fonts/bricksenchancedsweps/uni-sans.heavy-caps.otf",
+   "addon": "bricks_enchanced_sweps",
+   "taille": 113772,
+   "taille_bz2": 53879,
+   "sha256": "43ec5e8deb966caee884f63a5e955bd1268e6ec0ac61bfb7f57e322a57c7aa94"
+  },
+  {
+   "chemin": "resource/fonts/bricksenchancedsweps/whitney-medium.ttf",
+   "addon": "bricks_enchanced_sweps",
+   "taille": 62556,
+   "taille_bz2": 27192,
+   "sha256": "00bb0d0ffdec29d1a0679acc84f63f43793851c9de7e4a06dad12e43b008f300"
+  },
+  {
+   "chemin": "resource/fonts/inter-bold.ttf",
+   "addon": "atc_online_bank",
+   "taille": 420428,
+   "taille_bz2": 207490,
+   "sha256": "288316099b1e0a47a4716d159098005eef7c0066921f34e3200393dbdb01947f"
+  },
+  {
+   "chemin": "resource/fonts/inter-regular.ttf",
+   "addon": "atc_online_bank",
+   "taille": 411640,
+   "taille_bz2": 201657,
+   "sha256": "40d692fce188e4471e2b3cba937be967878f631ad3ebbbdcd587687c7ebe0c82"
+  },
+  {
+   "chemin": "resource/fonts/inter-semibold.ttf",
+   "addon": "atc_online_bank",
+   "taille": 419744,
+   "taille_bz2": 207149,
+   "sha256": "78a843fade9d4612a5567302fb595b56976eb5fcebf4fea5a5912d638bafcde3"
+  },
+  {
+   "chemin": "resource/fonts/montserratregular.ttf",
+   "addon": "atc_online_bank",
+   "taille": 245708,
+   "taille_bz2": 109858,
+   "sha256": "077cdab15161232a9ba7124d2ddd7a9425145750788e9a966c156cc66274f525"
+  },
+  {
+   "chemin": "resource/fonts/opensans_bold.ttf",
+   "addon": "atlaschat",
+   "taille": 224592,
+   "taille_bz2": 113933,
+   "sha256": "5894a3649b213cf5b2d673b6e7a871815fd1d120fa68a463592f27db14eae323"
+  },
+  {
+   "chemin": "resource/fonts/opensans_bolditalic.ttf",
+   "addon": "atlaschat",
+   "taille": 213292,
+   "taille_bz2": 109419,
+   "sha256": "3ca680f2444cc9e50447d057c006464566e92f2e77b0b6e26491e5bd757ed4e7"
+  },
+  {
+   "chemin": "resource/fonts/opensans_extrabold.ttf",
+   "addon": "atlaschat",
+   "taille": 222584,
+   "taille_bz2": 113641,
+   "sha256": "0fcbdb5cbeea00ae532352c7c94a7d288ebc911ba85f4d595012032dcab64ba8"
+  },
+  {
+   "chemin": "resource/fonts/opensans_extrabolditalic.ttf",
+   "addon": "atlaschat",
+   "taille": 213420,
+   "taille_bz2": 109858,
+   "sha256": "0eeca981116621a96a484ecc58fbfcdc78fda0065fd21fd13707b63bf8a9912c"
+  },
+  {
+   "chemin": "resource/fonts/opensans_italic.ttf",
+   "addon": "atlaschat",
+   "taille": 212896,
+   "taille_bz2": 109446,
+   "sha256": "a54dc8488f8193bf30c3820cf6f261f911f9d328d699e1a1b8042641554cec70"
+  },
+  {
+   "chemin": "resource/fonts/opensans_light.ttf",
+   "addon": "atlaschat",
+   "taille": 222412,
+   "taille_bz2": 113262,
+   "sha256": "cf5f5184c1441a1660aa52526328e9d5c2793e77b6d8d3a3ad654bdb07ab8424"
+  },
+  {
+   "chemin": "resource/fonts/opensans_lightitalic.ttf",
+   "addon": "atlaschat",
+   "taille": 213128,
+   "taille_bz2": 109631,
+   "sha256": "4482d18b30c4534b5481d594b7c0bc7a9913a7c4c261985e452010a89ab755fc"
+  },
+  {
+   "chemin": "resource/fonts/opensans_regular.ttf",
+   "addon": "atlaschat",
+   "taille": 217360,
+   "taille_bz2": 111452,
+   "sha256": "e64e508b2aa2880f907e470c4550980ec4c0694d103a43f36150ac3f93189bee"
+  },
+  {
+   "chemin": "resource/fonts/opensans_semibold.ttf",
+   "addon": "atlaschat",
+   "taille": 221328,
+   "taille_bz2": 113828,
+   "sha256": "aa3b0ef53db12e3d45094030cac0e69d384e44cc5978643dd4390041cad546e2"
+  },
+  {
+   "chemin": "resource/fonts/opensans_semiboldItalic.ttf",
+   "addon": "atlaschat",
+   "taille": 212820,
+   "taille_bz2": 110167,
+   "sha256": "30536248e59274548d51245662f9deec7fb52946faba33aade28c41473bdd39b"
+  },
+  {
+   "chemin": "sound/atc/atmrepaired.wav",
+   "addon": "atc_online_bank",
+   "taille": 186668,
+   "taille_bz2": 128386,
+   "sha256": "a2580da1931db2c3ddb443040644356b2a9a1369aebc4518129407937d07f52f"
+  },
+  {
+   "chemin": "sound/atc/click.wav",
+   "addon": "atc_online_bank",
+   "taille": 4278,
+   "taille_bz2": 1241,
+   "sha256": "f41e3518f5549148f0fd4a3e947d982c066ca6d5093dd85c863ab0e9083f4eed"
+  },
+  {
+   "chemin": "sound/atc/close.wav",
+   "addon": "atc_online_bank",
+   "taille": 108332,
+   "taille_bz2": 18087,
+   "sha256": "e8ceaca9fd590df733807913636f8fb1de8665d475f7e9f046c0ee0e639441fd"
+  },
+  {
+   "chemin": "sound/atc/error.wav",
+   "addon": "atc_online_bank",
+   "taille": 108332,
+   "taille_bz2": 35498,
+   "sha256": "31de658b034207b5728b38c025b2a285739209074e42dbdc6a8cf96d8af37be4"
+  },
+  {
+   "chemin": "sound/atc/hackalarm.wav",
+   "addon": "atc_online_bank",
+   "taille": 539828,
+   "taille_bz2": 340097,
+   "sha256": "edcab72904cbeb5f7f96c007916dcc45cc8fe8cbf8276dabb7447b5ffae686f5"
+  },
+  {
+   "chemin": "sound/atc/hackcorrect.wav",
+   "addon": "atc_online_bank",
+   "taille": 73772,
+   "taille_bz2": 41104,
+   "sha256": "cc35478e647fc5467c7ff67d1e6326e53646ce419f6276a66d4b925a93daf456"
+  },
+  {
+   "chemin": "sound/atc/hackfail.wav",
+   "addon": "atc_online_bank",
+   "taille": 175148,
+   "taille_bz2": 120037,
+   "sha256": "24860d0892593a5d3ae88a9d72b84d4872b4885485e8734ef90fc9a1d5b2eb07"
+  },
+  {
+   "chemin": "sound/atc/hacksuccess.wav",
+   "addon": "atc_online_bank",
+   "taille": 142892,
+   "taille_bz2": 78026,
+   "sha256": "3ea2264bcb786ca1fc1c5731d175da0efa3a6ac0f6c50f58b453d33448ef9efe"
+  },
+  {
+   "chemin": "sound/atc/hackwrong.wav",
+   "addon": "atc_online_bank",
+   "taille": 20780,
+   "taille_bz2": 11751,
+   "sha256": "369ce551b3f4ae2b79b38469486962a53b5a624befc6a4add9a834fdda7cf4bc"
+  },
+  {
+   "chemin": "sound/atc/payment.wav",
+   "addon": "atc_online_bank",
+   "taille": 246572,
+   "taille_bz2": 147981,
+   "sha256": "e6306c9f5cc6ce2dcc90303bfdea86daa01c65947b8a0c47d56188518fcc64ff"
+  },
+  {
+   "chemin": "sound/atc/policealert.wav",
+   "addon": "atc_online_bank",
+   "taille": 354860,
+   "taille_bz2": 259492,
+   "sha256": "6491b697faa66403be10bb9be794b187285401c61b131d8fa0fab3f054a8e8f1"
+  },
+  {
+   "chemin": "sound/atc/success.wav",
+   "addon": "atc_online_bank",
+   "taille": 95300,
+   "taille_bz2": 50304,
+   "sha256": "d6179a48bc79408d5d39e497fe9c5d188360fae6ea7fce732f8d068b60bdbe1c"
+  },
+  {
+   "chemin": "sound/atc/use.wav",
+   "addon": "atc_online_bank",
+   "taille": 135980,
+   "taille_bz2": 19676,
+   "sha256": "b75778307a8532ae95dc2261f8deef28760d848b4fb1d61519432e33530a70f5"
+  },
+  {
+   "chemin": "sound/blackout_caisses/gain.wav",
+   "addon": "w_loco_caisses",
+   "taille": 167658,
+   "taille_bz2": 99912,
+   "sha256": "2ddbd7560ea685de6ce9425f9b68e9685fd681aac5c590087322cecb96aa25c2"
+  },
+  {
+   "chemin": "sound/blackout_caisses/tick.wav",
+   "addon": "w_loco_caisses",
+   "taille": 7134,
+   "taille_bz2": 4702,
+   "sha256": "cb7146280db14ddca928fac32cfdaa7e3594f395620005c4f1a669548e00c0ec"
+  },
+  {
+   "chemin": "sound/firstjoin_welcome/blackout.mp3",
+   "addon": "firstjoin_welcome",
+   "taille": 178267,
+   "taille_bz2": 176884,
+   "sha256": "e85e6b082efba2dd7b0fc45365e530b9cf8d3037b1bb85921bf164e7dd6ff844"
+  },
+  {
+   "chemin": "sound/firstjoin_welcome/veteran.mp3",
+   "addon": "firstjoin_welcome",
+   "taille": 37869,
+   "taille_bz2": 37201,
+   "sha256": "66c65f363de6ac5e1903038d770cc009eaf66a0127222c504336cd7080b208d3"
+  },
+  {
+   "chemin": "sound/loco_hitmarker/bell_v7.wav",
+   "addon": "loco_hitmarker",
+   "taille": 25182,
+   "taille_bz2": 22303,
+   "sha256": "aea9eed3fcc90a19bfa0245ee3af848fe73a57e8294381498f11a6bb6fb6c026"
+  },
+  {
+   "chemin": "sound/loco_hitmarker/combo2.wav",
+   "addon": "loco_hitmarker",
+   "taille": 22094,
+   "taille_bz2": 19660,
+   "sha256": "6b7d9814340cca39baed58779ce9f80853502df277c1863bef6e2f24c4186d3c"
+  },
+  {
+   "chemin": "sound/loco_hitmarker/combo3.wav",
+   "addon": "loco_hitmarker",
+   "taille": 19682,
+   "taille_bz2": 17590,
+   "sha256": "e1436a8ee25914975401b9491d7f34cce1303ad9a7bc95360bf9eb5ac2e21f57"
+  },
+  {
+   "chemin": "sound/loco_hitmarker/combo4.wav",
+   "addon": "loco_hitmarker",
+   "taille": 17746,
+   "taille_bz2": 15898,
+   "sha256": "88b64b1cf4e81e397d1c46e992284424db5c3b43916d81098ccf6d7e541ad4f6"
+  },
+  {
+   "chemin": "sound/loco_hitmarker/combo5.wav",
+   "addon": "loco_hitmarker",
+   "taille": 16158,
+   "taille_bz2": 14555,
+   "sha256": "6f15339f1d1e67c367251b411b6a464dc8e687157197e721592b971790820e3f"
+  },
+  {
+   "chemin": "sound/loco_hitmarker/hp_v7.wav",
+   "addon": "loco_hitmarker",
+   "taille": 8864,
+   "taille_bz2": 8999,
+   "sha256": "4986ee9e157d9d4b7a683bca8f0b5e6636d7234cb883da8c668026205872b29e"
+  },
+  {
+   "chemin": "sound/loco_hitmarker/shatter.wav",
+   "addon": "loco_hitmarker",
+   "taille": 35324,
+   "taille_bz2": 27570,
+   "sha256": "2a77009b9289abba32f7de73205fe14b627524c8e8d0e8a961bd729e730a55a0"
+  },
+  {
+   "chemin": "sound/loco_hitmarker/tick_v7.wav",
+   "addon": "loco_hitmarker",
+   "taille": 8864,
+   "taille_bz2": 9296,
+   "sha256": "d83b88580c6b64bbdbaebdb6b91667f86364567b8271c6cb7930b27bec9672f4"
+  },
+  {
+   "chemin": "sound/ultimate_brinks_system/ubs_robberymusic.mp3",
+   "addon": "cash_logistics_system",
+   "taille": 517059,
+   "taille_bz2": 512579,
+   "sha256": "269b8ef7570edfb7cae9c59e108e25fdd406214f5268aa10aba19b1c4906d708"
+  },
+  {
+   "chemin": "sound/ultimate_brinks_system/ubs_safeopen.mp3",
+   "addon": "cash_logistics_system",
+   "taille": 22613,
+   "taille_bz2": 22017,
+   "sha256": "4423088f59ece27f496bc6daaa75149e96a5a2ce37f3a0d49c553c18a2f04d93"
+  },
+  {
+   "chemin": "sound/ultimate_brinks_system/ubs_success.mp3",
+   "addon": "cash_logistics_system",
+   "taille": 52706,
+   "taille_bz2": 52134,
+   "sha256": "b0df6755f34980ee3c058f89bc36e4ee97b0592c5693b3f8f6d23253a1294cd8"
+  }
+ ]
+}
