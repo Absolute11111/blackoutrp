@@ -24,6 +24,8 @@ Options :
     --liste <fichier.json>   inventaire de référence (par défaut : liste_fastdl.json à côté de ce script)
     --sans-originaux         ne garder que les .bz2 (moitié moins de place ; GMod sait s'en contenter)
     --addons a,b,c           forcer la liste des addons à inclure (sinon : détection automatique)
+    --precis                 seulement les fichiers des resource.AddFile actifs (+ .vtf des .vmt, .vvd/.vtx/.phy des .mdl)
+    --extra <dossier>        ajouter un dossier à arborescence GMod (ex. skins v5), répétable, prioritaire
 """
 import argparse, bz2, hashlib, json, os, re, shutil, sys, tarfile, tempfile, zipfile, html, time
 
@@ -85,6 +87,52 @@ def addon_sends_files(addon_dir):
     return False
 
 
+ADDCALL = re.compile(r"resource\.Add(?:Single)?File\s*\(\s*([^)]*)\)")
+MDL_COMPANIONS = (".vvd", ".phy", ".ani", ".vtx", ".dx80.vtx", ".dx90.vtx", ".sw.vtx", ".xbox.vtx")
+
+
+def strip_lua_comments(s):
+    s = re.sub(r"--\[(=*)\[.*?\]\1\]", "", s, flags=re.S)
+    return re.sub(r"--[^\n]*", "", s)
+
+
+def addon_selection(addon_dir):
+    """Analyse les resource.AddFile ACTIFS (commentaires ignorés) d'un addon.
+    Renvoie None (n'envoie rien), "tout" (appel dynamique impossible à résoudre : tout le contenu de l'addon),
+    ou (ensemble de chemins exacts en minuscules, liste de préfixes de dossiers en minuscules)."""
+    exact, prefixes, everything, found = set(), [], False, False
+    lua = os.path.join(addon_dir, "lua")
+    for root, _, fs in os.walk(lua):
+        for f in fs:
+            if not f.lower().endswith(".lua"):
+                continue
+            with open(os.path.join(root, f), "r", encoding="utf-8", errors="ignore") as fh:
+                code = strip_lua_comments(fh.read())
+            for m in ADDCALL.finditer(code):
+                found = True
+                arg = m.group(1).strip()
+                lit = re.fullmatch(r"\"([^\"]*)\"|'([^']*)'", arg)
+                if lit:
+                    path = (lit.group(1) or lit.group(2) or "").replace("\\", "/").lower()
+                    exact.add(path)
+                    base, ext = os.path.splitext(path)
+                    if ext == ".mdl":
+                        exact.update(base + c for c in MDL_COMPANIONS)
+                    elif ext == ".vmt":
+                        exact.add(base + ".vtf")
+                    continue
+                lead = re.match(r"\"([^\"]*)\"\s*\.\.|'([^']*)'\s*\.\.", arg)
+                pre = ((lead.group(1) or lead.group(2)) if lead else "").replace("\\", "/").lower()
+                pre = pre[: pre.rfind("/") + 1]
+                if pre.count("/") >= 2:          # ex. "materials/blackout_caisses/" .. nom
+                    prefixes.append(pre)
+                else:                            # variable ou préfixe trop large : on prend tout l'addon
+                    everything = True
+    if not found:
+        return None
+    return "tout" if everything else (exact, prefixes)
+
+
 def sha256(data):
     return hashlib.sha256(data).hexdigest()
 
@@ -103,6 +151,10 @@ def main():
     ap.add_argument("--liste", default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "liste_fastdl.json"))
     ap.add_argument("--sans-originaux", action="store_true")
     ap.add_argument("--addons", default="")
+    ap.add_argument("--precis", action="store_true",
+                    help="ne prendre que les fichiers réellement envoyés par les resource.AddFile actifs (sinon tout le contenu des addons)")
+    ap.add_argument("--extra", action="append", default=[],
+                    help="dossier supplémentaire à arborescence GMod (materials/ models/ sound/...), ex. sortie des skins v5 ; prioritaire sur les addons")
     a = ap.parse_args()
 
     addons_dir, tmp = open_source(a.source)
@@ -126,8 +178,34 @@ def main():
         os.makedirs(out, exist_ok=True)
         files = {}      # chemin (casse d'origine) -> (addon, données)
         conflicts = []
+        for ex in a.extra:
+            ex = os.path.abspath(ex)
+            for top in os.listdir(ex):
+                if top.lower() not in CONTENT_DIRS or not os.path.isdir(os.path.join(ex, top)):
+                    continue
+                for root, _, fs in os.walk(os.path.join(ex, top)):
+                    for f in fs:
+                        if FORBIDDEN.search(f) or not ALLOWED.search(f):
+                            continue
+                        full = os.path.join(root, f)
+                        rel = os.path.relpath(full, ex).replace("\\", "/")
+                        with open(full, "rb") as fh:
+                            files[rel] = ("extra:" + os.path.basename(ex), fh.read())
+            say("Dossier supplémentaire ajouté :", ex)
+        selection = {}
+        for n in list(chosen):
+            sel = addon_selection(os.path.join(addons_dir, n)) if a.precis else "tout"
+            if sel is None:
+                say("  %s : aucun resource.AddFile actif (commenté ou Workshop) -> ignoré" % n)
+                chosen.remove(n)
+                continue
+            selection[n] = sel
+            if a.precis:
+                say("  %s : %s" % (n, "tout le contenu (appel dynamique)" if sel == "tout" else
+                                   "%d fichiers exacts + dossiers %s" % (len(sel[0]), ", ".join(sel[1]) or "-")))
         for n in chosen:
             base = os.path.join(addons_dir, n)
+            sel = selection[n]
             for top in os.listdir(base):
                 if top.lower() not in CONTENT_DIRS or not os.path.isdir(os.path.join(base, top)):
                     continue
@@ -137,9 +215,13 @@ def main():
                         rel = os.path.relpath(full, base).replace("\\", "/")
                         if FORBIDDEN.search(f) or not ALLOWED.search(f):
                             continue
+                        if sel != "tout" and rel.lower() not in sel[0] and not any(rel.lower().startswith(p) for p in sel[1]):
+                            continue
                         with open(full, "rb") as fh:
                             data = fh.read()
                         key = rel.lower()
+                        if any(k.lower() == key and files[k][0].startswith("extra:") for k in files):
+                            continue   # la version du dossier --extra (plus récente) est gardée
                         prev = next((k for k in files if k.lower() == key), None)
                         if prev is not None:
                             if sha256(files[prev][1]) != sha256(data):
@@ -176,7 +258,7 @@ def main():
         extra = [e for k, e in have.items() if ref and k not in ref]
 
         with open(os.path.join(out, "fichiers.json"), "w", encoding="utf-8") as fh:
-            json.dump({"genere": time.strftime("%Y-%m-%d %H:%M"), "fichiers": index}, fh, ensure_ascii=False, indent=1)
+            json.dump({"genere": time.strftime("%Y-%m-%d %H:%M"), "sans_originaux": a.sans_originaux, "fichiers": index}, fh, ensure_ascii=False, indent=1)
         with open(os.path.join(out, "fichiers.txt"), "w", encoding="utf-8") as fh:
             for e in index:
                 fh.write("%s\t%d\t%d\t%s\n" % (e["chemin"], e["taille"], e["taille_bz2"], e["addon"]))
